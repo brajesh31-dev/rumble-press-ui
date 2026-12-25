@@ -73,11 +73,11 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 57. Hanging Indent — actual logical CSS first-line hanging offset and independent continuation margin.
 58. Drop Cap Composer — real floated capital with independent line span and gutter.
 
-## Typography and editorial controls
-59. Citation Marker — select citation anchor and update linked detail.
-60. Epigraph Layout — choose quote block alignments and width.
-61. Story Deck Sorter — prioritize editable editorial story cards.
-62. Headlines Compare — compare two headings without destructive edits.
+59. Citation Marker — synchronized local reference anchors, stable source identity and marker formatting.
+60. Epigraph Layout — actual aligned quote block, independent width and optional source credit.
+
+61. Story Deck Sorter — true non-destructive story order and filters with stable selection.
+62. Headlines Compare — actual shared-font text measurement and independent choice.
 
 ## Layout and studio controls
 
