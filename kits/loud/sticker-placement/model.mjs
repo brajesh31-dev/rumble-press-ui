@@ -1,0 +1,4 @@
+const defaults=[{id:'star',x:10,y:12},{id:'seal',x:54,y:18},{id:'tag',x:35,y:62}];const cap=(v,l,h,f)=>v!=null&&v!==''&&Number.isFinite(Number(v))?Math.max(l,Math.min(h,Math.round(Number(v)))):f;
+export function normalize(raw={}){const stickers=defaults.map(d=>{const v=Array.isArray(raw.stickers)?raw.stickers.find(x=>x.id===d.id):null;return {...d,x:cap(v?.x,0,76,d.x),y:cap(v?.y,0,72,d.y)}});return {stickers,selected:stickers.some(x=>x.id===raw.selected)?raw.selected:'star'}}
+export function move(raw,x,y){const v=normalize(raw);const s=v.stickers.find(x=>x.id===v.selected);s.x=cap(x,0,76,s.x);s.y=cap(y,0,72,s.y);return v}
+export function placement(raw){const v=normalize(raw),collisions=[];for(let i=0;i<v.stickers.length;i++)for(let j=i+1;j<v.stickers.length;j++){const a=v.stickers[i],b=v.stickers[j];if(a.x<b.x+24&&a.x+24>b.x&&a.y<b.y+28&&a.y+28>b.y)collisions.push([a.id,b.id])}return {...v,current:{...v.stickers.find(x=>x.id===v.selected)},collisions}}
