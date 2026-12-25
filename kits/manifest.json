@@ -1387,5 +1387,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-trapping-inspector": {
+    "title": "Trapping Inspector",
+    "kind": "print",
+    "description": "Interactive magnified adjacent plate edge model with signed relative shift, independent trap width and direction.",
+    "licensed": false,
+    "preview": "/kits/loud/trapping-inspector/index.html",
+    "source": "/kits/loud/trapping-inspector/component.js",
+    "slug": "trapping-inspector",
+    "pkg": "@brajesh31-dev/rumble-trapping-inspector",
+    "install": "npm install ./kits/loud/trapping-inspector",
+    "tag": "rumble-trapping-inspector",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-sheet-stock-selector": {
+    "title": "Sheet Stock Selector",
+    "kind": "print",
+    "description": "Preset sheet dimensions with independently editable bed and orientation, actual signed fit clearances and scaled drawing.",
+    "licensed": false,
+    "preview": "/kits/loud/sheet-stock-selector/index.html",
+    "source": "/kits/loud/sheet-stock-selector/component.js",
+    "slug": "sheet-stock-selector",
+    "pkg": "@brajesh31-dev/rumble-sheet-stock-selector",
+    "install": "npm install ./kits/loud/sheet-stock-selector",
+    "tag": "rumble-sheet-stock",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
