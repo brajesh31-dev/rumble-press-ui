@@ -1549,5 +1549,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-headline-fit": {
+    "title": "Headline Fit",
+    "kind": "layout",
+    "description": "Interactive editable headline with actual browser canvas font measurement, exact fitting size and explicit overflow state.",
+    "licensed": false,
+    "preview": "/kits/loud/headline-fit/index.html",
+    "source": "/kits/loud/headline-fit/component.js",
+    "slug": "headline-fit",
+    "pkg": "@brajesh31-dev/rumble-headline-fit",
+    "install": "npm install ./kits/loud/headline-fit",
+    "tag": "rumble-headline-fit",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-tab-stop-ruler": {
+    "title": "Tab Stop Ruler",
+    "kind": "layout",
+    "description": "Three individually draggable and keyboard-editable tab stops with noncrossing geometry, optional snap and actual sample row columns.",
+    "licensed": false,
+    "preview": "/kits/loud/tab-stop-ruler/index.html",
+    "source": "/kits/loud/tab-stop-ruler/component.js",
+    "slug": "tab-stop-ruler",
+    "pkg": "@brajesh31-dev/rumble-tab-stop-ruler",
+    "install": "npm install ./kits/loud/tab-stop-ruler",
+    "tag": "rumble-tab-stop-ruler",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
