@@ -13,6 +13,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Bleed Calculator: labeled physical dimensions and units, textual derived sizes.
 - Grain Direction Guide: independent native buttons, text relationship and reduced motion.
 - Press Sheet Nesting: native dimension inputs and orientation select, readable exact count/utilization and reduced-motion layout transitions.
+- Fold Route: independent fold axes, undo/reset buttons, textual panel layering and reduced-motion choreography.
+- Dot Gain Curve: native labeled knot/sample ranges, text output and gain, graph label and motion-safe marker.
+- Press Queue: drag alternatives through explicit move arrows, native lifecycle buttons, status text and focus restoration.
 
 ## Inherited components
 
