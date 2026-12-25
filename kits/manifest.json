@@ -1063,5 +1063,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-letterpress-kerning-bench": {
+    "title": "Letterpress Kerning Bench",
+    "kind": "layout",
+    "description": "Independent per-pair type spacing adjustment with live highlighted specimen and exact signed total.",
+    "licensed": false,
+    "preview": "/kits/loud/letterpress-kerning-bench/index.html",
+    "source": "/kits/loud/letterpress-kerning-bench/component.js",
+    "slug": "letterpress-kerning-bench",
+    "pkg": "@brajesh31-dev/rumble-letterpress-kerning-bench",
+    "install": "npm install ./kits/loud/letterpress-kerning-bench",
+    "tag": "rumble-kerning-bench",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-column-grid-composer": {
+    "title": "Column Grid Composer",
+    "kind": "layout",
+    "description": "Responsive weighted CSS grid composer with independent track weights, exact widths and gap conservation.",
+    "licensed": false,
+    "preview": "/kits/loud/column-grid-composer/index.html",
+    "source": "/kits/loud/column-grid-composer/component.js",
+    "slug": "column-grid-composer",
+    "pkg": "@brajesh31-dev/rumble-column-grid-composer",
+    "install": "npm install ./kits/loud/column-grid-composer",
+    "tag": "rumble-column-grid",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
