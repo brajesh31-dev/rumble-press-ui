@@ -1495,5 +1495,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-ink-inventory-tray": {
+    "title": "Ink Inventory Tray",
+    "kind": "print",
+    "description": "Independent CMYK stock reservoirs with selected batch adjustment, low-threshold alerts and exact totals.",
+    "licensed": false,
+    "preview": "/kits/loud/ink-inventory-tray/index.html",
+    "source": "/kits/loud/ink-inventory-tray/component.js",
+    "slug": "ink-inventory-tray",
+    "pkg": "@brajesh31-dev/rumble-ink-inventory-tray",
+    "install": "npm install ./kits/loud/ink-inventory-tray",
+    "tag": "rumble-ink-inventory",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-annotation-pinboard": {
+    "title": "Annotation Pinboard",
+    "kind": "layout",
+    "description": "Original local print-proof annotation editor with stable note IDs, independent x/y coordinates and pointer/keyboard movement.",
+    "licensed": false,
+    "preview": "/kits/loud/annotation-pinboard/index.html",
+    "source": "/kits/loud/annotation-pinboard/component.js",
+    "slug": "annotation-pinboard",
+    "pkg": "@brajesh31-dev/rumble-annotation-pinboard",
+    "install": "npm install ./kits/loud/annotation-pinboard",
+    "tag": "rumble-annotation-pinboard",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
