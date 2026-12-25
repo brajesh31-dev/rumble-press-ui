@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security policy
+    url: https://github.com/brajesh31-dev/rumble-press-ui/security/policy
+    about: Report potential security vulnerabilities privately; do not file a public exploit.
