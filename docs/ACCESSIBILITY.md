@@ -1,0 +1,23 @@
+# Accessibility design and verification
+
+The gallery uses a normal document heading structure, visible focus indicators, labeled search and filters, native links, and textual source and component counts. It exposes standalone previews with meaningful iframe titles. Motion transitions honor reduced-motion preferences in the gallery.
+
+## Original components
+
+Each new interaction must be usable through a non-drag path where practical. Native form controls and buttons are preferred over generic clickable containers. For custom behavior, provide explicit focus and keyboard alternatives. Numeric inputs can expose precise values in graphics-first interfaces. State must be represented by visible text, not color alone. Custom events should carry current semantic state across the shadow boundary, and components must clean up event listeners when disconnected.
+
+- Registration Loupe: arrow movement, Shift accelerators, editable axes and explicit alignment.
+- Ink Coverage Proof: native labeled channel ranges, limit input and fit action.
+- Signature Imposition: ordinary select and previous/next/flip buttons, visible page numbers.
+- Crop Window: direct arrows on crop and focused corners, numeric rectangle inputs.
+- Bleed Calculator: labeled physical dimensions and units, textual derived sizes.
+- Grain Direction Guide: independent native buttons, text relationship and reduced motion.
+- Press Sheet Nesting: native dimension inputs and orientation select, readable exact count/utilization and reduced-motion layout transitions.
+
+## Inherited components
+
+Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
+
+## Test matrix
+
+Check keyboard-only navigation; visible focus; pointer and keyboard parity; alternate input methods; resizing; high contrast; reduced motion; browser zoom; initial and terminal states; error, disabled or reset behavior as applicable; exposed names and status. Do not claim certification based only on static source or a visual screenshot.
