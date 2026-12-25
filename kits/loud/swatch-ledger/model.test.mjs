@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,insert,shift,remove,inspect} from './model.mjs';
+test('valid insertion preserves original order and normalizes hex',()=>{const s=insert(normalize(),'Paper','#ffedcc');assert.equal(inspect(s).current.hex,'#FFEDCC');assert.equal(s.swatches.length,4);assert.equal(s.swatches[0].id,'s1')});
+test('moving then removing swatch preserves stable neighbor and no duplicate IDs',()=>{let s=insert(normalize(),'Paper','#ffedcc');s=shift(s,-1);assert.equal(inspect(s).position,3);s=remove(s);assert.equal(s.selected,'s3');assert.equal(new Set(s.swatches.map(x=>x.id)).size,s.swatches.length)});
+test('invalid color, empty name and unsafe identifiers are excluded',()=>{assert.equal(insert(normalize(),'bad','url(x)').swatches.length,3);assert.equal(normalize({swatches:[{id:'__proto__',name:'x',hex:'#000000'}]}).swatches.length,0);assert.equal(insert(normalize(),'  ','#000000').swatches.length,3)});
