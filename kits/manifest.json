@@ -712,5 +712,86 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-fold-route": {
+    "title": "Fold Route",
+    "kind": "print",
+    "description": "Interactive logical four-panel sheet-fold sequence with reversible stack geometry.",
+    "licensed": false,
+    "preview": "/kits/loud/fold-route/index.html",
+    "source": "/kits/loud/fold-route/component.js",
+    "slug": "fold-route",
+    "pkg": "@brajesh31-dev/rumble-fold-route",
+    "install": "npm install ./kits/loud/fold-route",
+    "tag": "rumble-fold-route",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-dot-gain-curve": {
+    "title": "Dot Gain Curve",
+    "kind": "print",
+    "description": "Interactive monotonic tone curve and actual interpolated dot gain proof.",
+    "licensed": false,
+    "preview": "/kits/loud/dot-gain-curve/index.html",
+    "source": "/kits/loud/dot-gain-curve/component.js",
+    "slug": "dot-gain-curve",
+    "pkg": "@brajesh31-dev/rumble-dot-gain-curve",
+    "install": "npm install ./kits/loud/dot-gain-curve",
+    "tag": "rumble-dot-gain",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "list-press-queue": {
+    "title": "Press Queue",
+    "kind": "list",
+    "description": "Genuine reorderable local print-job queue with active/completed lifecycle.",
+    "licensed": false,
+    "preview": "/kits/loud/press-queue/index.html",
+    "source": "/kits/loud/press-queue/component.js",
+    "slug": "press-queue",
+    "pkg": "@brajesh31-dev/rumble-press-queue",
+    "install": "npm install ./kits/loud/press-queue",
+    "tag": "rumble-press-queue",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
