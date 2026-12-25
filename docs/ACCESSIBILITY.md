@@ -44,6 +44,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Publication Calendar: native month/day buttons, pressed date state, cross-month keyboard navigation and ISO date/weekday text.
 - Caption Anchor: labeled native controls, independently visible geometric boundary warning, safe text rendering and reduced-motion placement.
 
+- Swatch Ledger: native swatch buttons with name/hex and pressed state, accessible color/name insertion, focus restoration and text-only safe names.
+- Editorial Priority Matrix: labeled marker buttons, arrow key alternatives, pointer capture lifecycle, native ranges and textual quadrant.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
