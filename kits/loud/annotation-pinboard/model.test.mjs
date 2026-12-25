@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,insert,move,remove,inspect} from './model.mjs';
+test('insertion and move retain stable ID and independent neighboring geometry',()=>{const a=insert(normalize(),'New note'),id=a.selected,b=move(a,id,300,0);assert.deepEqual([inspect(b).current.x,inspect(b).current.y],[95,5]);assert.deepEqual(a.pins[0],b.pins[0]);assert.equal(inspect(b).current.text,'New note')});
+test('remove selects adjacent surviving pin and does not modify other notes',()=>{const a=normalize({selected:'p1'}),b=remove(a);assert.equal(b.selected,'p2');assert.deepEqual(b.pins[0],a.pins[1])});
+test('invalid IDs, duplicate and empty notes are removed',()=>{const a=normalize({pins:[{id:'p1',text:' note '},{id:'p1',text:'bad'},{id:'__proto__',text:'x'},{id:'p2',text:' '} ]});assert.deepEqual(a,{pins:[{id:'p1',x:50,y:50,text:'note'}],selected:'p1'})});
