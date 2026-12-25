@@ -80,6 +80,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Color Contrast Proof: two native color fields, explicit ratio and threshold status, keyboard-accessible swap and text-size controls.
 - Paper Texture Sampler: independently labeled stock, pattern and native range controls, explicit numerical surface status.
 
+- Press Temperature Band: three independently labeled native sliders with explicit band membership, limits and deviation.
+- Leading Caliper: native size, leading and line-count controls; explicit measurements, potential overlap warning and reduced-motion proof.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
