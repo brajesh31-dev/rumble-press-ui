@@ -1,0 +1,16 @@
+name: Component proposal
+description: Suggest a distinctly useful Rumble Press control or improvement
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: User problem and interaction model
+      description: Explain the real state or task the proposed component supports.
+    validations:
+      required: true
+  - type: textarea
+    id: states
+    attributes:
+      label: State model, keyboard behavior and visual metaphor
+    validations:
+      required: true
