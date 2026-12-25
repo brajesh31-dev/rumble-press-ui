@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,estimate} from './model.mjs';
+test('outer sheet has no modeled creep and innermost sheet reaches maximum',()=>{assert.equal(estimate({sheets:12,sheet:1,caliper:.12}).displacement,0);assert.equal(estimate({sheets:12,sheet:12,caliper:.12}).displacement,1.32)});
+test('compensation cancels modeled shift but not underlying physical estimate',()=>{const a=estimate({sheet:6}),b=estimate({sheet:6,view:'compensated'});assert.equal(a.displacement,b.displacement);assert.equal(b.displayShift,0);assert.equal(a.displayShift,.6)});
+test('changing sheet count bounds selected sheet; caliper stays positive',()=>assert.deepEqual(normalize({sheets:2,sheet:30,caliper:0,view:'bad'}),{sheets:2,sheet:2,caliper:.04,view:'raw'}));
