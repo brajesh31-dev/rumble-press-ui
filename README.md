@@ -1,18 +1,66 @@
 # Rumble Press UI
 
-**Early 27-control preview · target 94 distinct components**
+**Make noise in ink.** A print-inspired collection of independently reusable native web components with expressive letterpress motion, high-contrast color, halftone collision and direct feedback.
 
-Rumble Press is the first standalone themed component library extracted from Braj Studio UI's component index. Its bold ink, printed lettering, halftone texture and physical kinetic effects remain in their original independent visual component folders.
+[![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-[Source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Rumble Press component documentation](kits/loud/README.md)
+> Development status: this checkpoint has 31 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and seven original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction and sheet nesting. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. No public package release is represented as complete.
 
-## Preview status
+## Contents
 
-This standalone preview includes all 24 recovered Rumble Press component implementations plus three new independently authored tools: Registration Loupe, Ink Coverage Proof and Signature Imposition. The expansion target is 94, including 70 new original, distinct print-oriented interaction patterns; 67 original additions remain. This is not a completed 94-component collection. GitHub Pages deploys only after its actual browser and source gates pass. Individual code package and release publication is pending.
+- [Design grammar](#design-grammar)
+- [Component index](#component-index)
+- [Install locally](#install-locally)
+- [Interaction contracts](#interaction-contracts)
+- [Accessibility and motion](#accessibility-and-motion)
+- [Testing and deployment](#testing-and-deployment)
+- [Attribution and licenses](#attribution-and-licenses)
 
-## Design and installation
+## Design grammar
 
-Serve the root over HTTP to discover all controls in the standalone gallery. Each component retains a separate folder with npm metadata, documented custom-element tag, actual browser preview and attribution. Use the actual component-level local npm command, for example:
+Rumble Press uses an ink-black outline, vermilion spots, a warm paper ground and high-energy typography. The interface should look physically printed, not like a generic dashboard. The visual impact belongs to the state change: a switch shoves painted lettering, a confirmation control visibly pulls against resistance, and a registration target slides a separate color plate into alignment. Halftone texture establishes depth without sacrificing contrast. Each component carries its own independent state and responds to user control.
+
+The standalone gallery features the original preview artwork where provided under its attributed upstream MIT notice. Original additions use newly written geometry and no external media. All previews are intentionally silent; no protected music, sound recordings, microphone access or remote API calls are part of the gallery.
+
+## Component index
+
+A source folder, runnable HTML preview, package metadata, and component README are provided independently. The exact inherited custom-element tags are deliberately retained so existing consumers do not experience breaking renames. New original components use Rumble-specific tags.
+
+| Component | Source type | Visual preview | Local npm command |
+|---|---|---|---|
+| [Poster Snap](kits/loud/poster-snap/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/toggle-1.webp" width="92" alt="Poster Snap preview"> | `npm install ./kits/loud/poster-snap` |
+| [Ink Volume](kits/loud/ink-volume/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/slider-1.webp" width="92" alt="Ink Volume preview"> | `npm install ./kits/loud/ink-volume` |
+| [Poster Range](kits/loud/poster-range/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/slider-2.webp" width="92" alt="Poster Range preview"> | `npm install ./kits/loud/poster-range` |
+| [Signal Knob](kits/loud/signal-knob/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/slider-3.webp" width="92" alt="Signal Knob preview"> | `npm install ./kits/loud/signal-knob` |
+| [Type Strike](kits/loud/type-strike/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/button-1.webp" width="92" alt="Type Strike preview"> | `npm install ./kits/loud/type-strike` |
+| [Ink Heart](kits/loud/ink-heart/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/button-2.webp" width="92" alt="Ink Heart preview"> | `npm install ./kits/loud/ink-heart` |
+| [Pull To Approve](kits/loud/pull-to-approve/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/hold-1.webp" width="92" alt="Pull To Approve preview"> | `npm install ./kits/loud/pull-to-approve` |
+| [Ink Erase Hold](kits/loud/ink-erase-hold/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/hold-2.webp" width="92" alt="Ink Erase Hold preview"> | `npm install ./kits/loud/ink-erase-hold` |
+| [Ink Selection](kits/loud/ink-selection/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/choice-1.webp" width="92" alt="Ink Selection preview"> | `npm install ./kits/loud/ink-selection` |
+| [Printed Panels](kits/loud/printed-panels/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/tabs-1.webp" width="92" alt="Printed Panels preview"> | `npm install ./kits/loud/printed-panels` |
+| [Typewriter Field](kits/loud/typewriter-field/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/field-1.webp" width="92" alt="Typewriter Field preview"> | `npm install ./kits/loud/typewriter-field` |
+| [Poster Passcode](kits/loud/poster-passcode/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/field-2.webp" width="92" alt="Poster Passcode preview"> | `npm install ./kits/loud/poster-passcode` |
+| [Printed Counter](kits/loud/printed-counter/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/step-1.webp" width="92" alt="Printed Counter preview"> | `npm install ./kits/loud/printed-counter` |
+| [Burst Stars](kits/loud/burst-stars/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/step-2.webp" width="92" alt="Burst Stars preview"> | `npm install ./kits/loud/burst-stars` |
+| [Press Meter](kits/loud/press-meter/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/load-1.webp" width="92" alt="Press Meter preview"> | `npm install ./kits/loud/press-meter` |
+| [Ink Countdown](kits/loud/ink-countdown/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/load-2.webp" width="92" alt="Ink Countdown preview"> | `npm install ./kits/loud/ink-countdown` |
+| [Ink Thinking Orb](kits/loud/ink-thinking-orb/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/agent-1.webp" width="92" alt="Ink Thinking Orb preview"> | `npm install ./kits/loud/ink-thinking-orb` |
+| [Big Print Toast](kits/loud/big-print-toast/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/note-1.webp" width="92" alt="Big Print Toast preview"> | `npm install ./kits/loud/big-print-toast` |
+| [Printed Chat](kits/loud/printed-chat/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/note-2.webp" width="92" alt="Printed Chat preview"> | `npm install ./kits/loud/printed-chat` |
+| [Paper Bell](kits/loud/paper-bell/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/note-3.webp" width="92" alt="Paper Bell preview"> | `npm install ./kits/loud/paper-bell` |
+| [Printed Inbox](kits/loud/printed-inbox/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/list-1.webp" width="92" alt="Printed Inbox preview"> | `npm install ./kits/loud/printed-inbox` |
+| [Big Menu](kits/loud/big-menu/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/list-2.webp" width="92" alt="Big Menu preview"> | `npm install ./kits/loud/big-menu` |
+| [Paper Upload](kits/loud/paper-upload/README.md) | Attributed upstream MIT | <img src="assets/reference-previews/list-3.webp" width="92" alt="Paper Upload preview"> | `npm install ./kits/loud/paper-upload` |
+| [Push To Speak](kits/loud/push-to-speak/README.md) | Original visual implementation | [Interactive demo](kits/loud/push-to-speak/index.html) | `npm install ./kits/loud/push-to-speak` |
+| [Registration Loupe](kits/loud/registration-loupe/README.md) | Original visual implementation | [Interactive demo](kits/loud/registration-loupe/index.html) | `npm install ./kits/loud/registration-loupe` |
+| [Ink Coverage Proof](kits/loud/ink-coverage-proof/README.md) | Original visual implementation | [Interactive demo](kits/loud/ink-coverage-proof/index.html) | `npm install ./kits/loud/ink-coverage-proof` |
+| [Signature Imposition](kits/loud/signature-imposition/README.md) | Original visual implementation | [Interactive demo](kits/loud/signature-imposition/index.html) | `npm install ./kits/loud/signature-imposition` |
+| [Crop Window](kits/loud/crop-window/README.md) | Original visual implementation | [Interactive demo](kits/loud/crop-window/index.html) | `npm install ./kits/loud/crop-window` |
+| [Bleed Calculator](kits/loud/bleed-calculator/README.md) | Original visual implementation | [Interactive demo](kits/loud/bleed-calculator/index.html) | `npm install ./kits/loud/bleed-calculator` |
+| [Grain Direction Guide](kits/loud/grain-direction-guide/README.md) | Original visual implementation | [Interactive demo](kits/loud/grain-direction-guide/index.html) | `npm install ./kits/loud/grain-direction-guide` |
+| [Press Sheet Nesting](kits/loud/press-sheet-nesting/README.md) | Original visual implementation | [Interactive demo](kits/loud/press-sheet-nesting/index.html) | `npm install ./kits/loud/press-sheet-nesting` |
+
+## Install locally
 
 ```sh
 git clone https://github.com/brajesh31-dev/rumble-press-ui.git
@@ -22,19 +70,45 @@ npm run check
 npm run serve
 ```
 
-| Visual | Component |
-| --- | --- |
-| <img src="assets/reference-previews/toggle-1.webp" width="120" alt="Poster Snap visual preview"> | [Poster Snap](kits/loud/poster-snap/README.md) |
-| <img src="assets/reference-previews/slider-1.webp" width="120" alt="Ink Volume preview"> | [Ink Volume](kits/loud/ink-volume/README.md) |
-| <img src="assets/reference-previews/tabs-1.webp" width="120" alt="Printed Panels preview"> | [Printed Panels](kits/loud/printed-panels/README.md) |
-| <img src="assets/reference-previews/choice-1.webp" width="120" alt="Ink Selection preview"> | [Ink Selection](kits/loud/ink-selection/README.md) |
+Open the gallery at the local server's root. For a local umbrella installation, run `npm install .` and import `getCatalog` or `createPreview` from this package. The preview helper mounts a verified standalone component by slug in its own sandboxed iframe rather than merging inherited globals. The original-only registry bundle is separately staged as `@brajesh31-dev/rumble-press-code`; it contains only original JavaScript, typed contracts and license material. No publication is claimed until GitHub Packages confirms it.
 
-See the complete 24-row [inherited kit index](kits/loud/README.md) and the original [Registration Loupe](kits/loud/registration-loupe/README.md), [Ink Coverage Proof](kits/loud/ink-coverage-proof/README.md) and [Signature Imposition](kits/loud/signature-imposition/README.md) folders for independent installation and API information.
+The component command installs a component from its actual local package directory; it does not claim that an npm registry release already exists. This repository ships standalone browser files and per-component package metadata. Use per-component documentation for the exact custom element tag and supported attributes.
 
-## Attribution
+```html
+<script src="./kits/loud/poster-snap/component.js"></script>
+<loud-toggle label="Notifications"></loud-toggle>
+```
 
-23 visual implementations are based on Justin Finkelman's MIT-licensed loud-ui source at commit c73c05441e15af83542458f3d46ad6f6dfddc2f5. The original notices are included independently. Source preview artwork attribution is in assets/reference-previews/LICENSE.txt. Push to Speak is an independent silent reconstruction and does not contain unavailable original media or code. All demonstrations omit audio and are designed for local visual interaction.
+The original registration tool is an ES-module component:
 
-## Verification and expansion
+```html
+<script type="module" src="./kits/loud/registration-loupe/component.js"></script>
+<rumble-registration-loupe x="7" y="-5"></rumble-registration-loupe>
+```
 
-Static verification checks every inherited manifest path, package, license, visual source syntax, silence and unique component identity. Hosted Chromium verifies the actual gallery, all independent previews and real inherited state transitions (toggle, slider, checkbox, tabs, and silent voice). The new originals have documented APIs, focused tests, browser checks and original-code-only package staging. The local source gallery is a preview until the remote deployment is confirmed.
+## Interaction contracts
+
+Each component must do meaningful work independently. The gallery is a discovery layer and embeds the real standalone preview rather than drawing a dummy card. Component-specific state and events belong to the documented implementation. Original additions expose explicit attributes and properties, event details, shadow parts and lifecycle cleanup where appropriate. Do not assume an upstream component exposes the same event names as an original addition; consult its source and documentation.
+
+The Registration Loupe demonstrates that pattern with bounded two-axis state, a keyboard alternative to dragging, numeric input, radial alignment tolerance and a composed change event. The inherited 23 visual components preserve their exact upstream attribution and animation implementation. Push to Speak is a separate silent reconstruction and does not access a microphone.
+
+## Accessibility and motion
+
+Visible focus rings, keyboard alternatives to pointer-only interactions, native inputs where appropriate, sufficient contrast, inclusive names and clear status updates are key review requirements. The gallery itself respects prefers-reduced-motion. Original Rumble components must explicitly implement a reduced-motion mode and avoid animation that obscures state. Inherited implementations are preserved; do not claim complete assistive-technology compliance without individual browser and AT verification.
+
+For integrations, provide explicit labels, sensible initial state, local error messaging and a clear reset path. Keyboard navigation should remain possible while animated transitions are active. A component should not silently change application state merely because it is scrolled into view.
+
+## Testing and deployment
+
+Run the source verification gate before submitting changes; it validates the manifest, required files, unique tags and slugs, relative install paths, syntax, original MP3 data removal and upstream notices. Run the registration model tests to check bounds, tolerance and directional movement.
+
+Hosted GitHub Actions uses an integrity-locked development-only Playwright browser runtime. Pages is configured to deploy only after the contract and browser verification jobs succeed. The browser checks exercise actual custom-element registration in every manifest entry and additional keyboard, numeric-input, align and drag behavior in the registration tool and proportional fit of four process-color channels in Ink Coverage Proof. Deployment status is defined by the actual workflow outcome, not an unverified link.
+
+## Attribution and licenses
+
+- The 23 upstream Rumble Press implementations derive from Justin Finkelman's MIT-licensed loud-ui materials, commit `c73c05441e15af83542458f3d46ad6f6dfddc2f5`; each folder contains its original copyright and permission notice.
+- Source thumbnails derive from the MIT-licensed ui-sets project and retain its notice in `assets/reference-previews/LICENSE.txt`.
+- Push to Speak is an original visual interpretation of an observed reference card. It does not contain the reference's unavailable code or media.
+- New original source and gallery integration may use the project's MIT terms. This does not grant rights over unaudited external media or any upstream asset beyond its actual license.
+
+See [NOTICE](NOTICE.md), [CONTRIBUTING](CONTRIBUTING.md), [SECURITY](SECURITY.md) and [Architecture](docs/ARCHITECTURE.md) for details.
