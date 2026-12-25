@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){return {text:typeof raw?.text==='string'?raw.text.slice(0,48):'MAKE NOISE',width:cap(raw?.width,100,300,220),max:cap(raw?.max,18,48,44),auto:raw?.auto===true||raw?.auto==='true'}}
+export function fit(raw,measure){const v=normalize(raw);const valid=n=>{const d=Number(measure(v.text,n));return Number.isFinite(d)&&d>=0?d:Infinity};let size=v.max;if(v.auto)while(size>12&&valid(size)>v.width)size--;const measured=valid(size);return {...v,size,measured,fits:measured<=v.width,overflow:Number.isFinite(measured)?Math.max(0,measured-v.width):Infinity}}
