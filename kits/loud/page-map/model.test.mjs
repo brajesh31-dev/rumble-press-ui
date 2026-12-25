@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,spread,navigate} from './model.mjs';
+test('single cover, facing spreads and trailing unpaired page are exact',()=>{assert.deepEqual([spread({page:1}).left,spread({page:1}).right],[null,1]);assert.deepEqual([spread({page:5}).left,spread({page:5}).right],[4,5]);assert.deepEqual([spread({count:12,page:12}).left,spread({count:12,page:12}).right],[12,null])});
+test('spread navigation moves between pairs and handles cover',()=>{let s=navigate({page:1,mode:'spread'},1);assert.equal(s.page,2);s=navigate(s,1);assert.equal(s.page,4);s=navigate(s,-1);assert.equal(s.page,2);assert.equal(navigate(s,-1).page,1)});
+test('selection clamps to resized document and single navigation bounds',()=>{assert.equal(normalize({count:3,page:10}).page,3);assert.equal(navigate({count:1,page:1},1).page,1)});
