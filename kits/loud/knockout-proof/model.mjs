@@ -1,0 +1,3 @@
+const bounded=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){return {x:bounded(raw?.x,0,100,55),y:bounded(raw?.y,0,60,30),mode:raw?.mode==='overprint'?'overprint':'knockout'}}
+export function proof(raw){const v=normalize(raw),a={x:18,y:18,w:54,h:44},b={x:v.x,y:v.y,w:48,h:42},overlapW=Math.max(0,Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x)),overlapH=Math.max(0,Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y)),overlap=overlapW*overlapH;return {...v,a,b,overlap,backInkArea:a.w*a.h-(v.mode==='knockout'?overlap:0),frontInkArea:b.w*b.h,overlapPercent:Math.round(overlap/(b.w*b.h)*1000)/10}}
