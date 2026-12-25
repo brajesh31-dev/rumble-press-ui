@@ -59,6 +59,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Ink Inventory Tray: labeled reservoir buttons with exact quantity/low state, native batch/threshold fields and reduced-motion fill.
 - Annotation Pinboard: native marker buttons and numeric controls, keyboard alternatives, safe text and pointer-capture cleanup.
 
+- Headline Fit: native editable specimen, width/size ranges, pressed auto fit and actual measured fit text.
+- Tab Stop Ruler: three independently labeled native handles, keyboard/numeric alternatives, pointer capture cleanup and readable exact stop positions.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
