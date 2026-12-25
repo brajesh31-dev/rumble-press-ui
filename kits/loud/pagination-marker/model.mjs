@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>v!=null&&v!==''&&Number.isFinite(Number(v))?Math.max(l,Math.min(h,Math.round(Number(v)))):Math.min(h,f);
+export function normalize(raw={}){const count=cap(raw.count,1,250,25),page=cap(raw.page,1,count,1);return {count,page,siblings:cap(raw.siblings,0,2,1)}}
+export function pagination(raw){const v=normalize(raw),pages=new Set([1,v.count]);for(let p=Math.max(1,v.page-v.siblings);p<=Math.min(v.count,v.page+v.siblings);p++)pages.add(p);const values=[...pages].sort((a,b)=>a-b),markers=[];for(let i=0;i<values.length;i++){const p=values[i],prev=values[i-1];if(i>0&&p-prev===2)markers.push(prev+1);else if(i>0&&p-prev>2)markers.push('gap-'+prev+'-'+p);markers.push(p)}return {...v,markers,hasPrevious:v.page>1,hasNext:v.page<v.count}}
