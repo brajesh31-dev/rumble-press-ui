@@ -847,5 +847,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-knockout-proof": {
+    "title": "Knockout Proof",
+    "kind": "print",
+    "description": "Interactive two-plate knockout/overprint proof with actual geometric intersection.",
+    "licensed": false,
+    "preview": "/kits/loud/knockout-proof/index.html",
+    "source": "/kits/loud/knockout-proof/component.js",
+    "slug": "knockout-proof",
+    "pkg": "@brajesh31-dev/rumble-knockout-proof",
+    "install": "npm install ./kits/loud/knockout-proof",
+    "tag": "rumble-knockout-proof",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-halftone-screen": {
+    "title": "Halftone Screen",
+    "kind": "print",
+    "description": "Parameterized vector halftone preview with independent angle, cell frequency, tone and shape.",
+    "licensed": false,
+    "preview": "/kits/loud/halftone-screen/index.html",
+    "source": "/kits/loud/halftone-screen/component.js",
+    "slug": "halftone-screen",
+    "pkg": "@brajesh31-dev/rumble-halftone-screen",
+    "install": "npm install ./kits/loud/halftone-screen",
+    "tag": "rumble-halftone-screen",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
