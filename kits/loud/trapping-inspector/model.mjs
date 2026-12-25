@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.round(Math.max(l,Math.min(h,n))*10)/10:f};
+export function normalize(raw={}){return {shift:cap(raw?.shift,-3,3,1.2),trap:cap(raw?.trap,0,3,.8),direction:raw?.direction==='right'?'right':'left'}}
+export function inspect(raw){const v=normalize(raw),leftEdge=v.direction==='left'?v.trap:0,rightEdge=v.shift-(v.direction==='right'?v.trap:0),gap=Math.max(0,rightEdge-leftEdge),overlap=Math.max(0,leftEdge-rightEdge);return {...v,leftEdge,rightEdge,gap:Math.round(gap*10)/10,overlap:Math.round(overlap*10)/10,status:gap>0.0001?'gap':overlap>0.0001?'overlap':'meet'}}
