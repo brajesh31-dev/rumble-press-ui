@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,decide,compare} from './model.mjs';
+test('new approval replaces old approval without destroying requested-changes statuses',()=>{let s=decide({selected:'A',records:{C:'changes'}},'approve');s=decide({...s,selected:'B'},'approve');assert.deepEqual(s.records,{A:'review',B:'approved',C:'changes'});assert.equal(compare(s).approved,'B')});
+test('request changes or return to review revokes selected approval only',()=>{let s=decide({selected:'B'},'approve');s=decide(s,'changes');assert.equal(compare(s).approved,null);assert.equal(s.records.B,'changes');assert.equal(decide(s,'review').records.B,'review')});
+test('invalid imported duplicate approvals are normalized deterministically',()=>{const s=normalize({selected:'X',records:{A:'approved',B:'approved',C:'invalid'}});assert.deepEqual(s,{selected:'B',records:{A:'approved',B:'review',C:'review'}})});
