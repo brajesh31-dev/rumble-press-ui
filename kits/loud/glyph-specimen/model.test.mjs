@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {GLYPHS,normalize,filter} from './model.mjs';
+test('search by name and Unicode preserves exact local glyph identity',()=>{assert.equal(filter({query:'ampersand'}).matches[0].glyph,'&');assert.equal(filter({query:'U+2192'}).matches[0].glyph,'→');assert.equal(filter({query:'—'}).matches[0].name,'Em dash')});
+test('query can hide current glyph without destroying selection or code',()=>{const r=filter({selected:'©',query:'arrow'});assert.equal(r.current.code,'U+00A9');assert(r.matches.every(x=>x.name.includes('arrow')))});
+test('empty filter returns complete unique gallery and invalid selection normalizes',()=>{assert.equal(filter({query:' '}).matches.length,GLYPHS.length);assert.equal(new Set(GLYPHS.map(g=>g.code)).size,GLYPHS.length);assert.equal(normalize({selected:'<script>'}).selected,'A')});
