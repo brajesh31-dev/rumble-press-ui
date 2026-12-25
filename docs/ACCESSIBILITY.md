@@ -95,6 +95,15 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Story Deck Sorter: native sort/filter selects, stable selection, visible selected state, pressed reverse/card controls and explicit filtered selection status.
 - Headlines Compare: independent editable strings, shared native size range, explicit measurable comparison, non-destructive selection buttons and inspectable overflow.
 
+- Masthead Alignment: keyboard and pointer parity, native position ranges, named anchors, explicit snap state and real actual coordinate output.
+- Page Number Positioner: keyboard-native page/edge/alignment/inset controls and explicit recto-verso resolved placement output, reduced-motion transitions.
+
+- Image Focal Position: native x/y focal ranges and aspect selector, keyboard reset, original image alternative text and explicit positioning.
+- Safe Area Overlay: native margin and content coordinates, guide toggle pressed state, explicit all-edge validation and reduced-motion proof.
+
+- Sticker Placement: native selection/ranges and keyboard/pointer movement, independent pressed state, explicit collision count and reset.
+- Ruler Units: labeled numeric and unit controls with three explicit converted outputs, common physical bound and reduced-motion capped illustration.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
