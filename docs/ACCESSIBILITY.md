@@ -89,6 +89,12 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Hanging Indent: labeled native continuation and hanging offsets, edge selector, signed first-line and outside-edge status.
 - Drop Cap Composer: labeled letter, integer line-span, gutter and print treatment, explicit cap dimension and reduced-motion transitions.
 
+- Citation Marker: synchronized native inline and sidebar buttons, aria-pressed/current state, named previous/next and explicit local source detail.
+- Epigraph Layout: native quote, alignment and width fields, attribution toggle exposes pressed state, semantic figure/blockquote and reduced-motion transitions.
+
+- Story Deck Sorter: native sort/filter selects, stable selection, visible selected state, pressed reverse/card controls and explicit filtered selection status.
+- Headlines Compare: independent editable strings, shared native size range, explicit measurable comparison, non-destructive selection buttons and inspectable overflow.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
