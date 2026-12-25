@@ -4,7 +4,7 @@
 
 [![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-> Development status: this checkpoint has 46 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and twenty-two original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof, halftone screen, proof approval, print run counter, color separation viewer, page creep estimator, die-cut outline, binding margin planner, letterpress kerning bench and column grid composer. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.6.0 contains eighteen original controls and one umbrella; later source counts may exceed current packaged releases.
+> Development status: this checkpoint has 48 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and twenty-four original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof, halftone screen, proof approval, print run counter, color separation viewer, page creep estimator, die-cut outline, binding margin planner, letterpress kerning bench, column grid composer, type scale composer and footnote index. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.7.0 contains twenty original controls and one umbrella; later source counts may exceed current packaged releases.
 
 ## Contents
 
@@ -74,6 +74,8 @@ A source folder, runnable HTML preview, package metadata, and component README a
 | [Binding Margin Planner](kits/loud/binding-margin-planner/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/binding-margin-planner` |
 | [Letterpress Kerning Bench](kits/loud/letterpress-kerning-bench/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/letterpress-kerning-bench` |
 | [Column Grid Composer](kits/loud/column-grid-composer/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/column-grid-composer` |
+| [Type Scale Composer](kits/loud/type-scale-composer/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/type-scale-composer` |
+| [Footnote Index](kits/loud/footnote-index/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/footnote-index` |
 
 ## Install locally
 
