@@ -1,0 +1,1 @@
+{"name":"@brajesh31-dev/rumble-press-queue","version":"0.1.0","private":true,"type":"module","main":"component.js","exports":{".":"./component.js","./model":"./model.mjs"},"files":["component.js","model.mjs","index.html","README.md","LICENSE","index.d.ts"],"license":"MIT","scripts":{"check":"node --check component.js && node --test model.test.mjs"}}
