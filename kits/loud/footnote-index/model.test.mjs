@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,insert,shift,remove,index} from './model.mjs';
+test('reorder changes display numbers while stable note identity stays intact',()=>{const s=shift({...normalize(),selected:'n2'},-1),r=index(s);assert.equal(r.entries[0].id,'n2');assert.equal(r.entries[0].number,1);assert.equal(r.selected,'n2');assert.equal(r.entries[1].id,'n1')});
+test('insertion and removal maintain valid selection and contiguous numbering',()=>{let s=insert(normalize(),'New proof note');assert.equal(index(s).active,4);s=remove(s);assert.equal(index(s).active,3);assert.deepEqual(index(s).entries.map(n=>n.number),[1,2,3])});
+test('untrusted note IDs, duplicates and empty strings are excluded',()=>{assert.deepEqual(normalize({notes:[{id:'n1',text:'  note  '},{id:'n1',text:'duplicate'},{id:'__proto__',text:'bad'},{id:'n2',text:'  '}] }),{notes:[{id:'n1',text:'note'}],selected:'n1'})});
