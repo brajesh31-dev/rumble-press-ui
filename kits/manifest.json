@@ -1873,5 +1873,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-color-contrast-proof": {
+    "title": "Color Contrast Proof",
+    "kind": "layout",
+    "description": "Foreground and background color contrast with exact relative luminance and normal/large text comparison.",
+    "licensed": false,
+    "preview": "/kits/loud/color-contrast-proof/index.html",
+    "source": "/kits/loud/color-contrast-proof/component.js",
+    "slug": "color-contrast-proof",
+    "pkg": "@brajesh31-dev/rumble-color-contrast-proof",
+    "install": "npm install ./kits/loud/color-contrast-proof",
+    "tag": "rumble-color-contrast",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-paper-texture-sampler": {
+    "title": "Paper Texture Sampler",
+    "kind": "layout",
+    "description": "Local procedural paper stock swatches with independently controlled material color, texture density and angle.",
+    "licensed": false,
+    "preview": "/kits/loud/paper-texture-sampler/index.html",
+    "source": "/kits/loud/paper-texture-sampler/component.js",
+    "slug": "paper-texture-sampler",
+    "pkg": "@brajesh31-dev/rumble-paper-texture-sampler",
+    "install": "npm install ./kits/loud/paper-texture-sampler",
+    "tag": "rumble-paper-texture",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
