@@ -793,5 +793,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-ink-density-gauge": {
+    "title": "Ink Density Gauge",
+    "kind": "print",
+    "description": "Interactive analog-style density target and tolerance gauge with bounded measured input.",
+    "licensed": false,
+    "preview": "/kits/loud/ink-density-gauge/index.html",
+    "source": "/kits/loud/ink-density-gauge/component.js",
+    "slug": "ink-density-gauge",
+    "pkg": "@brajesh31-dev/rumble-ink-density-gauge",
+    "install": "npm install ./kits/loud/ink-density-gauge",
+    "tag": "rumble-ink-density",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-spot-color-mixer": {
+    "title": "Spot Color Mixer",
+    "kind": "print",
+    "description": "Interactive two-ink ratio proof, complementary swapping and exact gram proportions.",
+    "licensed": false,
+    "preview": "/kits/loud/spot-color-mixer/index.html",
+    "source": "/kits/loud/spot-color-mixer/component.js",
+    "slug": "spot-color-mixer",
+    "pkg": "@brajesh31-dev/rumble-spot-color-mixer",
+    "install": "npm install ./kits/loud/spot-color-mixer",
+    "tag": "rumble-spot-mixer",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
