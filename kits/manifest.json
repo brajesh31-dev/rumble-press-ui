@@ -1981,5 +1981,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-column-balance": {
+    "title": "Column Balance",
+    "kind": "layout",
+    "description": "Ordered editorial block allocation with meaningful exhaustive height difference minimization.",
+    "licensed": false,
+    "preview": "/kits/loud/column-balance/index.html",
+    "source": "/kits/loud/column-balance/component.js",
+    "slug": "column-balance",
+    "pkg": "@brajesh31-dev/rumble-column-balance",
+    "install": "npm install ./kits/loud/column-balance",
+    "tag": "rumble-column-balance",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-word-spacing-proof": {
+    "title": "Word Spacing Proof",
+    "kind": "layout",
+    "description": "Actual CSS word and letter spacing compared with an untouched typographic sample.",
+    "licensed": false,
+    "preview": "/kits/loud/word-spacing-proof/index.html",
+    "source": "/kits/loud/word-spacing-proof/component.js",
+    "slug": "word-spacing-proof",
+    "pkg": "@brajesh31-dev/rumble-word-spacing-proof",
+    "install": "npm install ./kits/loud/word-spacing-proof",
+    "tag": "rumble-word-spacing",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
