@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,act,tick} from './model.mjs';
+test('elapsed time affects only independently running slots',()=>{let s=act(normalize(),'start');s=act({...s,selected:1},'start');s=tick(s,4);assert.deepEqual(s.slots.map(x=>x.remaining),[11,16,25]);assert.equal(s.slots[2].status,'paused')});
+test('pause, resume, completion and explicit restart maintain duration',()=>{let s=act(normalize(),'start');s=tick(s,3);s=act(s,'pause');assert.equal(tick(s,10).slots[0].remaining,12);s=act(s,'start');s=tick(s,120);assert.equal(s.slots[0].status,'done');s=act(s,'start');assert.equal(s.slots[0].remaining,15)});
+test('duration cannot mutate running slot and paused duration stays bounded',()=>{let s=act(normalize(),'start');assert.equal(act(s,'duration',90).slots[0].duration,15);s=act(s,'pause');assert.equal(act(s,'duration',999).slots[0].duration,120)});
