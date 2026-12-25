@@ -1,0 +1,527 @@
+{
+  "toggle-1": {
+    "licensed": true,
+    "preview": "/kits/loud/poster-snap/index.html",
+    "source": "/kits/loud/poster-snap/component.js",
+    "slug": "poster-snap",
+    "pkg": "@brajesh31-dev/braj-loud-poster-snap",
+    "install": "npm install ./kits/loud/poster-snap",
+    "tag": "loud-toggle",
+    "thumb": "/assets/reference-previews/toggle-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "toggle/toggle.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "slider-1": {
+    "licensed": true,
+    "preview": "/kits/loud/ink-volume/index.html",
+    "source": "/kits/loud/ink-volume/component.js",
+    "slug": "ink-volume",
+    "pkg": "@brajesh31-dev/braj-loud-ink-volume",
+    "install": "npm install ./kits/loud/ink-volume",
+    "tag": "loud-slider",
+    "thumb": "/assets/reference-previews/slider-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "slider/slider.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "slider-2": {
+    "licensed": true,
+    "preview": "/kits/loud/poster-range/index.html",
+    "source": "/kits/loud/poster-range/component.js",
+    "slug": "poster-range",
+    "pkg": "@brajesh31-dev/braj-loud-poster-range",
+    "install": "npm install ./kits/loud/poster-range",
+    "tag": "loud-range",
+    "thumb": "/assets/reference-previews/slider-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "range/range.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "slider-3": {
+    "licensed": true,
+    "preview": "/kits/loud/signal-knob/index.html",
+    "source": "/kits/loud/signal-knob/component.js",
+    "slug": "signal-knob",
+    "pkg": "@brajesh31-dev/braj-loud-signal-knob",
+    "install": "npm install ./kits/loud/signal-knob",
+    "tag": "loud-dial",
+    "thumb": "/assets/reference-previews/slider-3.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "dial/dial.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "button-1": {
+    "licensed": true,
+    "preview": "/kits/loud/type-strike/index.html",
+    "source": "/kits/loud/type-strike/component.js",
+    "slug": "type-strike",
+    "pkg": "@brajesh31-dev/braj-loud-type-strike",
+    "install": "npm install ./kits/loud/type-strike",
+    "tag": "loud-button",
+    "thumb": "/assets/reference-previews/button-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "button/button.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "button-2": {
+    "licensed": true,
+    "preview": "/kits/loud/ink-heart/index.html",
+    "source": "/kits/loud/ink-heart/component.js",
+    "slug": "ink-heart",
+    "pkg": "@brajesh31-dev/braj-loud-ink-heart",
+    "install": "npm install ./kits/loud/ink-heart",
+    "tag": "loud-like",
+    "thumb": "/assets/reference-previews/button-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "like/like.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "hold-1": {
+    "licensed": true,
+    "preview": "/kits/loud/pull-to-approve/index.html",
+    "source": "/kits/loud/pull-to-approve/component.js",
+    "slug": "pull-to-approve",
+    "pkg": "@brajesh31-dev/braj-loud-pull-to-approve",
+    "install": "npm install ./kits/loud/pull-to-approve",
+    "tag": "loud-approve",
+    "thumb": "/assets/reference-previews/hold-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "approve/approve.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "hold-2": {
+    "licensed": true,
+    "preview": "/kits/loud/ink-erase-hold/index.html",
+    "source": "/kits/loud/ink-erase-hold/component.js",
+    "slug": "ink-erase-hold",
+    "pkg": "@brajesh31-dev/braj-loud-ink-erase-hold",
+    "install": "npm install ./kits/loud/ink-erase-hold",
+    "tag": "loud-delete",
+    "thumb": "/assets/reference-previews/hold-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "delete/delete.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "choice-1": {
+    "licensed": true,
+    "preview": "/kits/loud/ink-selection/index.html",
+    "source": "/kits/loud/ink-selection/component.js",
+    "slug": "ink-selection",
+    "pkg": "@brajesh31-dev/braj-loud-ink-selection",
+    "install": "npm install ./kits/loud/ink-selection",
+    "tag": "loud-checkbox",
+    "thumb": "/assets/reference-previews/choice-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "checkbox/checkbox.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "tabs-1": {
+    "licensed": true,
+    "preview": "/kits/loud/printed-panels/index.html",
+    "source": "/kits/loud/printed-panels/component.js",
+    "slug": "printed-panels",
+    "pkg": "@brajesh31-dev/braj-loud-printed-panels",
+    "install": "npm install ./kits/loud/printed-panels",
+    "tag": "loud-tabs",
+    "thumb": "/assets/reference-previews/tabs-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "tabs/tabs.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "field-1": {
+    "licensed": true,
+    "preview": "/kits/loud/typewriter-field/index.html",
+    "source": "/kits/loud/typewriter-field/component.js",
+    "slug": "typewriter-field",
+    "pkg": "@brajesh31-dev/braj-loud-typewriter-field",
+    "install": "npm install ./kits/loud/typewriter-field",
+    "tag": "loud-input",
+    "thumb": "/assets/reference-previews/field-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "input/input.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "field-2": {
+    "licensed": true,
+    "preview": "/kits/loud/poster-passcode/index.html",
+    "source": "/kits/loud/poster-passcode/component.js",
+    "slug": "poster-passcode",
+    "pkg": "@brajesh31-dev/braj-loud-poster-passcode",
+    "install": "npm install ./kits/loud/poster-passcode",
+    "tag": "loud-keypad",
+    "thumb": "/assets/reference-previews/field-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "keypad/keypad.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "step-1": {
+    "licensed": true,
+    "preview": "/kits/loud/printed-counter/index.html",
+    "source": "/kits/loud/printed-counter/component.js",
+    "slug": "printed-counter",
+    "pkg": "@brajesh31-dev/braj-loud-printed-counter",
+    "install": "npm install ./kits/loud/printed-counter",
+    "tag": "loud-stepper",
+    "thumb": "/assets/reference-previews/step-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "stepper/stepper.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "step-2": {
+    "licensed": true,
+    "preview": "/kits/loud/burst-stars/index.html",
+    "source": "/kits/loud/burst-stars/component.js",
+    "slug": "burst-stars",
+    "pkg": "@brajesh31-dev/braj-loud-burst-stars",
+    "install": "npm install ./kits/loud/burst-stars",
+    "tag": "loud-rating",
+    "thumb": "/assets/reference-previews/step-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "rating/rating.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "load-1": {
+    "licensed": true,
+    "preview": "/kits/loud/press-meter/index.html",
+    "source": "/kits/loud/press-meter/component.js",
+    "slug": "press-meter",
+    "pkg": "@brajesh31-dev/braj-loud-press-meter",
+    "install": "npm install ./kits/loud/press-meter",
+    "tag": "loud-progress",
+    "thumb": "/assets/reference-previews/load-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "progress/progress.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "load-2": {
+    "licensed": true,
+    "preview": "/kits/loud/ink-countdown/index.html",
+    "source": "/kits/loud/ink-countdown/component.js",
+    "slug": "ink-countdown",
+    "pkg": "@brajesh31-dev/braj-loud-ink-countdown",
+    "install": "npm install ./kits/loud/ink-countdown",
+    "tag": "loud-timer",
+    "thumb": "/assets/reference-previews/load-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "timer/timer.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "agent-1": {
+    "licensed": true,
+    "preview": "/kits/loud/ink-thinking-orb/index.html",
+    "source": "/kits/loud/ink-thinking-orb/component.js",
+    "slug": "ink-thinking-orb",
+    "pkg": "@brajesh31-dev/braj-loud-ink-thinking-orb",
+    "install": "npm install ./kits/loud/ink-thinking-orb",
+    "tag": "loud-orb",
+    "thumb": "/assets/reference-previews/agent-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "orb/orb.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "note-1": {
+    "licensed": true,
+    "preview": "/kits/loud/big-print-toast/index.html",
+    "source": "/kits/loud/big-print-toast/component.js",
+    "slug": "big-print-toast",
+    "pkg": "@brajesh31-dev/braj-loud-big-print-toast",
+    "install": "npm install ./kits/loud/big-print-toast",
+    "tag": "loud-toast",
+    "thumb": "/assets/reference-previews/note-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "toast/toast.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "note-2": {
+    "licensed": true,
+    "preview": "/kits/loud/printed-chat/index.html",
+    "source": "/kits/loud/printed-chat/component.js",
+    "slug": "printed-chat",
+    "pkg": "@brajesh31-dev/braj-loud-printed-chat",
+    "install": "npm install ./kits/loud/printed-chat",
+    "tag": "loud-chat",
+    "thumb": "/assets/reference-previews/note-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "chat/chat.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "note-3": {
+    "licensed": true,
+    "preview": "/kits/loud/paper-bell/index.html",
+    "source": "/kits/loud/paper-bell/component.js",
+    "slug": "paper-bell",
+    "pkg": "@brajesh31-dev/braj-loud-paper-bell",
+    "install": "npm install ./kits/loud/paper-bell",
+    "tag": "loud-bell",
+    "thumb": "/assets/reference-previews/note-3.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "bell/bell.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "list-1": {
+    "licensed": true,
+    "preview": "/kits/loud/printed-inbox/index.html",
+    "source": "/kits/loud/printed-inbox/component.js",
+    "slug": "printed-inbox",
+    "pkg": "@brajesh31-dev/braj-loud-printed-inbox",
+    "install": "npm install ./kits/loud/printed-inbox",
+    "tag": "loud-inbox",
+    "thumb": "/assets/reference-previews/list-1.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "inbox/inbox.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "list-2": {
+    "licensed": true,
+    "preview": "/kits/loud/big-menu/index.html",
+    "source": "/kits/loud/big-menu/component.js",
+    "slug": "big-menu",
+    "pkg": "@brajesh31-dev/braj-loud-big-menu",
+    "install": "npm install ./kits/loud/big-menu",
+    "tag": "loud-dropdown",
+    "thumb": "/assets/reference-previews/list-2.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "dropdown/dropdown.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "list-3": {
+    "licensed": true,
+    "preview": "/kits/loud/paper-upload/index.html",
+    "source": "/kits/loud/paper-upload/component.js",
+    "slug": "paper-upload",
+    "pkg": "@brajesh31-dev/braj-loud-paper-upload",
+    "install": "npm install ./kits/loud/paper-upload",
+    "tag": "loud-drop",
+    "thumb": "/assets/reference-previews/list-3.webp",
+    "provenance": {
+      "repo": "loud-ui",
+      "sha": "c73c05441e15af83542458f3d46ad6f6dfddc2f5",
+      "sourcePath": "drop/drop.js"
+    },
+    "requiredFiles": [
+      "LICENSE-UPSTREAM.txt",
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "play-1": {
+    "licensed": false,
+    "preview": "/kits/loud/push-to-speak/index.html",
+    "source": "/kits/loud/push-to-speak/component.js",
+    "slug": "push-to-speak",
+    "pkg": "@brajesh31-dev/braj-loud-push-to-speak",
+    "install": "npm install ./kits/loud/push-to-speak",
+    "tag": "braj-loud-push-to-speak",
+    "thumb": null,
+    "provenance": null,
+    "visualReconstruction": true,
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "style.css"
+    ]
+  }
+}
