@@ -1,0 +1,4 @@
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){const a=cap(raw?.stops?.[0],5,75,24),b=cap(raw?.stops?.[1],a+5,85,50),c=cap(raw?.stops?.[2],b+5,95,78);return {stops:[a,b,c],selected:cap(raw?.selected,0,2,0),snap:raw?.snap===true||raw?.snap==='true'}}
+export function move(raw,index,position){const v=normalize(raw);if(!Number.isInteger(index)||index<0||index>2)return v;const min=index===0?5:v.stops[index-1]+5,max=index===2?95:v.stops[index+1]-5,n=Number(position),target=v.snap&&Number.isFinite(n)?Math.round(n/5)*5:n;v.stops[index]=cap(target,min,max,v.stops[index]);v.selected=index;return v}
+export function layout(raw){const v=normalize(raw), widths=[v.stops[0],v.stops[1]-v.stops[0],v.stops[2]-v.stops[1],100-v.stops[2]];return {...v,widths}}
