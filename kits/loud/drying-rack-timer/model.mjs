@@ -1,0 +1,5 @@
+const names=['Poster A','Proof B','Cover C'];
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){const slots=names.map((name,i)=>{const s=raw?.slots?.[i],duration=cap(s?.duration,5,120,15+(i*5)),remaining=cap(s?.remaining,0,duration,duration);return {name,duration,remaining,status:remaining===0?'done':s?.status==='running'?'running':'paused'}});return {slots,selected:cap(raw?.selected,0,2,0)}}
+export function act(raw,action,duration){const v=normalize(raw),s=v.slots[v.selected];if(action==='start'){if(s.remaining===0)s.remaining=s.duration;s.status='running'}else if(action==='pause'&&s.remaining>0)s.status='paused';else if(action==='reset'){s.remaining=s.duration;s.status='paused'}else if(action==='duration'&&s.status!=='running'){s.duration=cap(duration,5,120,s.duration);s.remaining=s.duration;s.status='paused'}return v}
+export function tick(raw,seconds){const v=normalize(raw),n=cap(seconds,0,120,0);for(const s of v.slots)if(s.status==='running'){s.remaining=Math.max(0,s.remaining-n);if(s.remaining===0)s.status='done'}return v}
