@@ -1117,5 +1117,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-type-scale-composer": {
+    "title": "Type Scale Composer",
+    "kind": "layout",
+    "description": "Interactive semantic font hierarchy generated from a bounded base and exponential ratio.",
+    "licensed": false,
+    "preview": "/kits/loud/type-scale-composer/index.html",
+    "source": "/kits/loud/type-scale-composer/component.js",
+    "slug": "type-scale-composer",
+    "pkg": "@brajesh31-dev/rumble-type-scale-composer",
+    "install": "npm install ./kits/loud/type-scale-composer",
+    "tag": "rumble-type-scale",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "list-footnote-index": {
+    "title": "Footnote Index",
+    "kind": "list",
+    "description": "Editable local note ledger with linked reference markers, stable IDs and contiguous display numbering on reorder/remove.",
+    "licensed": false,
+    "preview": "/kits/loud/footnote-index/index.html",
+    "source": "/kits/loud/footnote-index/component.js",
+    "slug": "footnote-index",
+    "pkg": "@brajesh31-dev/rumble-footnote-index",
+    "install": "npm install ./kits/loud/footnote-index",
+    "tag": "rumble-footnote-index",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
