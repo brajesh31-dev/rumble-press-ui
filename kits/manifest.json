@@ -955,5 +955,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-color-separation-viewer": {
+    "title": "Color Separation Viewer",
+    "kind": "print",
+    "description": "Original region-based CMYK plate explorer with independent channel visibility, composite and plate-band views.",
+    "licensed": false,
+    "preview": "/kits/loud/color-separation-viewer/index.html",
+    "source": "/kits/loud/color-separation-viewer/component.js",
+    "slug": "color-separation-viewer",
+    "pkg": "@brajesh31-dev/rumble-color-separation-viewer",
+    "install": "npm install ./kits/loud/color-separation-viewer",
+    "tag": "rumble-color-separation",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-page-creep-estimator": {
+    "title": "Page Creep Estimator",
+    "kind": "print",
+    "description": "Interactive booklet thickness and sheet-index creep estimator with exaggerated layered cross-section and compensation.",
+    "licensed": false,
+    "preview": "/kits/loud/page-creep-estimator/index.html",
+    "source": "/kits/loud/page-creep-estimator/component.js",
+    "slug": "page-creep-estimator",
+    "pkg": "@brajesh31-dev/rumble-page-creep-estimator",
+    "install": "npm install ./kits/loud/page-creep-estimator",
+    "tag": "rumble-page-creep",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
