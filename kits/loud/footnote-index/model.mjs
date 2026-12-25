@@ -1,0 +1,7 @@
+const initial=[{id:'n1',text:'First edition proof.'},{id:'n2',text:'Margin dimensions verified.'},{id:'n3',text:'Ink swatches illustrative.'}];
+const clean=v=>typeof v==='string'?v.trim().slice(0,100):'';
+export function normalize(raw={}){const notes=[],seen=new Set;for(const n of (Array.isArray(raw?.notes)?raw.notes:initial).slice(0,8)){if(!n||typeof n.id!=='string'||!/^n[1-9][0-9]{0,3}$/.test(n.id)||seen.has(n.id))continue;const text=clean(n.text);if(!text)continue;notes.push({id:n.id,text});seen.add(n.id)}const selected=notes.some(n=>n.id===raw?.selected)?raw.selected:notes[0]?.id??null;return {notes,selected}}
+export function insert(raw,text){const v=normalize(raw),s=clean(text);if(!s||v.notes.length>=8)return v;let i=1;while(v.notes.some(n=>n.id==='n'+i))i++;const id='n'+i;v.notes.push({id,text:s});v.selected=id;return v}
+export function shift(raw,direction){const v=normalize(raw),i=v.notes.findIndex(n=>n.id===v.selected),j=i+direction;if(i>=0&&j>=0&&j<v.notes.length&&Math.abs(direction)===1)[v.notes[i],v.notes[j]]=[v.notes[j],v.notes[i]];return v}
+export function remove(raw){const v=normalize(raw),i=v.notes.findIndex(n=>n.id===v.selected);if(i>=0){v.notes.splice(i,1);v.selected=v.notes[Math.min(i,v.notes.length-1)]?.id??null}return v}
+export function index(raw){const v=normalize(raw);return {...v,entries:v.notes.map((n,i)=>({...n,number:i+1})),active:v.notes.findIndex(n=>n.id===v.selected)+1}}
