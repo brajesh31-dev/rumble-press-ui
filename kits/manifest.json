@@ -1927,5 +1927,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-press-temperature-band": {
+    "title": "Press Temperature Band",
+    "kind": "print",
+    "description": "A local reference range with an independent reading, visible moving needle, exact inclusive limits and deviation.",
+    "licensed": false,
+    "preview": "/kits/loud/press-temperature-band/index.html",
+    "source": "/kits/loud/press-temperature-band/component.js",
+    "slug": "press-temperature-band",
+    "pkg": "@brajesh31-dev/rumble-press-temperature-band",
+    "install": "npm install ./kits/loud/press-temperature-band",
+    "tag": "rumble-press-temperature",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-leading-caliper": {
+    "title": "Leading Caliper",
+    "kind": "layout",
+    "description": "Actual line-height proof with independently editable type size, leading and sample line count, visible caliper and guides.",
+    "licensed": false,
+    "preview": "/kits/loud/leading-caliper/index.html",
+    "source": "/kits/loud/leading-caliper/component.js",
+    "slug": "leading-caliper",
+    "pkg": "@brajesh31-dev/rumble-leading-caliper",
+    "install": "npm install ./kits/loud/leading-caliper",
+    "tag": "rumble-leading-caliper",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
