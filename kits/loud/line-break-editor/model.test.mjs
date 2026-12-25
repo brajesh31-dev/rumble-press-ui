@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,toggle,compose} from './model.mjs';
+test('independent breaks produce exact line reconstruction and explicit widow',()=>{let s=toggle({text:'MAKE NOISE IN INK'},2);s=toggle(s,3);assert.deepEqual(compose(s).lines,['MAKE NOISE','IN','INK']);assert.equal(compose(s).widow,true);assert.deepEqual(compose(toggle(s,3)).lines,['MAKE NOISE','IN INK'])});
+test('break indices are normalized, unique and bounded to word boundaries',()=>{assert.deepEqual(normalize({text:' a   b c ',breaks:[2,1,1,0,3,'2']}),{text:'a b c',breaks:[1,2]})});
+test('empty input results in no lines; word count and length bounded',()=>{assert.deepEqual(compose({text:' '}).lines,[]);assert.equal(compose({text:'x '.repeat(20)}).words.length,12);assert.equal(compose({text:'a'.repeat(100)}).words[0].length,24)});
