@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,contrast,luminance} from './model.mjs';
+test('white black ratio is 21, identical colors ratio 1 and symmetric',()=>{assert.equal(contrast({fg:'#000000',bg:'#FFFFFF'}).ratio,21);assert.equal(contrast({fg:'#777777',bg:'#777777'}).ratio,1);assert.equal(contrast({fg:'#FFFFFF',bg:'#000000'}).ratio,21)});
+test('large-text comparison threshold differs without changing computed ratio',()=>{const a=contrast({fg:'#888888',bg:'#FFFFFF'}),b=contrast({...a,large:true});assert.equal(a.ratio,b.ratio);assert.equal(a.threshold,4.5);assert.equal(b.threshold,3);assert.equal(a.passes,false);assert.equal(b.passes,true)});
+test('invalid color fields sanitize and luminance exact endpoints',()=>{assert.deepEqual(normalize({fg:'url(x)',bg:'bad'}),normalize());assert.equal(luminance('#000000'),0);assert.equal(luminance('#FFFFFF'),1)});
