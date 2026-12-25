@@ -1,0 +1,3 @@
+const formats={short:{title:16,code:8},wide:{title:26,code:12},tall:{title:20,code:10}};
+export function normalize(raw={}){return {title:typeof raw?.title==='string'?raw.title.slice(0,40):'RUMBLE PRESS',code:typeof raw?.code==='string'?raw.code.slice(0,18):'RP-001',format:Object.hasOwn(formats,raw?.format)?raw.format:'short'}}
+export function inspect(raw){const v=normalize(raw),limit=formats[v.format],issues=[];if(!v.title.trim())issues.push('TITLE REQUIRED');else if(v.title.length>limit.title)issues.push('TITLE TOO LONG');if(!v.code.trim())issues.push('CODE REQUIRED');else if(!/^[A-Z0-9-]+$/.test(v.code))issues.push('CODE CHARACTERS');else if(v.code.length>limit.code)issues.push('CODE TOO LONG');return {...v,limit,issues,valid:issues.length===0}}
