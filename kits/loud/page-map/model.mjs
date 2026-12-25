@@ -1,0 +1,4 @@
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){const count=cap(raw?.count,1,48,12);return {count,page:cap(raw?.page,1,count,4),mode:raw?.mode==='spread'?'spread':'single'}}
+export function spread(raw){const v=normalize(raw),left=v.page===1?null:v.page%2===0?v.page:v.page-1,right=v.page===1?1:left+1<=v.count?left+1:null;return {...v,left,right}}
+export function navigate(raw,direction){const v=normalize(raw);if(![-1,1].includes(direction))return v;if(v.mode==='single')return normalize({...v,page:v.page+direction});const s=spread(v);if(direction===1)return normalize({...v,page:s.right===null?v.count:Math.min(v.count,s.right+1)});return normalize({...v,page:s.left===null?1:Math.max(1,s.left-2)})}
