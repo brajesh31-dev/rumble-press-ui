@@ -1,0 +1,6 @@
+export const GROUPS=[{id:'art',title:'ARTWORK',items:[{id:'bleed',label:'Bleed set'},{id:'fonts',label:'Fonts checked'},{id:'images',label:'Images checked'}]},{id:'press',title:'PRESS',items:[{id:'stock',label:'Stock selected'},{id:'inks',label:'Inks proofed'},{id:'trim',label:'Trim checked'}]}];
+const ids=GROUPS.flatMap(g=>g.items.map(i=>i.id));
+export function normalize(raw={}){return {checked:Array.isArray(raw?.checked)?ids.filter(id=>raw.checked.includes(id)):[],group:['all','art','press'].includes(raw?.group)?raw.group:'all'}}
+export function toggle(raw,id){const v=normalize(raw);if(!ids.includes(id))return v;return normalize({...v,checked:v.checked.includes(id)?v.checked.filter(x=>x!==id):[...v.checked,id]})}
+export function groupSet(raw,group,on){const v=normalize(raw),active=group==='all'?ids:GROUPS.find(g=>g.id===group)?.items.map(i=>i.id)??[];return normalize({...v,checked:on?[...v.checked,...active]:v.checked.filter(x=>!active.includes(x))})}
+export function progress(raw){const v=normalize(raw),groups=GROUPS.map(g=>({...g,done:g.items.filter(i=>v.checked.includes(i.id)).length,total:g.items.length}));return {...v,groups,done:v.checked.length,total:ids.length,complete:v.checked.length===ids.length}}
