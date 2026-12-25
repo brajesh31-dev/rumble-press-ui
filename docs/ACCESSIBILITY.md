@@ -83,6 +83,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Press Temperature Band: three independently labeled native sliders with explicit band membership, limits and deviation.
 - Leading Caliper: native size, leading and line-count controls; explicit measurements, potential overlap warning and reduced-motion proof.
 
+- Column Balance: labeled native split slider, accessible optimize button, explicit column height totals and current/best absolute difference.
+- Word Spacing Proof: local labeled text input and two native ranges, explicit separate spacing contributions with actual typographic samples.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
