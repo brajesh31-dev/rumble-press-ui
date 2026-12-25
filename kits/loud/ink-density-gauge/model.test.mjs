@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,assess} from './model.mjs';
+test('classifies both exact tolerance boundaries',()=>{for(const density of [1.28,1.52])assert.equal(assess({density,target:1.4,tolerance:.12}).status,'within');assert.equal(assess({density:1.27}).status,'low');assert.equal(assess({density:1.53}).status,'high')});
+test('defaults and clamps invalid readings without allowing negative density',()=>assert.deepEqual(normalize({density:-3,target:'bad',tolerance:10}),{density:0,target:1.4,tolerance:.5}));
+test('bands stay inside gauge domain with signed offsets',()=>{assert.equal(assess({density:0,target:0,tolerance:.5}).low,0);assert.equal(assess({density:2.5,target:2.5,tolerance:.5}).high,2.5);assert.equal(assess({density:1.21,target:1.4}).offset,-.19)});
