@@ -50,6 +50,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Proof Checklist: native checked state, explicit filters, group-specific actions and overall progressbar value.
 - Drying Rack Timer: native slot/action buttons, exact status and remaining time, accessible completion meter and silent lifecycle cleanup.
 
+- Trapping Inspector: two native numeric range controls, pressed extension-direction selection and readable gap/meet/overlap result.
+- Sheet Stock Selector: native stock selector and bed fields, rotation action, text fit/clearance warning and reduced-motion rectangle.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
