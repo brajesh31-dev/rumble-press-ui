@@ -1,19 +1,40 @@
 # Rumble Press UI
 
-> Bold ink, halftone and print impacts.
+**Early 24-control preview · target 94 distinct components**
 
-Rumble Press is the first standalone themed kit extracted from [Braj Studio UI](https://github.com/brajesh31-dev/braj-studio-ui), maintained by Brajesh Kumar.
+Rumble Press is the first standalone themed component library extracted from Braj Studio UI's component index. Its bold ink, printed lettering, halftone texture and physical kinetic effects remain in their original independent visual component folders.
 
-**Status:** work in progress. The source catalog contains 24 real component implementations. This standalone repository is being initialized with those components and will be expanded with 70 original interaction patterns for a target of 94 components. No completed deployment or package release is claimed yet.
+[Source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Rumble Press component documentation](kits/loud/README.md)
 
-## Design
+## Preview status
 
-Rumble Press combines physical printed lettering, high-contrast ink, halftone accents, deliberate mechanical motion and direct interactive feedback. Each component stands alone in its own directory with usage documentation, package metadata and a browser preview. Visual demos are intentionally silent.
+This initial standalone source preview includes the 24 actual recovered Rumble Press component implementations. The expansion target is 94, including 70 new original, distinct print-oriented interaction patterns. This is not a completed 94-component collection. GitHub Pages deploys only after its actual browser and source gates pass. Individual code package and release publication is pending.
 
-## Source and license
+## Design and installation
 
-The 23 inherited MIT implementations retain attribution to Justin Finkelman, upstream commit `c73c05441e15af83542458f3d46ad6f6dfddc2f5` and their individual upstream notices. Push to Speak is an independent silent visual reconstruction. Original additions are separately identified. No rights over third-party artwork, music or recordings are claimed.
+Serve the root over HTTP to discover all controls in the standalone gallery. Each component retains a separate folder with npm metadata, documented custom-element tag, actual browser preview and attribution. Use the actual component-level local npm command, for example:
 
-## Development
+```sh
+git clone https://github.com/brajesh31-dev/rumble-press-ui.git
+cd rumble-press-ui
+npm install ./kits/loud/poster-snap
+npm run check
+npm run serve
+```
 
-Verified source and installation commands will be added incrementally, one meaningful file per commit, on the `main` branch.
+| Visual | Component |
+| --- | --- |
+| <img src="assets/reference-previews/toggle-1.webp" width="120" alt="Poster Snap visual preview"> | [Poster Snap](kits/loud/poster-snap/README.md) |
+| <img src="assets/reference-previews/slider-1.webp" width="120" alt="Ink Volume preview"> | [Ink Volume](kits/loud/ink-volume/README.md) |
+| <img src="assets/reference-previews/tabs-1.webp" width="120" alt="Printed Panels preview"> | [Printed Panels](kits/loud/printed-panels/README.md) |
+| <img src="assets/reference-previews/choice-1.webp" width="120" alt="Ink Selection preview"> | [Ink Selection](kits/loud/ink-selection/README.md) |
+
+See the complete 24-row [kit index](kits/loud/README.md) for independent install commands.
+
+## Attribution
+
+23 visual implementations are based on Justin Finkelman's MIT-licensed loud-ui source at commit c73c05441e15af83542458f3d46ad6f6dfddc2f5. The original notices are included independently. Source preview artwork attribution is in assets/reference-previews/LICENSE.txt. Push to Speak is an independent silent reconstruction and does not contain unavailable original media or code. All demonstrations omit audio and are designed for local visual interaction.
+
+## Verification and expansion
+
+Static verification checks every inherited manifest path, package, license, visual source syntax, silence and unique component identity. Hosted Chromium verifies the actual gallery, all independent previews and real inherited state transitions (toggle, slider, checkbox, tabs, and silent voice). New originals will be integrated with their own documented APIs, focused tests, browser checks and original-code-only package staging. The local source gallery is a preview until the remote deployment is confirmed.
