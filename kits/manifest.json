@@ -1333,5 +1333,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "list-proof-checklist": {
+    "title": "Proof Checklist",
+    "kind": "list",
+    "description": "Grouped local preflight checklist with independent item status, filtered group actions and exact overall completion.",
+    "licensed": false,
+    "preview": "/kits/loud/proof-checklist/index.html",
+    "source": "/kits/loud/proof-checklist/component.js",
+    "slug": "proof-checklist",
+    "pkg": "@brajesh31-dev/rumble-proof-checklist",
+    "install": "npm install ./kits/loud/proof-checklist",
+    "tag": "rumble-proof-checklist",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-drying-rack-timer": {
+    "title": "Drying Rack Timer",
+    "kind": "print",
+    "description": "Three independent local silent rack countdowns with real elapsed time, per-slot start/pause/reset and lifecycle cleanup.",
+    "licensed": false,
+    "preview": "/kits/loud/drying-rack-timer/index.html",
+    "source": "/kits/loud/drying-rack-timer/component.js",
+    "slug": "drying-rack-timer",
+    "pkg": "@brajesh31-dev/rumble-drying-rack-timer",
+    "install": "npm install ./kits/loud/drying-rack-timer",
+    "tag": "rumble-drying-rack",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
