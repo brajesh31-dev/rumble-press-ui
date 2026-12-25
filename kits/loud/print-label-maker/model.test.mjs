@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,inspect} from './model.mjs';
+test('changing format changes real character validation without losing text',()=>{const s={title:'A'.repeat(20),code:'RP-001',format:'short'};assert.equal(inspect(s).valid,false);assert.equal(inspect({...s,format:'wide'}).valid,true);assert.equal(normalize(s).title.length,20)});
+test('code is required and constrained to uppercase letters digits hyphen',()=>{assert.deepEqual(inspect({title:'Label',code:'abc_1'}).issues,['CODE CHARACTERS']);assert.equal(inspect({title:' ',code:''}).valid,false);assert.equal(inspect({title:'A',code:'A-12'}).valid,true)});
+test('unknown formats and long input are bounded',()=>{const s=normalize({format:'__proto__',title:'a'.repeat(100),code:'X'.repeat(100)});assert.equal(s.format,'short');assert.equal(s.title.length,40);assert.equal(s.code.length,18)});
