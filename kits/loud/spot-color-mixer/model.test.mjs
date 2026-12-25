@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,mix} from './model.mjs';
+test('endpoint blends reproduce exact endpoints and masses',()=>{assert.equal(mix({ratio:100}).hex,mix({ratio:100}).hexA);assert.equal(mix({ratio:0}).hex,mix({ratio:0}).hexB);assert.equal(mix({ratio:0}).massA,0)});
+test('weights sum to total at every integer ratio',()=>{for(let ratio=0;ratio<=100;ratio++)assert.equal(Math.round((mix({ratio,total:157}).massA+mix({ratio,total:157}).massB)*100),15700)});
+test('swapping inks and complemented ratio preserves blend; invalid keys fallback',()=>{const x=mix({a:'blue',b:'paper',ratio:37}),y=mix({a:'paper',b:'blue',ratio:63});assert.equal(x.hex,y.hex);assert.equal(normalize({a:'__proto__',total:0}).a,'magenta');assert.equal(normalize({total:0}).total,1)});
