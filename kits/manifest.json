@@ -1009,5 +1009,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-die-cut-outline": {
+    "title": "Die-Cut Outline",
+    "kind": "layout",
+    "description": "Five-vertex keyboard/pointer outline editor with actual geometric crossing and area validation.",
+    "licensed": false,
+    "preview": "/kits/loud/die-cut-outline/index.html",
+    "source": "/kits/loud/die-cut-outline/component.js",
+    "slug": "die-cut-outline",
+    "pkg": "@brajesh31-dev/rumble-die-cut-outline",
+    "install": "npm install ./kits/loud/die-cut-outline",
+    "tag": "rumble-die-cut-outline",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-binding-margin-planner": {
+    "title": "Binding Margin Planner",
+    "kind": "layout",
+    "description": "Configurable facing-page diagram with independent page size, mirrored margins and positive content constraints.",
+    "licensed": false,
+    "preview": "/kits/loud/binding-margin-planner/index.html",
+    "source": "/kits/loud/binding-margin-planner/component.js",
+    "slug": "binding-margin-planner",
+    "pkg": "@brajesh31-dev/rumble-binding-margin-planner",
+    "install": "npm install ./kits/loud/binding-margin-planner",
+    "tag": "rumble-binding-margin",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
