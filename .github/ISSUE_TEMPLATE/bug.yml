@@ -1,0 +1,20 @@
+name: Component bug
+description: Report a reproducible visual or interaction defect
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component URL or slug
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected and observed behavior
+      description: Include input method, browser and viewport. Do not share confidential information.
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Keyboard, focus, motion or assistive-technology impact
