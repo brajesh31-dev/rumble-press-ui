@@ -62,6 +62,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Headline Fit: native editable specimen, width/size ranges, pressed auto fit and actual measured fit text.
 - Tab Stop Ruler: three independently labeled native handles, keyboard/numeric alternatives, pointer capture cleanup and readable exact stop positions.
 
+- Glyph Specimen: native search and labeled glyph buttons, Unicode text, grid arrow keys and focus restoration.
+- Line Break Editor: native individually labeled break buttons, pressed state, text warning and focus preservation.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
