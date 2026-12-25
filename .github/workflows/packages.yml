@@ -1,0 +1,40 @@
+name: Publish verified original code packages
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish eligible original-only packages to GitHub Packages
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  packages: write
+jobs:
+  verify-and-stage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://npm.pkg.github.com
+          scope: '@brajesh31-dev'
+      - run: npm run check
+      - name: Validate actual browser interaction
+        run: |
+          npm ci --prefix tools/test-runtime --ignore-scripts --no-audit --no-fund
+          tools/test-runtime/node_modules/.bin/playwright install --only-shell chromium
+          node tools/browser-check.cjs
+      - run: node tools/prepare-code-packages.cjs
+      - name: Publish requested original packages only
+        if: inputs.publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          for package in dist/code-only/*/package.json; do
+            directory="$(dirname "$package")"
+            (cd "$directory" && npm publish --registry=https://npm.pkg.github.com --access public)
+          done
