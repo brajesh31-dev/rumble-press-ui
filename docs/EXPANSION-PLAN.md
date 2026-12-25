@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty-two original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -39,17 +39,17 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 28. Caption Anchor — actual relational caption placement and boundary checks.
 29. Swatch Ledger — validated RGB names/values and stable ordering.
 30. Editorial Priority Matrix — independent impact/effort axes and classification.
+31. Proof Checklist — group-specific local checklist state.
+32. Drying Rack Timer — independent elapsed-time rack countdowns.
 
 ## Planned production and print controls
-31. Trapping Inspector — constrained overlap in a two-color proof.
-32. Registration Grid — multi-point offset comparison with reset.
-33. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
-34. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
-35. Press Temperature Band — select and track a reference band, no real equipment.
-36. Drying Rack Timer — multi-slot print drying timer with local state.
-37. Ink Inventory Tray — quantity adjustments with low-stock classification.
-38. Job Waste Ratio — input good/reject counts and computed waste ratio.
-39. Proof Checklist — grouped deterministic completion state.
+33. Trapping Inspector — constrained overlap in a two-color proof.
+34. Registration Grid — multi-point offset comparison with reset.
+35. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
+36. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
+37. Press Temperature Band — select and track a reference band, no real equipment.
+38. Ink Inventory Tray — quantity adjustments with low-stock classification.
+39. Job Waste Ratio — input good/reject counts and computed waste ratio.
 
 ## Typography and editorial controls
 
