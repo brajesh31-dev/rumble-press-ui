@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const manifest=JSON.parse(fs.readFileSync(path.join(root,'kits/manifest.json'),'utf8'));
+const origin='https://brajesh31-dev.github.io/rumble-press-ui/';
+const urls=[origin,...Object.values(manifest).map(x=>new URL(x.preview.replace(/^\//,''),origin).href)];
+assert.equal(new Set(urls).size,urls.length);for(const item of Object.values(manifest))assert(fs.statSync(path.join(root,item.preview.slice(1))).isFile());
+const xmlEscape=x=>x.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'  <url><loc>'+xmlEscape(u)+'</loc></url>').join('\n')+'\n</urlset>\n';
+const robots='User-agent: *\nAllow: /rumble-press-ui/\nSitemap: '+origin+'sitemap.xml\n';
+const dest=path.resolve(root,process.argv[2]||'dist/site-metadata');assert(dest.startsWith(root+path.sep),'site-metadata output must stay inside repository');fs.mkdirSync(dest,{recursive:true});fs.writeFileSync(path.join(dest,'sitemap.xml'),sitemap);fs.writeFileSync(path.join(dest,'robots.txt'),robots);
+console.log(`${urls.length} actual canonical gallery/standalone URLs written to sitemap.xml`);
+// Apply canonical metadata to deployed standalone previews, not immutable source/package files.
+const siteArg=process.argv.indexOf('--apply-site');if(siteArg>=0){const site=path.resolve(root,process.argv[siteArg+1]||'_site');assert(site.startsWith(root+path.sep));const attrEscape=x=>String(x).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');for(const item of Object.values(manifest)){const f=path.join(site,item.preview.slice(1));let html=fs.readFileSync(f,'utf8');const url=new URL(item.preview.replace(/^\//,''),origin).href;assert(/<\/head>/i.test(html),'Preview missing head: '+item.slug);assert(!/rel=["']canonical["']/i.test(html),'Unexpected canonical in source: '+item.slug);const desc=item.description||`${item.slug.replace(/-/g,' ')} interactive Rumble Press UI component.`;const descMeta=/<meta\s+name=["']description["']/i.test(html)?'':`<meta name="description" content="${attrEscape(desc)}">`;const metadata=`<link rel="canonical" href="${attrEscape(url)}">${descMeta}<meta property="og:title" content="${attrEscape(item.title||item.slug.replace(/-/g,' '))} | Rumble Press UI"><meta property="og:url" content="${attrEscape(url)}"><meta property="og:image" content="${origin}assets/social-card.png"><meta name="twitter:card" content="summary_large_image">`;html=html.replace(/<\/head>/i,metadata+'</head>');fs.writeFileSync(f,html);assert(html.includes(`rel="canonical" href="${url}"`))}console.log(`${Object.keys(manifest).length} deployed standalone previews have exact canonical/social metadata.`)}
