@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Eighteen original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -27,12 +27,13 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 17. Color Separation Viewer — isolate CMYK layers and inspect output coverage.
 18. Page Creep Estimator — simple booklet paper-thickness compensation estimate.
 
+19. Die-Cut Outline — editable polygon handles, shape validity and reset.
+20. Binding Margin Planner — facing-page gutter and outer-margin measurements.
+
 ## Planned production and print controls
-19. Trapping Inspector — constrained overlap in a two-color proof.
-20. Registration Grid — multi-point offset comparison with reset.
-21. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
-22. Die-Cut Outline — editable polygon handles, shape validity and reset.
-23. Binding Margin Planner — facing-page gutter and outer-margin measurements.
+21. Trapping Inspector — constrained overlap in a two-color proof.
+22. Registration Grid — multi-point offset comparison with reset.
+23. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
 24. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
 25. Press Temperature Band — select and track a reference band, no real equipment.
 26. Drying Rack Timer — multi-slot print drying timer with local state.
