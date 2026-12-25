@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {ASSETS,normalize,catalog} from './model.mjs';
+test('category and query intersect, sorting order changes only matches',()=>{assert.deepEqual(catalog({kind:'layout',order:'title'}).matches.map(a=>a.id),['a5','a3']);assert.deepEqual(catalog({kind:'layout',query:'panel'}).matches.map(a=>a.id),['a3']);assert.equal(catalog({kind:'poster',query:'panel'}).matches.length,0)});
+test('selection persists when filtered out and all assets remain unchanged',()=>{const r=catalog({selected:'a2',kind:'poster'});assert.equal(r.current.id,'a2');assert(!r.matches.some(a=>a.id==='a2'));assert.equal(ASSETS[0].id,'a1')});
+test('invalid query/state sanitized and asset names are unique',()=>{assert.deepEqual(normalize({selected:'x',kind:'bad',order:'bad'}),{query:'',kind:'all',order:'original',selected:'a1'});assert.equal(new Set(ASSETS.map(a=>a.title)).size,6)});
