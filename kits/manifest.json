@@ -1765,5 +1765,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-job-waste-ratio": {
+    "title": "Job Waste Ratio",
+    "kind": "print",
+    "description": "Computed local reject percentage with independently editable counts, true threshold marker and explicit zero-total handling.",
+    "licensed": false,
+    "preview": "/kits/loud/job-waste-ratio/index.html",
+    "source": "/kits/loud/job-waste-ratio/component.js",
+    "slug": "job-waste-ratio",
+    "pkg": "@brajesh31-dev/rumble-job-waste-ratio",
+    "install": "npm install ./kits/loud/job-waste-ratio",
+    "tag": "rumble-job-waste",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-asset-contact-sheet": {
+    "title": "Asset Contact Sheet",
+    "kind": "layout",
+    "description": "Searchable category-filtered/sortable contact sheet of six original geometric preview assets with stable selection.",
+    "licensed": false,
+    "preview": "/kits/loud/asset-contact-sheet/index.html",
+    "source": "/kits/loud/asset-contact-sheet/component.js",
+    "slug": "asset-contact-sheet",
+    "pkg": "@brajesh31-dev/rumble-asset-contact-sheet",
+    "install": "npm install ./kits/loud/asset-contact-sheet",
+    "tag": "rumble-asset-contact",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
