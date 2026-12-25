@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,n)):f};
+export function normalize(raw={}){const sheets=Math.round(cap(raw?.sheets,1,40,12));return {sheets,sheet:Math.round(cap(raw?.sheet,1,sheets,6)),caliper:Math.round(cap(raw?.caliper,.04,.5,.12)*1000)/1000,view:raw?.view==='compensated'?'compensated':'raw'}}
+export function estimate(raw){const v=normalize(raw),displacement=Math.round((v.sheet-1)*v.caliper*1000)/1000,maximum=Math.round((v.sheets-1)*v.caliper*1000)/1000;return {...v,displacement,maximum,displayShift:v.view==='compensated'?0:displacement}}
