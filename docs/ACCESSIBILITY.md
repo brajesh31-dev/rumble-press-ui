@@ -20,6 +20,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Ink Density Gauge: native ranges with explicit labels, signed numeric offset, band verdict and motion-safe gauge needle.
 - Spot Color Mixer: native selects/range/batch input with gram/hex outputs and complementary swap button.
 
+- Knockout Proof: native coordinate sliders, explicit mode buttons, exact textual ink-area and overlap results.
+- Halftone Screen: native labeled parameter sliders, shape selection with pressed state, vector proof label and text output.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
