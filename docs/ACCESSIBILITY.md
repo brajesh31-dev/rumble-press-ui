@@ -17,6 +17,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Dot Gain Curve: native labeled knot/sample ranges, text output and gain, graph label and motion-safe marker.
 - Press Queue: drag alternatives through explicit move arrows, native lifecycle buttons, status text and focus restoration.
 
+- Ink Density Gauge: native ranges with explicit labels, signed numeric offset, band verdict and motion-safe gauge needle.
+- Spot Color Mixer: native selects/range/batch input with gram/hex outputs and complementary swap button.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
