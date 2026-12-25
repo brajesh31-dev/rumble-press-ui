@@ -70,9 +70,10 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 55. Column Balance — ordered block allocation, true exhaustive maximum balance.
 56. Word Spacing Proof — actual CSS word and letter spacing in separate live comparison.
 
+57. Hanging Indent — actual logical CSS first-line hanging offset and independent continuation margin.
+58. Drop Cap Composer — real floated capital with independent line span and gutter.
+
 ## Typography and editorial controls
-57. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-58. Paragraph Width Split — resizable two-column paragraph layout.
 59. Citation Marker — select citation anchor and update linked detail.
 60. Epigraph Layout — choose quote block alignments and width.
 61. Story Deck Sorter — prioritize editable editorial story cards.
