@@ -104,6 +104,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Sticker Placement: native selection/ranges and keyboard/pointer movement, independent pressed state, explicit collision count and reset.
 - Ruler Units: labeled numeric and unit controls with three explicit converted outputs, common physical bound and reduced-motion capped illustration.
 
+- Issue Number Selector: labeled year/season/issue controls, named season navigation and disabled range endpoints, pressed format state and explicit identifier.
+- Pagination Marker: native page buttons, aria-current page state, inert text gaps, endpoint disablement, retained focus and explicit current/total output.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
