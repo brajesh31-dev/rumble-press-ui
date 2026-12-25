@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Forty-eight original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Fifty original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -57,33 +57,33 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 46. Grid Snap Tool — bounded independent two-axis tile placement and adjustable interval.
 47. Job Waste Ratio — exact accepted/rejected ratio and reference threshold.
 48. Asset Contact Sheet — stable selection with original local geometric thumbnails, search and sort.
+49. Spread Divider — true two-panel resize, pointer and keyboard.
+50. Print Label Maker — real format-specific local text validation.
 
 ## Planned production and print controls
-49. Press Temperature Band — select and track a reference band, no real equipment.
+51. Press Temperature Band — select and track a reference band, no real equipment.
 
 ## Typography and editorial controls
 
-50. Leading Caliper — line-height adjustment and vertical spacing meter.
-51. Rag Balance — adjustable column width and measure/widow warning.
-52. Font Size Strip — stepped scale generator with semantic sizes.
-53. Word Spacing Proof — distinguish word from letter spacing in a sample.
-54. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-55. Paragraph Width Split — resizable two-column paragraph layout.
-56. Citation Marker — select citation anchor and update linked detail.
-57. Epigraph Layout — choose quote block alignments and width.
-58. Story Deck Sorter — prioritize editable editorial story cards.
-59. Headlines Compare — compare two headings without destructive edits.
+52. Leading Caliper — line-height adjustment and vertical spacing meter.
+53. Rag Balance — adjustable column width and measure/widow warning.
+54. Font Size Strip — stepped scale generator with semantic sizes.
+55. Word Spacing Proof — distinguish word from letter spacing in a sample.
+56. Hanging Indent — interactive indent/ruler for hanging paragraphs.
+57. Paragraph Width Split — resizable two-column paragraph layout.
+58. Citation Marker — select citation anchor and update linked detail.
+59. Epigraph Layout — choose quote block alignments and width.
+60. Story Deck Sorter — prioritize editable editorial story cards.
+61. Headlines Compare — compare two headings without destructive edits.
 
 ## Layout and studio controls
 
-60. Masthead Alignment — draggable axes and edge snap.
-61. Page Number Positioner — choose actual anchor placement.
-62. Picture Frame Crop — constrained aspect-ratio crop and reset.
-63. Spread Divider — drag editorial split-pane while retaining keyboard support.
-64. Safe Area Overlay — visible content/paper boundary and warning.
-65. Sticker Placement — snap multiple independent sticker objects to page.
-66. Ruler Units — convert point/mm/inch precisely.
-67. Print Label Maker — local editable label with validation and character count.
+62. Masthead Alignment — draggable axes and edge snap.
+63. Page Number Positioner — choose actual anchor placement.
+64. Picture Frame Crop — constrained aspect-ratio crop and reset.
+65. Safe Area Overlay — visible content/paper boundary and warning.
+66. Sticker Placement — snap multiple independent sticker objects to page.
+67. Ruler Units — convert point/mm/inch precisely.
 68. Issue Number Selector — structured year/edition state.
 69. Paper Texture Sampler — choose distinctly rendered local textures.
 70. Pagination Marker — configurable navigation with bounded page counts.
