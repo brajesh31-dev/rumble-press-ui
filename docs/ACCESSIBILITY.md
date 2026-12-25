@@ -32,6 +32,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Die-Cut Outline: labeled vertex buttons and numeric inputs, explicit selected state, arrow/Shift accelerators and pointer-capture cleanup.
 - Binding Margin Planner: six native numeric fields, pressed binding direction and exact readable content dimensions.
 
+- Letterpress Kerning Bench: native pair buttons and range inputs, explicit selected pair and spacing outputs without color dependence.
+- Column Grid Composer: native column buttons with width/weight labels, pressed state, focus restoration and exact numeric track sizes.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
