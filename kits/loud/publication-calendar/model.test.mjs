@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {days,calendar,move,monthShift} from './model.mjs';
+test('Gregorian leap years handled including century exception',()=>{assert.equal(days(2024,2),29);assert.equal(days(2100,2),28);assert.equal(calendar({year:2024,month:2,day:31}).day,29)});
+test('month shifts clamp day and day move crosses years',()=>{assert.deepEqual(monthShift({year:2026,month:1,day:31},1),{year:2026,month:2,day:28});assert.deepEqual(move({year:2026,month:12,day:31},1),{year:2027,month:1,day:1})});
+test('calendar emits correct Monday-first offset and bounded ISO date',()=>{assert.equal(calendar({year:2026,month:12,day:25}).start,1);assert.equal(calendar({year:2026,month:12,day:25}).iso,'2026-12-25');assert.deepEqual(move({year:2100,month:12,day:31},1),{year:2100,month:12,day:31})});
