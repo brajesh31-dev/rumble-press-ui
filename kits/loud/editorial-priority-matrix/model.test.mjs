@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,assign,classify} from './model.mjs';
+test('classification follows independent impact/effort threshold',()=>{for(const [x,y,q] of [[7,2,'quick'],[7,8,'major'],[2,8,'review'],[2,2,'minor']])assert.equal(classify(assign(normalize(),'p1',x,y)).current.quadrant,q)});
+test('editing one item does not alter other items or title identity',()=>{const a=normalize(),b=assign(a,'p2',9,10);assert.equal(b.items[1].title,'Studio notes');assert.deepEqual(b.items[0],a.items[0]);assert.equal(b.selected,'p2')});
+test('bounds and fixed item identity are preserved',()=>{const s=normalize({selected:'invalid',items:[{id:'p1',impact:999,effort:-1,title:'spoof'}]});assert.deepEqual(s.items[0],{id:'p1',title:'Cover story',impact:10,effort:0});assert.equal(s.selected,'p1')});
