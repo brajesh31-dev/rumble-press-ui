@@ -56,6 +56,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Registration Grid: four native independently labeled markers, arrow key controls, separate X/Y ranges, explicit point/global alignment and radial error.
 - Plate Rotation Lock: native angle range, pressed lock state, explicit direction buttons, raw and effective angle text and motion reduction.
 
+- Ink Inventory Tray: labeled reservoir buttons with exact quantity/low state, native batch/threshold fields and reduced-motion fill.
+- Annotation Pinboard: native marker buttons and numeric controls, keyboard alternatives, safe text and pointer-capture cleanup.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
