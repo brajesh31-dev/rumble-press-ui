@@ -71,6 +71,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Text Wrap Ruler: native textarea and width/font ranges with actual measured line count, explicit overflow and widow text.
 - Grid Snap Tool: native draggable tile with keyboard/numeric alternatives, exact coordinates, pressed snap state and pointer cleanup.
 
+- Job Waste Ratio: native labeled accepted/reject/limit inputs, textual empty/threshold result and reduced-motion direct bar.
+- Asset Contact Sheet: native search/category/order controls, explicit preview pressed state, stable selection, text count and focus restoration.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
