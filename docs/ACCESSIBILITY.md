@@ -38,6 +38,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Type Scale Composer: labeled numeric inputs, exact semantic token text, pressed level buttons and reduced-motion font transitions.
 - Footnote Index: two linked native reference/row button views, stable identities, focus restoration and live numbering.
 
+- Page Map: native page buttons with current-page semantics, arrow-grid navigation, accessible count and mode and focus restoration.
+- Baseline Grid: labeled interval/leading/offset ranges, pressed snap state, visible signed error differences and reduced-motion adjustment.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
