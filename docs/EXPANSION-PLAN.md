@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty-six original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty-eight original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -35,54 +35,54 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 24. Footnote Index — stable reference IDs and contiguous display numbers.
 25. Page Map — exact single/spread navigation and thumbnail selection.
 26. Baseline Grid — nearest-grid text baseline snapping.
+27. Publication Calendar — Gregorian date grid with keyboard, leap and month behavior.
+28. Caption Anchor — actual relational caption placement and boundary checks.
 
 ## Planned production and print controls
-27. Trapping Inspector — constrained overlap in a two-color proof.
-28. Registration Grid — multi-point offset comparison with reset.
-29. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
-30. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
-31. Press Temperature Band — select and track a reference band, no real equipment.
-32. Drying Rack Timer — multi-slot print drying timer with local state.
-33. Ink Inventory Tray — quantity adjustments with low-stock classification.
-34. Job Waste Ratio — input good/reject counts and computed waste ratio.
-35. Proof Checklist — grouped deterministic completion state.
+29. Trapping Inspector — constrained overlap in a two-color proof.
+30. Registration Grid — multi-point offset comparison with reset.
+31. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
+32. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
+33. Press Temperature Band — select and track a reference band, no real equipment.
+34. Drying Rack Timer — multi-slot print drying timer with local state.
+35. Ink Inventory Tray — quantity adjustments with low-stock classification.
+36. Job Waste Ratio — input good/reject counts and computed waste ratio.
+37. Proof Checklist — grouped deterministic completion state.
 
 ## Typography and editorial controls
 
-36. Leading Caliper — line-height adjustment and vertical spacing meter.
-37. Rag Balance — adjustable column width and measure/widow warning.
-38. Glyph Specimen — searchable locally available specimen grid.
-39. Font Size Strip — stepped scale generator with semantic sizes.
-40. Text Wrap Ruler — actual wrapping measure and line-count output.
-41. Optical Margin Switch — compare punctuation alignment and visible baseline.
-42. Word Spacing Proof — distinguish word from letter spacing in a sample.
-43. Line Break Editor — editable line-break sequence and clear/reset.
-44. Headline Fit — measure headline fitting under bounded size constraint.
-45. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-46. Tab Stop Ruler — move individual tab stops and list positions.
-47. Paragraph Width Split — resizable two-column paragraph layout.
-48. Inline Markup Stamp — toggle emphasis annotations on selected text.
-49. Citation Marker — select citation anchor and update linked detail.
-50. Epigraph Layout — choose quote block alignments and width.
-51. Story Deck Sorter — prioritize editable editorial story cards.
-52. Headlines Compare — compare two headings without destructive edits.
+38. Leading Caliper — line-height adjustment and vertical spacing meter.
+39. Rag Balance — adjustable column width and measure/widow warning.
+40. Glyph Specimen — searchable locally available specimen grid.
+41. Font Size Strip — stepped scale generator with semantic sizes.
+42. Text Wrap Ruler — actual wrapping measure and line-count output.
+43. Optical Margin Switch — compare punctuation alignment and visible baseline.
+44. Word Spacing Proof — distinguish word from letter spacing in a sample.
+45. Line Break Editor — editable line-break sequence and clear/reset.
+46. Headline Fit — measure headline fitting under bounded size constraint.
+47. Hanging Indent — interactive indent/ruler for hanging paragraphs.
+48. Tab Stop Ruler — move individual tab stops and list positions.
+49. Paragraph Width Split — resizable two-column paragraph layout.
+50. Inline Markup Stamp — toggle emphasis annotations on selected text.
+51. Citation Marker — select citation anchor and update linked detail.
+52. Epigraph Layout — choose quote block alignments and width.
+53. Story Deck Sorter — prioritize editable editorial story cards.
+54. Headlines Compare — compare two headings without destructive edits.
 
 ## Layout and studio controls
 
-53. Masthead Alignment — draggable axes and edge snap.
-54. Page Number Positioner — choose actual anchor placement.
-55. Picture Frame Crop — constrained aspect-ratio crop and reset.
-56. Spread Divider — drag editorial split-pane while retaining keyboard support.
-57. Caption Anchor — link caption to picture position.
-58. Grid Snap Tool — change grid spacing and snap movable tile.
-59. Safe Area Overlay — visible content/paper boundary and warning.
-60. Sticker Placement — snap multiple independent sticker objects to page.
-61. Ruler Units — convert point/mm/inch precisely.
-62. Swatch Ledger — select/reorder/delete color swatches.
-63. Print Label Maker — local editable label with validation and character count.
-64. Issue Number Selector — structured year/edition state.
-65. Paper Texture Sampler — choose distinctly rendered local textures.
-66. Publication Calendar — keyboard-oriented issue-date selection.
+55. Masthead Alignment — draggable axes and edge snap.
+56. Page Number Positioner — choose actual anchor placement.
+57. Picture Frame Crop — constrained aspect-ratio crop and reset.
+58. Spread Divider — drag editorial split-pane while retaining keyboard support.
+59. Grid Snap Tool — change grid spacing and snap movable tile.
+60. Safe Area Overlay — visible content/paper boundary and warning.
+61. Sticker Placement — snap multiple independent sticker objects to page.
+62. Ruler Units — convert point/mm/inch precisely.
+63. Swatch Ledger — select/reorder/delete color swatches.
+64. Print Label Maker — local editable label with validation and character count.
+65. Issue Number Selector — structured year/edition state.
+66. Paper Texture Sampler — choose distinctly rendered local textures.
 67. Pagination Marker — configurable navigation with bounded page counts.
 68. Asset Contact Sheet — sort/filter local example assets with clear selection.
 69. Annotation Pinboard — add and remove positioned local notes.
