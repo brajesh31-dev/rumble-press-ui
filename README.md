@@ -4,7 +4,7 @@
 
 [![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-> Development status: this checkpoint has 54 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and thirty original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof, halftone screen, proof approval, print run counter, color separation viewer, page creep estimator, die-cut outline, binding margin planner, letterpress kerning bench, column grid composer, type scale composer, footnote index, page map, baseline grid, publication calendar, caption anchor, swatch ledger and editorial priority matrix. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.10.0 contains twenty-six original controls and one umbrella; later source counts may exceed current packaged releases.
+> Development status: this checkpoint has 56 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and thirty-two original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof, halftone screen, proof approval, print run counter, color separation viewer, page creep estimator, die-cut outline, binding margin planner, letterpress kerning bench, column grid composer, type scale composer, footnote index, page map, baseline grid, publication calendar, caption anchor, swatch ledger, editorial priority matrix, proof checklist and drying rack timer. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.11.0 contains twenty-eight original controls and one umbrella; later source counts may exceed current packaged releases.
 
 ## Contents
 
@@ -82,6 +82,8 @@ A source folder, runnable HTML preview, package metadata, and component README a
 | [Caption Anchor](kits/loud/caption-anchor/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/caption-anchor` |
 | [Swatch Ledger](kits/loud/swatch-ledger/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/swatch-ledger` |
 | [Editorial Priority Matrix](kits/loud/editorial-priority-matrix/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/editorial-priority-matrix` |
+| [Proof Checklist](kits/loud/proof-checklist/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/proof-checklist` |
+| [Drying Rack Timer](kits/loud/drying-rack-timer/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/drying-rack-timer` |
 
 ## Install locally
 
