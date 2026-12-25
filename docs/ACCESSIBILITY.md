@@ -86,6 +86,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Column Balance: labeled native split slider, accessible optimize button, explicit column height totals and current/best absolute difference.
 - Word Spacing Proof: local labeled text input and two native ranges, explicit separate spacing contributions with actual typographic samples.
 
+- Hanging Indent: labeled native continuation and hanging offsets, edge selector, signed first-line and outside-edge status.
+- Drop Cap Composer: labeled letter, integer line-span, gutter and print treatment, explicit cap dimension and reduced-motion transitions.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
