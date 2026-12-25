@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {normalize,edition,shift} from './model.mjs';
+test('structured full and short identifiers share unchanged numeric edition',()=>{const a=edition({year:2025,season:'Spring',issue:3}),b=edition({...a,format:'short'});assert.equal(a.identifier,'2025 / SPRING / NO. 03');assert.equal(b.identifier,'25-SP-03')});
+test('season navigation rolls across year boundary',()=>{assert.deepEqual(shift({year:2026,season:'Winter',issue:3},1),{year:2027,season:'Spring',issue:3,format:'full'});assert.equal(shift({year:2026,season:'Spring'},-1).year,2025);assert.equal(shift({year:2099,season:'Winter'},1).season,'Winter')});
+test('invalid inputs and boundaries normalize independently',()=>assert.deepEqual(normalize({year:1000,issue:200,season:'???'}),{year:2000,issue:99,season:'Winter',format:'full'}));
