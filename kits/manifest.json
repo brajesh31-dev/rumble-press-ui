@@ -1711,5 +1711,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-text-wrap-ruler": {
+    "title": "Text Wrap Ruler",
+    "kind": "layout",
+    "description": "Browser-measured multiline word wrapping under independently adjustable column width and typography size.",
+    "licensed": false,
+    "preview": "/kits/loud/text-wrap-ruler/index.html",
+    "source": "/kits/loud/text-wrap-ruler/component.js",
+    "slug": "text-wrap-ruler",
+    "pkg": "@brajesh31-dev/rumble-text-wrap-ruler",
+    "install": "npm install ./kits/loud/text-wrap-ruler",
+    "tag": "rumble-text-wrap",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-grid-snap-tool": {
+    "title": "Grid Snap Tool",
+    "kind": "layout",
+    "description": "Real draggable/keyboard tile inside an adjustable two-axis grid, with independent coordinates and optional movement snapping.",
+    "licensed": false,
+    "preview": "/kits/loud/grid-snap-tool/index.html",
+    "source": "/kits/loud/grid-snap-tool/component.js",
+    "slug": "grid-snap-tool",
+    "pkg": "@brajesh31-dev/rumble-grid-snap-tool",
+    "install": "npm install ./kits/loud/grid-snap-tool",
+    "tag": "rumble-grid-snap",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
