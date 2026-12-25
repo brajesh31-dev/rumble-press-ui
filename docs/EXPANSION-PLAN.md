@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty-four original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty-six original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -43,10 +43,10 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 32. Drying Rack Timer — independent elapsed-time rack countdowns.
 33. Trapping Inspector — independent signed edge shift and trap geometry.
 34. Sheet Stock Selector — actual selected stock compared to editable bed dimensions.
+35. Registration Grid — four independent corner offsets with radial metrics and selective alignment.
+36. Plate Rotation Lock — free raw rotation, quadrant snapping and directional steps.
 
 ## Planned production and print controls
-35. Registration Grid — multi-point offset comparison with reset.
-36. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
 37. Press Temperature Band — select and track a reference band, no real equipment.
 38. Ink Inventory Tray — quantity adjustments with low-stock classification.
 39. Job Waste Ratio — input good/reject counts and computed waste ratio.
