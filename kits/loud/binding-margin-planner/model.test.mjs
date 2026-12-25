@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,layout} from './model.mjs';
+test('left and right page interiors mirror their margins',()=>{const a=layout({gutter:18,outer:12});assert.deepEqual(a.left,{left:12,right:18});assert.deepEqual(a.right,{left:18,right:12});assert.equal(a.contentW,118)});
+test('right binding flips physical page margin assignment without changing content dimensions',()=>{const a=layout(),b=layout({binding:'right'});assert.deepEqual(b.left,a.right);assert.deepEqual(b.right,a.left);assert.equal(a.contentW,b.contentW)});
+test('all margins are bounded and preserve minimum content area',()=>{const a=layout({width:80,height:80,gutter:1000,outer:1000,top:1000,bottom:1000});assert(a.contentW>=4);assert(a.contentH>=4);assert.equal(normalize({width:NaN}).width,148)});
