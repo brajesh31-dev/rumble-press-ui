@@ -2035,5 +2035,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-hanging-indent": {
+    "title": "Hanging Indent",
+    "kind": "layout",
+    "description": "Logical paragraph proof with negative first-line indent, continuation margin and independent edge.",
+    "licensed": false,
+    "preview": "/kits/loud/hanging-indent/index.html",
+    "source": "/kits/loud/hanging-indent/component.js",
+    "slug": "hanging-indent",
+    "pkg": "@brajesh31-dev/rumble-hanging-indent",
+    "install": "npm install ./kits/loud/hanging-indent",
+    "tag": "rumble-hanging-indent",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-drop-cap-composer": {
+    "title": "Drop Cap Composer",
+    "kind": "layout",
+    "description": "Actual floated capital proof with independent line span, gutter and original print treatment.",
+    "licensed": false,
+    "preview": "/kits/loud/drop-cap-composer/index.html",
+    "source": "/kits/loud/drop-cap-composer/component.js",
+    "slug": "drop-cap-composer",
+    "pkg": "@brajesh31-dev/rumble-drop-cap-composer",
+    "install": "npm install ./kits/loud/drop-cap-composer",
+    "tag": "rumble-drop-cap",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
