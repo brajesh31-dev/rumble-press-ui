@@ -1,0 +1,4 @@
+const bounded=(v,a,b,f)=>Number.isFinite(Number(v))?Math.max(a,Math.min(b,Number(v))):f;
+export function normalize(v){return {sheetW:bounded(v.sheetW,20,2000,420),sheetH:bounded(v.sheetH,20,2000,297),artW:bounded(v.artW,5,2000,100),artH:bounded(v.artH,5,2000,70),margin:bounded(v.margin,0,100,8),gap:bounded(v.gap,0,100,4)}}
+export function layout(raw,rotate=false){const v=normalize(raw),w=rotate?v.artH:v.artW,h=rotate?v.artW:v.artH,usableW=Math.max(0,v.sheetW-2*v.margin),usableH=Math.max(0,v.sheetH-2*v.margin);const cols=w<=usableW?Math.floor((usableW+v.gap)/(w+v.gap)):0,rows=h<=usableH?Math.floor((usableH+v.gap)/(h+v.gap)):0,n=cols*rows;return {...v,w,h,cols,rows,n,rotate,utilization:n*w*h/(v.sheetW*v.sheetH)}}
+export function choose(raw,mode='best'){const normal=layout(raw,false),turned=layout(raw,true);return mode==='rotate'?turned:mode==='normal'?normal:turned.n>normal.n?turned:normal}
