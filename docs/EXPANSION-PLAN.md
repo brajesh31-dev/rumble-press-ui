@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty-two original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -29,45 +29,45 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 
 19. Die-Cut Outline — editable polygon handles, shape validity and reset.
 20. Binding Margin Planner — facing-page gutter and outer-margin measurements.
+21. Letterpress Kerning Bench — independent per-pair adjustment.
+22. Column Grid Composer — weighted CSS tracks and gap conservation.
 
 ## Planned production and print controls
-21. Trapping Inspector — constrained overlap in a two-color proof.
-22. Registration Grid — multi-point offset comparison with reset.
-23. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
-24. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
-25. Press Temperature Band — select and track a reference band, no real equipment.
-26. Drying Rack Timer — multi-slot print drying timer with local state.
-27. Ink Inventory Tray — quantity adjustments with low-stock classification.
-28. Job Waste Ratio — input good/reject counts and computed waste ratio.
-29. Proof Checklist — grouped deterministic completion state.
+23. Trapping Inspector — constrained overlap in a two-color proof.
+24. Registration Grid — multi-point offset comparison with reset.
+25. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
+26. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
+27. Press Temperature Band — select and track a reference band, no real equipment.
+28. Drying Rack Timer — multi-slot print drying timer with local state.
+29. Ink Inventory Tray — quantity adjustments with low-stock classification.
+30. Job Waste Ratio — input good/reject counts and computed waste ratio.
+31. Proof Checklist — grouped deterministic completion state.
 
 ## Typography and editorial controls
 
-30. Letterpress Kerning Bench — independent per-pair kerning adjustment.
-31. Baseline Grid — text sample snaps to adjustable baseline.
-32. Leading Caliper — line-height adjustment and vertical spacing meter.
-33. Rag Balance — adjustable column width and measure/widow warning.
-34. Glyph Specimen — searchable locally available specimen grid.
-35. Font Size Strip — stepped scale generator with semantic sizes.
-36. Text Wrap Ruler — actual wrapping measure and line-count output.
-37. Optical Margin Switch — compare punctuation alignment and visible baseline.
-38. Type Scale Composer — choose scale ratio and generate hierarchy.
-39. Word Spacing Proof — distinguish word from letter spacing in a sample.
-40. Line Break Editor — editable line-break sequence and clear/reset.
-41. Headline Fit — measure headline fitting under bounded size constraint.
-42. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-43. Tab Stop Ruler — move individual tab stops and list positions.
-44. Paragraph Width Split — resizable two-column paragraph layout.
-45. Inline Markup Stamp — toggle emphasis annotations on selected text.
-46. Footnote Index — add and reorder notes with reference integrity.
-47. Citation Marker — select citation anchor and update linked detail.
-48. Epigraph Layout — choose quote block alignments and width.
-49. Story Deck Sorter — prioritize editable editorial story cards.
-50. Headlines Compare — compare two headings without destructive edits.
+32. Baseline Grid — text sample snaps to adjustable baseline.
+33. Leading Caliper — line-height adjustment and vertical spacing meter.
+34. Rag Balance — adjustable column width and measure/widow warning.
+35. Glyph Specimen — searchable locally available specimen grid.
+36. Font Size Strip — stepped scale generator with semantic sizes.
+37. Text Wrap Ruler — actual wrapping measure and line-count output.
+38. Optical Margin Switch — compare punctuation alignment and visible baseline.
+39. Type Scale Composer — choose scale ratio and generate hierarchy.
+40. Word Spacing Proof — distinguish word from letter spacing in a sample.
+41. Line Break Editor — editable line-break sequence and clear/reset.
+42. Headline Fit — measure headline fitting under bounded size constraint.
+43. Hanging Indent — interactive indent/ruler for hanging paragraphs.
+44. Tab Stop Ruler — move individual tab stops and list positions.
+45. Paragraph Width Split — resizable two-column paragraph layout.
+46. Inline Markup Stamp — toggle emphasis annotations on selected text.
+47. Footnote Index — add and reorder notes with reference integrity.
+48. Citation Marker — select citation anchor and update linked detail.
+49. Epigraph Layout — choose quote block alignments and width.
+50. Story Deck Sorter — prioritize editable editorial story cards.
+51. Headlines Compare — compare two headings without destructive edits.
 
 ## Layout and studio controls
 
-51. Column Grid Composer — configurable track count, gap and widths.
 52. Masthead Alignment — draggable axes and edge snap.
 53. Page Number Positioner — choose actual anchor placement.
 54. Picture Frame Crop — constrained aspect-ratio crop and reset.
