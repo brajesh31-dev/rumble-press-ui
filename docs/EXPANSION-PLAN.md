@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Forty-four original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Forty-six original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -53,32 +53,32 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 42. Line Break Editor — independent word-boundary breaks and exact reconstructed lines.
 43. Optical Margin Switch — punctuation-aligned hanging offset against fixed margin.
 44. Inline Markup Stamp — independently combinable per-word emphasis.
+45. Text Wrap Ruler — actual browser-measured word wrapping and overflow.
+46. Grid Snap Tool — bounded independent two-axis tile placement and adjustable interval.
 
 ## Planned production and print controls
-45. Press Temperature Band — select and track a reference band, no real equipment.
-46. Job Waste Ratio — input good/reject counts and computed waste ratio.
+47. Press Temperature Band — select and track a reference band, no real equipment.
+48. Job Waste Ratio — input good/reject counts and computed waste ratio.
 
 ## Typography and editorial controls
 
-47. Leading Caliper — line-height adjustment and vertical spacing meter.
-48. Rag Balance — adjustable column width and measure/widow warning.
-49. Font Size Strip — stepped scale generator with semantic sizes.
-50. Text Wrap Ruler — actual wrapping measure and line-count output.
-51. Word Spacing Proof — distinguish word from letter spacing in a sample.
-52. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-53. Paragraph Width Split — resizable two-column paragraph layout.
-54. Citation Marker — select citation anchor and update linked detail.
-55. Epigraph Layout — choose quote block alignments and width.
-56. Story Deck Sorter — prioritize editable editorial story cards.
-57. Headlines Compare — compare two headings without destructive edits.
+49. Leading Caliper — line-height adjustment and vertical spacing meter.
+50. Rag Balance — adjustable column width and measure/widow warning.
+51. Font Size Strip — stepped scale generator with semantic sizes.
+52. Word Spacing Proof — distinguish word from letter spacing in a sample.
+53. Hanging Indent — interactive indent/ruler for hanging paragraphs.
+54. Paragraph Width Split — resizable two-column paragraph layout.
+55. Citation Marker — select citation anchor and update linked detail.
+56. Epigraph Layout — choose quote block alignments and width.
+57. Story Deck Sorter — prioritize editable editorial story cards.
+58. Headlines Compare — compare two headings without destructive edits.
 
 ## Layout and studio controls
 
-58. Masthead Alignment — draggable axes and edge snap.
-59. Page Number Positioner — choose actual anchor placement.
-60. Picture Frame Crop — constrained aspect-ratio crop and reset.
-61. Spread Divider — drag editorial split-pane while retaining keyboard support.
-62. Grid Snap Tool — change grid spacing and snap movable tile.
+59. Masthead Alignment — draggable axes and edge snap.
+60. Page Number Positioner — choose actual anchor placement.
+61. Picture Frame Crop — constrained aspect-ratio crop and reset.
+62. Spread Divider — drag editorial split-pane while retaining keyboard support.
 63. Safe Area Overlay — visible content/paper boundary and warning.
 64. Sticker Placement — snap multiple independent sticker objects to page.
 65. Ruler Units — convert point/mm/inch precisely.
