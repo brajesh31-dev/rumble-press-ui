@@ -79,13 +79,15 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 61. Story Deck Sorter — true non-destructive story order and filters with stable selection.
 62. Headlines Compare — actual shared-font text measurement and independent choice.
 
-## Layout and studio controls
+63. Masthead Alignment — real dragged block, sliders, named anchors and optional snap.
+64. Page Number Positioner — real geometry and parity-specific inside/outside folio positioning.
 
-63. Masthead Alignment — draggable axes and edge snap.
-64. Page Number Positioner — choose actual anchor placement.
-65. Picture Frame Crop — constrained aspect-ratio crop and reset.
-66. Safe Area Overlay — visible content/paper boundary and warning.
-67. Sticker Placement — snap multiple independent sticker objects to page.
-68. Ruler Units — convert point/mm/inch precisely.
+65. Image Focal Position — actual CSS object-fit crop focal controls and independent aspect selection.
+66. Safe Area Overlay — real content bounds checked against all four safe edges.
+
+67. Sticker Placement — three independent positioned objects, true pairwise overlap and keyboard/drag.
+68. Ruler Units — standard physical conversion with independent unit switching and common bound.
+
+## Layout and studio controls
 69. Issue Number Selector — structured year/edition state.
 70. Pagination Marker — configurable navigation with bounded page counts.
