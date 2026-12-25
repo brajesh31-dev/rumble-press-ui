@@ -1,0 +1,4 @@
+const sample='Bold letters meet warm paper and move through an original print studio.';
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){return {text:typeof raw?.text==='string'?raw.text.slice(0,160):sample,width:cap(raw?.width,80,300,200),size:cap(raw?.size,10,20,14)}}
+export function wrap(raw,measure){const v=normalize(raw),words=v.text.trim().split(/\s+/).filter(Boolean),lines=[];let line='';const width=s=>{const n=Number(measure(s,v.size));return Number.isFinite(n)&&n>=0?n:Infinity};for(const word of words){const candidate=line?line+' '+word:word;if(line&&width(candidate)>v.width){lines.push(line);line=word}else line=candidate}if(line)lines.push(line);const widths=lines.map(width);return {...v,lines,widths,overflow:widths.some(n=>n>v.width),widow:lines.length>1&&lines.at(-1).split(' ').length===1}}
