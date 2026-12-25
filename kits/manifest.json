@@ -2089,5 +2089,113 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-citation-marker": {
+    "title": "Citation Marker",
+    "kind": "layout",
+    "description": "A synchronized local reference marker, list selection, navigation and independent marker display style.",
+    "licensed": false,
+    "preview": "/kits/loud/citation-marker/index.html",
+    "source": "/kits/loud/citation-marker/component.js",
+    "slug": "citation-marker",
+    "pkg": "@brajesh31-dev/rumble-citation-marker",
+    "install": "npm install ./kits/loud/citation-marker",
+    "tag": "rumble-citation-marker",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-epigraph-layout": {
+    "title": "Epigraph Layout",
+    "kind": "layout",
+    "description": "Real aligned quote block with bounded width, editable original text and optional studio attribution.",
+    "licensed": false,
+    "preview": "/kits/loud/epigraph-layout/index.html",
+    "source": "/kits/loud/epigraph-layout/component.js",
+    "slug": "epigraph-layout",
+    "pkg": "@brajesh31-dev/rumble-epigraph-layout",
+    "install": "npm install ./kits/loud/epigraph-layout",
+    "tag": "rumble-epigraph-layout",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-story-deck-sorter": {
+    "title": "Story Deck Sorter",
+    "kind": "layout",
+    "description": "An original editorial card deck with true title/word/order sorting, section filters and stable selection.",
+    "licensed": false,
+    "preview": "/kits/loud/story-deck-sorter/index.html",
+    "source": "/kits/loud/story-deck-sorter/component.js",
+    "slug": "story-deck-sorter",
+    "pkg": "@brajesh31-dev/rumble-story-deck-sorter",
+    "install": "npm install ./kits/loud/story-deck-sorter",
+    "tag": "rumble-story-deck",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-headlines-compare": {
+    "title": "Headlines Compare",
+    "kind": "layout",
+    "description": "Two independent editable headlines measured at one real shared font-size and non-destructive selection.",
+    "licensed": false,
+    "preview": "/kits/loud/headlines-compare/index.html",
+    "source": "/kits/loud/headlines-compare/component.js",
+    "slug": "headlines-compare",
+    "pkg": "@brajesh31-dev/rumble-headlines-compare",
+    "install": "npm install ./kits/loud/headlines-compare",
+    "tag": "rumble-headlines-compare",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
