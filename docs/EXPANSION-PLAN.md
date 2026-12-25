@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Seven original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Ten original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -11,17 +11,17 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 5. Bleed Calculator — live margin/bleed physical-unit conversion.
 6. Grain Direction Guide — compare orientation against fold constraints.
 7. Press Sheet Nesting — interactive regular-grid imposition yield.
+8. Fold Route — choose fold sequence with visible panel orientation and state.
+9. Dot Gain Curve — editable paper-gain mapping graph and reset.
+10. Press Queue — reorder print jobs with real state and keyboard movement.
 
 ## Planned production and print controls
-8. Fold Route — choose fold sequence with visible panel orientation and state.
-9. Ink Density Gauge — measured density target range and warning bands.
-10. Spot Color Mixer — ratio-based spot blend with exact percentages.
-11. Knockout Proof — overlay overlap mode, clipping and knockout toggle.
-12. Trapping Inspector — constrained overlap in a two-color proof.
-13. Halftone Screen — angle, frequency, dot-shape preview with parameter output.
-14. Dot Gain Curve — editable paper-gain mapping graph and reset.
-15. Color Separation Viewer — isolate CMYK layers and inspect output coverage.
-16. Press Queue — reorder print jobs with real state and keyboard movement.
+11. Ink Density Gauge — measured density target range and warning bands.
+12. Spot Color Mixer — ratio-based spot blend with exact percentages.
+13. Knockout Proof — overlay overlap mode, clipping and knockout toggle.
+14. Trapping Inspector — constrained overlap in a two-color proof.
+15. Halftone Screen — angle, frequency, dot-shape preview with parameter output.
+16. Color Separation Viewer — isolate CMYK layers and inspect output coverage.
 17. Proof Approval — compare proof versions and explicit approval state.
 18. Print Run Counter — track run target, produced count and remaining sheets.
 19. Registration Grid — multi-point offset comparison with reset.
