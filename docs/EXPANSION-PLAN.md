@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty-two original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty-four original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -41,11 +41,11 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 30. Editorial Priority Matrix — independent impact/effort axes and classification.
 31. Proof Checklist — group-specific local checklist state.
 32. Drying Rack Timer — independent elapsed-time rack countdowns.
+33. Trapping Inspector — independent signed edge shift and trap geometry.
+34. Sheet Stock Selector — actual selected stock compared to editable bed dimensions.
 
 ## Planned production and print controls
-33. Trapping Inspector — constrained overlap in a two-color proof.
-34. Registration Grid — multi-point offset comparison with reset.
-35. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
+35. Registration Grid — multi-point offset comparison with reset.
 36. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
 37. Press Temperature Band — select and track a reference band, no real equipment.
 38. Ink Inventory Tray — quantity adjustments with low-stock classification.
