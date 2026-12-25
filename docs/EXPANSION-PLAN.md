@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty-four original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twenty-six original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -33,46 +33,46 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 22. Column Grid Composer — weighted CSS tracks and gap conservation.
 23. Type Scale Composer — actual base/ratio hierarchy.
 24. Footnote Index — stable reference IDs and contiguous display numbers.
+25. Page Map — exact single/spread navigation and thumbnail selection.
+26. Baseline Grid — nearest-grid text baseline snapping.
 
 ## Planned production and print controls
-25. Trapping Inspector — constrained overlap in a two-color proof.
-26. Registration Grid — multi-point offset comparison with reset.
-27. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
-28. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
-29. Press Temperature Band — select and track a reference band, no real equipment.
-30. Drying Rack Timer — multi-slot print drying timer with local state.
-31. Ink Inventory Tray — quantity adjustments with low-stock classification.
-32. Job Waste Ratio — input good/reject counts and computed waste ratio.
-33. Proof Checklist — grouped deterministic completion state.
+27. Trapping Inspector — constrained overlap in a two-color proof.
+28. Registration Grid — multi-point offset comparison with reset.
+29. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
+30. Plate Rotation Lock — snap controls for 0/90/180/270° plate orientation.
+31. Press Temperature Band — select and track a reference band, no real equipment.
+32. Drying Rack Timer — multi-slot print drying timer with local state.
+33. Ink Inventory Tray — quantity adjustments with low-stock classification.
+34. Job Waste Ratio — input good/reject counts and computed waste ratio.
+35. Proof Checklist — grouped deterministic completion state.
 
 ## Typography and editorial controls
 
-34. Baseline Grid — text sample snaps to adjustable baseline.
-35. Leading Caliper — line-height adjustment and vertical spacing meter.
-36. Rag Balance — adjustable column width and measure/widow warning.
-37. Glyph Specimen — searchable locally available specimen grid.
-38. Font Size Strip — stepped scale generator with semantic sizes.
-39. Text Wrap Ruler — actual wrapping measure and line-count output.
-40. Optical Margin Switch — compare punctuation alignment and visible baseline.
-41. Word Spacing Proof — distinguish word from letter spacing in a sample.
-42. Line Break Editor — editable line-break sequence and clear/reset.
-43. Headline Fit — measure headline fitting under bounded size constraint.
-44. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-45. Tab Stop Ruler — move individual tab stops and list positions.
-46. Paragraph Width Split — resizable two-column paragraph layout.
-47. Inline Markup Stamp — toggle emphasis annotations on selected text.
-48. Citation Marker — select citation anchor and update linked detail.
-49. Epigraph Layout — choose quote block alignments and width.
-50. Story Deck Sorter — prioritize editable editorial story cards.
-51. Headlines Compare — compare two headings without destructive edits.
+36. Leading Caliper — line-height adjustment and vertical spacing meter.
+37. Rag Balance — adjustable column width and measure/widow warning.
+38. Glyph Specimen — searchable locally available specimen grid.
+39. Font Size Strip — stepped scale generator with semantic sizes.
+40. Text Wrap Ruler — actual wrapping measure and line-count output.
+41. Optical Margin Switch — compare punctuation alignment and visible baseline.
+42. Word Spacing Proof — distinguish word from letter spacing in a sample.
+43. Line Break Editor — editable line-break sequence and clear/reset.
+44. Headline Fit — measure headline fitting under bounded size constraint.
+45. Hanging Indent — interactive indent/ruler for hanging paragraphs.
+46. Tab Stop Ruler — move individual tab stops and list positions.
+47. Paragraph Width Split — resizable two-column paragraph layout.
+48. Inline Markup Stamp — toggle emphasis annotations on selected text.
+49. Citation Marker — select citation anchor and update linked detail.
+50. Epigraph Layout — choose quote block alignments and width.
+51. Story Deck Sorter — prioritize editable editorial story cards.
+52. Headlines Compare — compare two headings without destructive edits.
 
 ## Layout and studio controls
 
-52. Masthead Alignment — draggable axes and edge snap.
-53. Page Number Positioner — choose actual anchor placement.
-54. Picture Frame Crop — constrained aspect-ratio crop and reset.
-55. Spread Divider — drag editorial split-pane while retaining keyboard support.
-56. Page Map — navigate miniature spread pages and current active state.
+53. Masthead Alignment — draggable axes and edge snap.
+54. Page Number Positioner — choose actual anchor placement.
+55. Picture Frame Crop — constrained aspect-ratio crop and reset.
+56. Spread Divider — drag editorial split-pane while retaining keyboard support.
 57. Caption Anchor — link caption to picture position.
 58. Grid Snap Tool — change grid spacing and snap movable tile.
 59. Safe Area Overlay — visible content/paper boundary and warning.
