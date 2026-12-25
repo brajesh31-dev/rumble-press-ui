@@ -4,7 +4,7 @@
 
 [![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-> Development status: this checkpoint has 36 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and twelve original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge and spot color mixer. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry v0.1.0 contains seven original controls and one umbrella; later source counts may exceed current packaged releases.
+> Development status: this checkpoint has 38 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and fourteen original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof and halftone screen. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.2.0 contains ten original controls and one umbrella; later source counts may exceed current packaged releases.
 
 ## Contents
 
@@ -64,6 +64,8 @@ A source folder, runnable HTML preview, package metadata, and component README a
 | [Press Queue](kits/loud/press-queue/README.md) | Original visual implementation | [Interactive demo](kits/loud/press-queue/index.html) | `npm install ./kits/loud/press-queue` |
 | [Ink Density Gauge](kits/loud/ink-density-gauge/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/ink-density-gauge` |
 | [Spot Color Mixer](kits/loud/spot-color-mixer/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/spot-color-mixer` |
+| [Knockout Proof](kits/loud/knockout-proof/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/knockout-proof` |
+| [Halftone Screen](kits/loud/halftone-screen/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/halftone-screen` |
 
 ## Install locally
 
