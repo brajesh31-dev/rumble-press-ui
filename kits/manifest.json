@@ -523,5 +523,86 @@
       "package.json",
       "style.css"
     ]
+  },
+  "print-registration-loupe": {
+    "title": "Registration Loupe",
+    "kind": "print",
+    "description": "Align two color press plates with two-axis drag and keyboard input.",
+    "licensed": false,
+    "preview": "/kits/loud/registration-loupe/index.html",
+    "source": "/kits/loud/registration-loupe/component.js",
+    "slug": "registration-loupe",
+    "pkg": "@brajesh31-dev/rumble-registration-loupe",
+    "install": "npm install ./kits/loud/registration-loupe",
+    "tag": "rumble-registration-loupe",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-ink-coverage-proof": {
+    "title": "Ink Coverage Proof",
+    "kind": "print",
+    "description": "Interactive four-plate halftone ink coverage preflight with proportional fitting.",
+    "licensed": false,
+    "preview": "/kits/loud/ink-coverage-proof/index.html",
+    "source": "/kits/loud/ink-coverage-proof/component.js",
+    "slug": "ink-coverage-proof",
+    "pkg": "@brajesh31-dev/rumble-ink-coverage-proof",
+    "install": "npm install ./kits/loud/ink-coverage-proof",
+    "tag": "rumble-ink-coverage",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-signature-imposition": {
+    "title": "Signature Imposition",
+    "kind": "print",
+    "description": "Explore real saddle-stitch front/back print sheet page pairings.",
+    "licensed": false,
+    "preview": "/kits/loud/signature-imposition/index.html",
+    "source": "/kits/loud/signature-imposition/component.js",
+    "slug": "signature-imposition",
+    "pkg": "@brajesh31-dev/rumble-signature-imposition",
+    "install": "npm install ./kits/loud/signature-imposition",
+    "tag": "rumble-signature-imposition",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
