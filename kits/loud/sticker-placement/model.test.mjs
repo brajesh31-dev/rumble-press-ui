@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {normalize,move,placement} from './model.mjs';
+test('moving a selected sticker does not change its neighbors',()=>{const a=normalize({selected:'seal'}),b=move(a,30,40);assert.deepEqual(b.stickers[0],a.stickers[0]);assert.deepEqual(b.stickers[2],a.stickers[2]);assert.equal(b.stickers[1].x,30)});
+test('actual rectangle overlaps are detected and touching edges are allowed',()=>{const a=normalize({selected:'seal'}),b=move(a,10,12);assert.ok(placement(b).collisions.some(x=>x.join(',')==='star,seal'));assert.ok(!placement(move(a,34,12)).collisions.some(x=>x.join(',')==='star,seal'))});
+test('bounds preserve entire sticker rectangle and copies',()=>{const a=move({selected:'star'},999,-7);assert.equal(a.stickers[0].x,76);assert.equal(a.stickers[0].y,0);assert.equal(normalize().stickers[0].x,10)});
