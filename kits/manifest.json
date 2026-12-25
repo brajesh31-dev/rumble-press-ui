@@ -1441,5 +1441,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-registration-grid": {
+    "title": "Registration Grid",
+    "kind": "print",
+    "description": "Four independently editable calibration marks with radial offset metrics and selective/global alignment.",
+    "licensed": false,
+    "preview": "/kits/loud/registration-grid/index.html",
+    "source": "/kits/loud/registration-grid/component.js",
+    "slug": "registration-grid",
+    "pkg": "@brajesh31-dev/rumble-registration-grid",
+    "install": "npm install ./kits/loud/registration-grid",
+    "tag": "rumble-registration-grid",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-plate-rotation-lock": {
+    "title": "Plate Rotation Lock",
+    "kind": "print",
+    "description": "Rotating original plate with separate raw angle, nearest quadrant snapping and exact directional steps.",
+    "licensed": false,
+    "preview": "/kits/loud/plate-rotation-lock/index.html",
+    "source": "/kits/loud/plate-rotation-lock/component.js",
+    "slug": "plate-rotation-lock",
+    "pkg": "@brajesh31-dev/rumble-plate-rotation-lock",
+    "install": "npm install ./kits/loud/plate-rotation-lock",
+    "tag": "rumble-plate-rotation",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
