@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Recovered 24 original Rumble Press source sets from the user's existing Braj Studio project, preserving custom element behavior and MIT attribution.
-- Added the standalone print-themed gallery and original Registration Loupe, Ink Coverage Proof, Signature Imposition, Crop Window, Bleed Calculator, Grain Direction Guide, Press Sheet Nesting, Fold Route, Dot Gain Curve, Press Queue, Ink Density Gauge, Spot Color Mixer, Knockout Proof and Halftone Screen controls with independent state and typed contract.
+- Added the standalone print-themed gallery and original Registration Loupe, Ink Coverage Proof, Signature Imposition, Crop Window, Bleed Calculator, Grain Direction Guide, Press Sheet Nesting, Fold Route, Dot Gain Curve, Press Queue, Ink Density Gauge, Spot Color Mixer, Knockout Proof, Halftone Screen, Proof Approval and Print Run Counter controls with independent state and typed contract.
 - Added static source checks, hosted browser verification, documentation and GitHub Actions Pages deployment workflow.
 
 The development target is 94 distinct controls. This checkpoint is not a completed 94-component release.
