@@ -1,0 +1,22 @@
+{
+  "name": "@brajesh31-dev/rumble-press-ui",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Independent Rumble Press component library with isolated local previews",
+  "scripts": {
+    "check": "node tools/check.cjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "license": "MIT",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "kits",
+    "assets",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ]
+}
