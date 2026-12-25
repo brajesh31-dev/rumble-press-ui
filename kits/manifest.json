@@ -1225,5 +1225,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-publication-calendar": {
+    "title": "Publication Calendar",
+    "kind": "layout",
+    "description": "Keyboard-oriented Gregorian publication date selector with month navigation, leap year and date-boundary handling.",
+    "licensed": false,
+    "preview": "/kits/loud/publication-calendar/index.html",
+    "source": "/kits/loud/publication-calendar/component.js",
+    "slug": "publication-calendar",
+    "pkg": "@brajesh31-dev/rumble-publication-calendar",
+    "install": "npm install ./kits/loud/publication-calendar",
+    "tag": "rumble-publication-calendar",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-caption-anchor": {
+    "title": "Caption Anchor",
+    "kind": "layout",
+    "description": "Geometric picture-relative caption anchor with four sides, independent alignment and gap, actual boundary warnings.",
+    "licensed": false,
+    "preview": "/kits/loud/caption-anchor/index.html",
+    "source": "/kits/loud/caption-anchor/component.js",
+    "slug": "caption-anchor",
+    "pkg": "@brajesh31-dev/rumble-caption-anchor",
+    "install": "npm install ./kits/loud/caption-anchor",
+    "tag": "rumble-caption-anchor",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
