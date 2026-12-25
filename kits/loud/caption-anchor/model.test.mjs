@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,geometry} from './model.mjs';
+test('each side preserves chosen gap between picture and caption',()=>{for(const anchor of ['top','bottom','left','right']){const {caption:c,picture:p,gap:g}=geometry({anchor,gap:4});const value={top:p.y-(c.y+c.h),bottom:c.y-(p.y+p.h),left:p.x-(c.x+c.w),right:c.x-(p.x+p.w)}[anchor];assert.equal(value,g)}});
+test('different alignments position caption at distinct track intervals',()=>{const a=geometry({anchor:'bottom',align:'start'}),b=geometry({anchor:'bottom',align:'end'});assert.equal(b.caption.x-a.caption.x,12)});
+test('large gap overflows and user text is bounded',()=>{assert.equal(geometry({anchor:'left',gap:16}).overflow,true);assert.equal(normalize({text:'a'.repeat(100)}).text.length,65)});
