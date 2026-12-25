@@ -74,6 +74,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Job Waste Ratio: native labeled accepted/reject/limit inputs, textual empty/threshold result and reduced-motion direct bar.
 - Asset Contact Sheet: native search/category/order controls, explicit preview pressed state, stable selection, text count and focus restoration.
 
+- Spread Divider: focusable separator with actual orientation/value, arrows and Home/End, pointer capture cleanup and visible complementary percentages.
+- Print Label Maker: labeled native title/code/format, exact per-field budgets, explicit validity and safe text rendering.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
