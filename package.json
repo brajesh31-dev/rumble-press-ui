@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/rumble-press-ui",
   "private": true,
-  "version": "0.16.0",
+  "version": "0.17.0",
   "description": "Independent Rumble Press component library with isolated local previews",
   "scripts": {
     "check": "node tools/check.cjs",
