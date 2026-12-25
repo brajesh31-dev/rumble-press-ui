@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,summary,record,undo} from './model.mjs';
+test('good and rejected batches stay independent, undo affects last batch only',()=>{let s=record({target:100,batch:25},'good');s=record(s,'rejected');assert.deepEqual([summary(s).good,summary(s).rejected,summary(s).remaining],[25,25,75]);assert.deepEqual([summary(undo(s)).good,summary(undo(s)).rejected],[25,0])});
+test('target cannot hide overrun and progress never exceeds 100',()=>{const s=record({target:10,batch:25},'good');assert.deepEqual([summary(s).progress,summary(s).remaining,summary(s).over],[100,0,15])});
+test('imported data is bounded and unrelated history entries are filtered',()=>{const s=normalize({target:0,batch:900,history:[{kind:'good',count:900},{kind:'bad',count:5}]});assert.deepEqual(s,{target:1,batch:500,history:[{kind:'good',count:500}]})});
