@@ -901,5 +901,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-proof-approval": {
+    "title": "Proof Approval",
+    "kind": "print",
+    "description": "Interactive local proof-revision approval desk with distinct original poster revisions and mutually exclusive approvals.",
+    "licensed": false,
+    "preview": "/kits/loud/proof-approval/index.html",
+    "source": "/kits/loud/proof-approval/component.js",
+    "slug": "proof-approval",
+    "pkg": "@brajesh31-dev/rumble-proof-approval",
+    "install": "npm install ./kits/loud/proof-approval",
+    "tag": "rumble-proof-approval",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-run-counter": {
+    "title": "Print Run Counter",
+    "kind": "print",
+    "description": "Undoable local print batch ledger with good/rejected counts, editable targets and explicit overruns.",
+    "licensed": false,
+    "preview": "/kits/loud/print-run-counter/index.html",
+    "source": "/kits/loud/print-run-counter/component.js",
+    "slug": "print-run-counter",
+    "pkg": "@brajesh31-dev/rumble-print-run-counter",
+    "install": "npm install ./kits/loud/print-run-counter",
+    "tag": "rumble-print-run-counter",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
