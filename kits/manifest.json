@@ -1603,5 +1603,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-glyph-specimen": {
+    "title": "Glyph Specimen",
+    "kind": "layout",
+    "description": "Searchable 32-character local Unicode specimen with actual selected glyph, exact code and keyboard grid navigation.",
+    "licensed": false,
+    "preview": "/kits/loud/glyph-specimen/index.html",
+    "source": "/kits/loud/glyph-specimen/component.js",
+    "slug": "glyph-specimen",
+    "pkg": "@brajesh31-dev/rumble-glyph-specimen",
+    "install": "npm install ./kits/loud/glyph-specimen",
+    "tag": "rumble-glyph-specimen",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-line-break-editor": {
+    "title": "Line Break Editor",
+    "kind": "layout",
+    "description": "Actual user-selectable word-boundary headline breaks, precise reconstructed lines and single-word final-line detection.",
+    "licensed": false,
+    "preview": "/kits/loud/line-break-editor/index.html",
+    "source": "/kits/loud/line-break-editor/component.js",
+    "slug": "line-break-editor",
+    "pkg": "@brajesh31-dev/rumble-line-break-editor",
+    "install": "npm install ./kits/loud/line-break-editor",
+    "tag": "rumble-line-break-editor",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
