@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,material} from './model.mjs';
+test('density independently controls spacing and opacity within bounded domain',()=>{const a=material({density:0}),b=material({density:100});assert.equal(a.opacity,0);assert.equal(b.opacity,.6);assert.equal(a.spacing,12);assert.equal(b.spacing,3)});
+test('paper changes only stock color while texture type remains independent',()=>{const a=material({paper:'rose',texture:'laid',angle:90});assert.equal(a.color,'#F3C7C6');assert.equal(a.texture,'laid');assert.equal(a.angle,90)});
+test('unknown paper/texture and extreme parameters are sanitized',()=>assert.deepEqual(normalize({paper:'__proto__',texture:'bad',density:999,angle:-10}),{paper:'cream',texture:'fiber',density:100,angle:0}));
