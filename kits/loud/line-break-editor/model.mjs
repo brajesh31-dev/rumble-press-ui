@@ -1,0 +1,4 @@
+const sample='MAKE NOISE IN INK TODAY';
+export function normalize(raw={}){const words=(typeof raw?.text==='string'?raw.text:sample).trim().split(/\s+/).filter(Boolean).slice(0,12).map(w=>w.slice(0,24)),text=words.join(' '),breaks=Array.isArray(raw?.breaks)?[...new Set(raw.breaks.filter(i=>Number.isInteger(i)&&i>0&&i<words.length))].sort((a,b)=>a-b):[];return {text,breaks}}
+export function toggle(raw,index){const v=normalize(raw);if(!Number.isInteger(index)||index<=0||index>=v.text.split(' ').filter(Boolean).length)return v;return normalize({...v,breaks:v.breaks.includes(index)?v.breaks.filter(i=>i!==index):[...v.breaks,index]})}
+export function compose(raw){const v=normalize(raw),words=v.text?v.text.split(' '):[],lines=[];for(const [i,w] of words.entries()){if(i===0||v.breaks.includes(i))lines.push(w);else lines[lines.length-1]+=' '+w}return {...v,words,lines,widow:lines.length>1&&lines.at(-1).split(' ').length===1}}
