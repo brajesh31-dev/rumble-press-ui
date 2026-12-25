@@ -1657,5 +1657,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-optical-margin-switch": {
+    "title": "Optical Margin Switch",
+    "kind": "layout",
+    "description": "Selectable original leading-punctuation specimens with an independently configured true hanging offset relative to the margin guide.",
+    "licensed": false,
+    "preview": "/kits/loud/optical-margin-switch/index.html",
+    "source": "/kits/loud/optical-margin-switch/component.js",
+    "slug": "optical-margin-switch",
+    "pkg": "@brajesh31-dev/rumble-optical-margin-switch",
+    "install": "npm install ./kits/loud/optical-margin-switch",
+    "tag": "rumble-optical-margin",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-inline-markup-stamp": {
+    "title": "Inline Markup Stamp",
+    "kind": "layout",
+    "description": "Independent per-word editorial emphasis marks with combinable bold/italic/strike and actual rendered text state.",
+    "licensed": false,
+    "preview": "/kits/loud/inline-markup-stamp/index.html",
+    "source": "/kits/loud/inline-markup-stamp/component.js",
+    "slug": "inline-markup-stamp",
+    "pkg": "@brajesh31-dev/rumble-inline-markup-stamp",
+    "install": "npm install ./kits/loud/inline-markup-stamp",
+    "tag": "rumble-inline-markup",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
