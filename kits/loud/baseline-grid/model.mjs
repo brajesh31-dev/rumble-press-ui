@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(l,Math.min(h,Math.round(n))):f};
+export function normalize(raw={}){const step=cap(raw?.step,6,20,10);return {step,leading:cap(raw?.leading,8,30,14),offset:cap(raw?.offset,0,step-1,3),snap:raw?.snap===true||raw?.snap==='true'}}
+export function layout(raw){const v=normalize(raw),positions=Array.from({length:4},(_,i)=>v.offset+10+i*v.leading),snapped=positions.map(x=>Math.round(x/v.step)*v.step),actual=v.snap?snapped:positions;return {...v,positions,actual,errors:actual.map(x=>x-Math.round(x/v.step)*v.step)}}
