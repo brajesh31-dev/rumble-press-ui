@@ -1,6 +1,6 @@
 # Rumble Press UI
 
-**Early 24-control preview · target 94 distinct components**
+**Early 27-control preview · target 94 distinct components**
 
 Rumble Press is the first standalone themed component library extracted from Braj Studio UI's component index. Its bold ink, printed lettering, halftone texture and physical kinetic effects remain in their original independent visual component folders.
 
@@ -8,7 +8,7 @@ Rumble Press is the first standalone themed component library extracted from Bra
 
 ## Preview status
 
-This initial standalone source preview includes the 24 actual recovered Rumble Press component implementations. The expansion target is 94, including 70 new original, distinct print-oriented interaction patterns. This is not a completed 94-component collection. GitHub Pages deploys only after its actual browser and source gates pass. Individual code package and release publication is pending.
+This standalone preview includes all 24 recovered Rumble Press component implementations plus three new independently authored tools: Registration Loupe, Ink Coverage Proof and Signature Imposition. The expansion target is 94, including 70 new original, distinct print-oriented interaction patterns; 67 original additions remain. This is not a completed 94-component collection. GitHub Pages deploys only after its actual browser and source gates pass. Individual code package and release publication is pending.
 
 ## Design and installation
 
@@ -29,7 +29,7 @@ npm run serve
 | <img src="assets/reference-previews/tabs-1.webp" width="120" alt="Printed Panels preview"> | [Printed Panels](kits/loud/printed-panels/README.md) |
 | <img src="assets/reference-previews/choice-1.webp" width="120" alt="Ink Selection preview"> | [Ink Selection](kits/loud/ink-selection/README.md) |
 
-See the complete 24-row [kit index](kits/loud/README.md) for independent install commands.
+See the complete 24-row [inherited kit index](kits/loud/README.md) and the original [Registration Loupe](kits/loud/registration-loupe/README.md), [Ink Coverage Proof](kits/loud/ink-coverage-proof/README.md) and [Signature Imposition](kits/loud/signature-imposition/README.md) folders for independent installation and API information.
 
 ## Attribution
 
@@ -37,4 +37,4 @@ See the complete 24-row [kit index](kits/loud/README.md) for independent install
 
 ## Verification and expansion
 
-Static verification checks every inherited manifest path, package, license, visual source syntax, silence and unique component identity. Hosted Chromium verifies the actual gallery, all independent previews and real inherited state transitions (toggle, slider, checkbox, tabs, and silent voice). New originals will be integrated with their own documented APIs, focused tests, browser checks and original-code-only package staging. The local source gallery is a preview until the remote deployment is confirmed.
+Static verification checks every inherited manifest path, package, license, visual source syntax, silence and unique component identity. Hosted Chromium verifies the actual gallery, all independent previews and real inherited state transitions (toggle, slider, checkbox, tabs, and silent voice). The new originals have documented APIs, focused tests, browser checks and original-code-only package staging. The local source gallery is a preview until the remote deployment is confirmed.
