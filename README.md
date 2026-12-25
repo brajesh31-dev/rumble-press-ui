@@ -4,7 +4,7 @@
 
 [![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-> Development status: this checkpoint has 42 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and eighteen original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof, halftone screen, proof approval, print run counter, color separation viewer and page creep estimator. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.4.0 contains fourteen original controls and one umbrella; later source counts may exceed current packaged releases.
+> Development status: this checkpoint has 44 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and twenty original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge, spot color mixer, knockout proof, halftone screen, proof approval, print run counter, color separation viewer, page creep estimator, die-cut outline and binding margin planner. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry through v0.5.0 contains sixteen original controls and one umbrella; later source counts may exceed current packaged releases.
 
 ## Contents
 
@@ -70,6 +70,8 @@ A source folder, runnable HTML preview, package metadata, and component README a
 | [Print Run Counter](kits/loud/print-run-counter/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/print-run-counter` |
 | [Color Separation Viewer](kits/loud/color-separation-viewer/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/color-separation-viewer` |
 | [Page Creep Estimator](kits/loud/page-creep-estimator/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/page-creep-estimator` |
+| [Die-Cut Outline](kits/loud/die-cut-outline/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/die-cut-outline` |
+| [Binding Margin Planner](kits/loud/binding-margin-planner/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/binding-margin-planner` |
 
 ## Install locally
 
