@@ -29,6 +29,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Color Separation Viewer: native CMYK channel checkboxes, selectable regions/modes and exact independent channel/total output.
 - Page Creep Estimator: keyboard sheet and caliper inputs, pressed compensation state and text displacement, reduced-motion anchor.
 
+- Die-Cut Outline: labeled vertex buttons and numeric inputs, explicit selected state, arrow/Shift accelerators and pointer-capture cleanup.
+- Binding Margin Planner: six native numeric fields, pressed binding direction and exact readable content dimensions.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
