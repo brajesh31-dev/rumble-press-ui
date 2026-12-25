@@ -4,7 +4,7 @@
 
 [![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-> Development status: this checkpoint has 31 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and seven original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction and sheet nesting. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. No public package release is represented as complete.
+> Development status: this checkpoint has 34 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and ten original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve and press queue. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. No public package release is represented as complete.
 
 ## Contents
 
@@ -59,6 +59,9 @@ A source folder, runnable HTML preview, package metadata, and component README a
 | [Bleed Calculator](kits/loud/bleed-calculator/README.md) | Original visual implementation | [Interactive demo](kits/loud/bleed-calculator/index.html) | `npm install ./kits/loud/bleed-calculator` |
 | [Grain Direction Guide](kits/loud/grain-direction-guide/README.md) | Original visual implementation | [Interactive demo](kits/loud/grain-direction-guide/index.html) | `npm install ./kits/loud/grain-direction-guide` |
 | [Press Sheet Nesting](kits/loud/press-sheet-nesting/README.md) | Original visual implementation | [Interactive demo](kits/loud/press-sheet-nesting/index.html) | `npm install ./kits/loud/press-sheet-nesting` |
+| [Fold Route](kits/loud/fold-route/README.md) | Original visual implementation | [Interactive demo](kits/loud/fold-route/index.html) | `npm install ./kits/loud/fold-route` |
+| [Dot Gain Curve](kits/loud/dot-gain-curve/README.md) | Original visual implementation | [Interactive demo](kits/loud/dot-gain-curve/index.html) | `npm install ./kits/loud/dot-gain-curve` |
+| [Press Queue](kits/loud/press-queue/README.md) | Original visual implementation | [Interactive demo](kits/loud/press-queue/index.html) | `npm install ./kits/loud/press-queue` |
 
 ## Install locally
 
