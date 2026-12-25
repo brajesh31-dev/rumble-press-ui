@@ -1819,5 +1819,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-spread-divider": {
+    "title": "Spread Divider",
+    "kind": "layout",
+    "description": "Actual independently oriented resizable two-panel editorial layout with pointer divider and keyboard separator.",
+    "licensed": false,
+    "preview": "/kits/loud/spread-divider/index.html",
+    "source": "/kits/loud/spread-divider/component.js",
+    "slug": "spread-divider",
+    "pkg": "@brajesh31-dev/rumble-spread-divider",
+    "install": "npm install ./kits/loud/spread-divider",
+    "tag": "rumble-spread-divider",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-print-label-maker": {
+    "title": "Print Label Maker",
+    "kind": "layout",
+    "description": "Editable original print label with three actual format layouts and independent character/code validation.",
+    "licensed": false,
+    "preview": "/kits/loud/print-label-maker/index.html",
+    "source": "/kits/loud/print-label-maker/component.js",
+    "slug": "print-label-maker",
+    "pkg": "@brajesh31-dev/rumble-print-label-maker",
+    "install": "npm install ./kits/loud/print-label-maker",
+    "tag": "rumble-print-label",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
