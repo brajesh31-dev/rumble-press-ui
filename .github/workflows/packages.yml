@@ -36,5 +36,18 @@ jobs:
           set -euo pipefail
           for package in dist/code-only/*/package.json; do
             directory="$(dirname "$package")"
-            (cd "$directory" && npm publish --registry=https://npm.pkg.github.com --access public)
+            name="$(node -p "require('./$package').name")"
+            version="$(node -p "require('./$package').version")"
+            stage="$(cd "$directory" && npm pack --offline --json --pack-destination "$RUNNER_TEMP")"
+            local_integrity="$(node -p "JSON.parse(process.argv[1])[0].integrity" "$stage")"
+            if remote="$(npm view "$name@$version" dist.integrity --registry=https://npm.pkg.github.com --json 2>"$RUNNER_TEMP/npm-view-error")"; then
+              remote_integrity="$(node -p "JSON.parse(process.argv[1])" "$remote")"
+              test "$remote_integrity" = "$local_integrity" || { echo "Existing package version differs: $name@$version"; exit 1; }
+              echo "Existing verified identical package: $name@$version"
+            elif grep -Eq 'E404|404 Not Found' "$RUNNER_TEMP/npm-view-error"; then
+              (cd "$directory" && npm publish --registry=https://npm.pkg.github.com --access public)
+            else
+              echo "Registry lookup failed for $name@$version; refusing ambiguous publication."
+              exit 1
+            fi
           done
