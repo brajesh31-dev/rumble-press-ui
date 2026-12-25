@@ -88,6 +88,5 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 67. Sticker Placement — three independent positioned objects, true pairwise overlap and keyboard/drag.
 68. Ruler Units — standard physical conversion with independent unit switching and common bound.
 
-## Layout and studio controls
-69. Issue Number Selector — structured year/edition state.
-70. Pagination Marker — configurable navigation with bounded page counts.
+69. Issue Number Selector — actual year/season rollover, independent issue and structured identifier formatting.
+70. Pagination Marker — bounded real page selection, endpoints, current neighbors and gap markers.
