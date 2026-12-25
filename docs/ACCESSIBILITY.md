@@ -35,6 +35,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Letterpress Kerning Bench: native pair buttons and range inputs, explicit selected pair and spacing outputs without color dependence.
 - Column Grid Composer: native column buttons with width/weight labels, pressed state, focus restoration and exact numeric track sizes.
 
+- Type Scale Composer: labeled numeric inputs, exact semantic token text, pressed level buttons and reduced-motion font transitions.
+- Footnote Index: two linked native reference/row button views, stable identities, focus restoration and live numbering.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
