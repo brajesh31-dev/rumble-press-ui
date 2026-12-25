@@ -4,7 +4,7 @@
 
 [![Component index](https://img.shields.io/badge/target-94%20controls-eb2246)](#component-index) · [Live Rumble Press gallery](https://brajesh31-dev.github.io/rumble-press-ui/) · [Braj Studio UI source catalog](https://github.com/brajesh31-dev/braj-studio-ui) · [Security policy](SECURITY.md)
 
-> Development status: this checkpoint has 34 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and ten original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve and press queue. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. No public package release is represented as complete.
+> Development status: this checkpoint has 36 verified source folders out of the target 94. It includes all 24 recovered Rumble Press controls and twelve original additions: registration, CMYK coverage, signature imposition, crop window, bleed, grain direction, sheet nesting, fold route, dot gain curve, press queue, ink density gauge and spot color mixer. The published preview is delivered through GitHub Actions; the source count can be ahead of the currently deployed gallery while new browser checks run. The original-only registry v0.1.0 contains seven original controls and one umbrella; later source counts may exceed current packaged releases.
 
 ## Contents
 
@@ -62,6 +62,8 @@ A source folder, runnable HTML preview, package metadata, and component README a
 | [Fold Route](kits/loud/fold-route/README.md) | Original visual implementation | [Interactive demo](kits/loud/fold-route/index.html) | `npm install ./kits/loud/fold-route` |
 | [Dot Gain Curve](kits/loud/dot-gain-curve/README.md) | Original visual implementation | [Interactive demo](kits/loud/dot-gain-curve/index.html) | `npm install ./kits/loud/dot-gain-curve` |
 | [Press Queue](kits/loud/press-queue/README.md) | Original visual implementation | [Interactive demo](kits/loud/press-queue/index.html) | `npm install ./kits/loud/press-queue` |
+| [Ink Density Gauge](kits/loud/ink-density-gauge/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/ink-density-gauge` |
+| [Spot Color Mixer](kits/loud/spot-color-mixer/README.md) | Original MIT | Live native preview | `npm install ./kits/loud/spot-color-mixer` |
 
 ## Install locally
 
@@ -73,7 +75,7 @@ npm run check
 npm run serve
 ```
 
-Open the gallery at the local server's root. For a local umbrella installation, run `npm install .` and import `getCatalog` or `createPreview` from this package. The preview helper mounts a verified standalone component by slug in its own sandboxed iframe rather than merging inherited globals. The original-only registry bundle is separately staged as `@brajesh31-dev/rumble-press-code`; it contains only original JavaScript, typed contracts and license material. No publication is claimed until GitHub Packages confirms it.
+Open the gallery at the local server's root. For a local umbrella installation, run `npm install .` and import `getCatalog` or `createPreview` from this package. The preview helper mounts a verified standalone component by slug in its own sandboxed iframe rather than merging inherited globals. The original-only registry bundle is separately staged as `@brajesh31-dev/rumble-press-code`; it contains only original JavaScript, typed contracts and license material. The v0.1.0 original-only umbrella is published; check GitHub Packages for current version availability.
 
 The component command installs a component from its actual local package directory; it does not claim that an npm registry release already exists. This repository ships standalone browser files and per-component package metadata. Use per-component documentation for the exact custom element tag and supported attributes.
 
