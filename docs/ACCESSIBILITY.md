@@ -65,6 +65,9 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Glyph Specimen: native search and labeled glyph buttons, Unicode text, grid arrow keys and focus restoration.
 - Line Break Editor: native individually labeled break buttons, pressed state, text warning and focus preservation.
 
+- Optical Margin Switch: labeled sample selector/offset range, pressed hanging state, explicit pixel shift and motion reduction.
+- Inline Markup Stamp: native word and mark buttons, explicit pressed states, text-only output and focus restoration.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
