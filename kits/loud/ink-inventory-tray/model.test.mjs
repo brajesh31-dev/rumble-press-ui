@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,adjust,inspect} from './model.mjs';
+test('independent selected ink adjustments do not alter neighbors',()=>{const a=normalize({selected:'y',batch:10}),b=adjust(a,-1);assert.deepEqual(b.quantities,[72,45,20,88]);assert.deepEqual(inspect(b).low,['y']);assert.deepEqual(a.quantities,[72,45,30,88])});
+test('inventory bounds and threshold are inclusive',()=>{assert.equal(inspect(adjust({quantities:[100,0,0,0],selected:'c',batch:25},1)).current.quantity,100);assert.equal(inspect({quantities:[25,26,0,100],threshold:25}).records[0].low,true);assert.equal(inspect({quantities:[25,26,0,100],threshold:25}).records[1].low,false)});
+test('invalid selected ID and counts normalize',()=>assert.deepEqual(normalize({selected:'bad',quantities:[-1,999,'no',45],batch:0,threshold:1000}),{selected:'c',quantities:[0,100,30,45],batch:1,threshold:100}));
