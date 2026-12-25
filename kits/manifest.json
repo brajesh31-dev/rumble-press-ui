@@ -1279,5 +1279,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "list-swatch-ledger": {
+    "title": "Swatch Ledger",
+    "kind": "list",
+    "description": "Original local RGB swatch collection with safe names, stable IDs, selectable preview and reordering.",
+    "licensed": false,
+    "preview": "/kits/loud/swatch-ledger/index.html",
+    "source": "/kits/loud/swatch-ledger/component.js",
+    "slug": "swatch-ledger",
+    "pkg": "@brajesh31-dev/rumble-swatch-ledger",
+    "install": "npm install ./kits/loud/swatch-ledger",
+    "tag": "rumble-swatch-ledger",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-editorial-priority-matrix": {
+    "title": "Editorial Priority Matrix",
+    "kind": "layout",
+    "description": "Four-story interactive 2D editorial prioritization board with independent states, pointer/keyboard movement and explicit quadrant classification.",
+    "licensed": false,
+    "preview": "/kits/loud/editorial-priority-matrix/index.html",
+    "source": "/kits/loud/editorial-priority-matrix/component.js",
+    "slug": "editorial-priority-matrix",
+    "pkg": "@brajesh31-dev/rumble-editorial-priority-matrix",
+    "install": "npm install ./kits/loud/editorial-priority-matrix",
+    "tag": "rumble-editorial-matrix",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
