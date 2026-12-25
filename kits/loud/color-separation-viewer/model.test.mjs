@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {CHANNELS,normalize,toggle,inspect} from './model.mjs';
+test('independently hiding one plate changes only its coverage contribution',()=>{const a=inspect({region:'A'}),b=inspect(toggle(a,'C'));assert.equal(a.total-b.total,65);assert.equal(b.inks.C,0);assert.equal(b.inks.M,a.inks.M);assert.deepEqual(inspect(toggle(b,'C')).inks,a.inks)});
+test('all hidden produces zero coverage for every region',()=>{for(const region of ['A','B','C'])assert.equal(inspect({visible:[],region}).total,0)});
+test('unknown/duplicate plates are ignored and region cannot prototype-inject',()=>{assert.deepEqual(normalize({visible:['Y','Y','C','z'],region:'__proto__',mode:'x'}),{visible:['C','Y'],region:'A',mode:'composite'});assert.deepEqual(normalize().visible,CHANNELS)});
