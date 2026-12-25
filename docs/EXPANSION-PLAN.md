@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Ten original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Twelve original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -15,9 +15,10 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 9. Dot Gain Curve — editable paper-gain mapping graph and reset.
 10. Press Queue — reorder print jobs with real state and keyboard movement.
 
-## Planned production and print controls
 11. Ink Density Gauge — measured density target range and warning bands.
 12. Spot Color Mixer — ratio-based spot blend with exact percentages.
+
+## Planned production and print controls
 13. Knockout Proof — overlay overlap mode, clipping and knockout toggle.
 14. Trapping Inspector — constrained overlap in a two-color proof.
 15. Halftone Screen — angle, frequency, dot-shape preview with parameter output.
