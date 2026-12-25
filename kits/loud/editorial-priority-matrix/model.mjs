@@ -1,0 +1,5 @@
+const defaults=[{id:'p1',title:'Cover story',impact:8,effort:7},{id:'p2',title:'Studio notes',impact:5,effort:3},{id:'p3',title:'Type interview',impact:7,effort:4},{id:'p4',title:'Back page',impact:3,effort:2}];
+const cap=(v,f)=>{const n=Number(v);return v!=null&&v!==''&&Number.isFinite(n)?Math.max(0,Math.min(10,Math.round(n))):f};
+export function normalize(raw={}){const items=defaults.map(p=>{const v=Array.isArray(raw?.items)?raw.items.find(n=>n?.id===p.id):null;return {...p,impact:cap(v?.impact,p.impact),effort:cap(v?.effort,p.effort)}});return {items,selected:items.some(p=>p.id===raw?.selected)?raw.selected:'p1'}}
+export function assign(raw,id,impact,effort){const v=normalize(raw),item=v.items.find(p=>p.id===id);if(item){v.selected=id;item.impact=cap(impact,item.impact);item.effort=cap(effort,item.effort)}return v}
+export function classify(raw){const v=normalize(raw),items=v.items.map(p=>({...p,quadrant:p.impact>=5?(p.effort>=5?'major':'quick'):(p.effort>=5?'review':'minor')})),current=items.find(p=>p.id===v.selected);return {...v,classified:items,current}}
