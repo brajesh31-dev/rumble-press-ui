@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>v!=null&&v!==''&&Number.isFinite(Number(v))?Math.max(l,Math.min(h,Math.round(Number(v)))):f;
+export function normalize(raw={}){return {page:cap(raw.page,1,999,12),edge:['top','bottom'].includes(raw.edge)?raw.edge:'bottom',align:['left','center','right','outside','inside'].includes(raw.align)?raw.align:'outside',inset:cap(raw.inset,2,16,8)}}
+export function position(raw){const v=normalize(raw),odd=v.page%2===1,side=v.align==='outside'?(odd?'right':'left'):v.align==='inside'?(odd?'left':'right'):v.align,x=side==='left'?v.inset:side==='right'?100-v.inset:50,y=v.edge==='top'?v.inset:100-v.inset;return {...v,odd,side,x,y}}
