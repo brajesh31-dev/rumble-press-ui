@@ -27,8 +27,11 @@ jobs:
           node tools/browser-check.cjs
       - uses: actions/configure-pages@v5
       - run: |
+          node tools/site-metadata.cjs
           mkdir _site
           cp -R index.html gallery.css gallery.js kits assets docs _site/
+          cp dist/site-metadata/{sitemap.xml,robots.txt} _site/
+          node tools/site-metadata.cjs dist/site-metadata --apply-site _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
           path: _site
