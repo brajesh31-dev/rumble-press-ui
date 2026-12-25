@@ -1,0 +1,20 @@
+name: Dependency and source security checks
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 2'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run check
+      - name: Read-only locked dependency advisory audit
+        run: npm audit --prefix tools/test-runtime --package-lock-only --ignore-scripts --audit-level=low
