@@ -63,12 +63,11 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 51. Color Contrast Proof — exact transparent comparison of opaque sRGB pairs and text thresholds.
 52. Paper Texture Sampler — original independent vector surface patterns.
 
-## Planned production and print controls
-53. Press Temperature Band — select and track a reference band, no real equipment.
+53. Press Temperature Band — independent local reference reading and inclusive threshold deviation.
+
+54. Leading Caliper — independent actual font size and line-height, visible caliper.
 
 ## Typography and editorial controls
-
-54. Leading Caliper — line-height adjustment and vertical spacing meter.
 55. Rag Balance — adjustable column width and measure/widow warning.
 56. Word Spacing Proof — distinguish word from letter spacing in a sample.
 57. Hanging Indent — interactive indent/ruler for hanging paragraphs.
