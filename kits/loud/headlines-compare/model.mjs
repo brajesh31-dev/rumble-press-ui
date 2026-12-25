@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>v!=null&&v!==''&&Number.isFinite(Number(v))?Math.max(l,Math.min(h,Math.round(Number(v)))):f;
+export function normalize(raw={}){return {a:typeof raw.a==='string'?raw.a.slice(0,48):'MAKE NOISE IN INK',b:typeof raw.b==='string'?raw.b.slice(0,48):'PRINT THE NEXT ISSUE',size:cap(raw.size,12,36,24),selected:['a','b'].includes(raw.selected)?raw.selected:'a'}}
+export function compare(raw,measure){const v=normalize(raw),valid=s=>{const n=Number(measure(s,v.size));return Number.isFinite(n)&&n>=0?Math.round(n*10)/10:0},widthA=valid(v.a),widthB=valid(v.b);return {...v,widthA,widthB,difference:Math.round(Math.abs(widthA-widthB)*10)/10,longer:widthA===widthB?'tie':widthA>widthB?'a':'b'}}
