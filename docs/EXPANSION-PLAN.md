@@ -67,9 +67,10 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 
 54. Leading Caliper — independent actual font size and line-height, visible caliper.
 
+55. Column Balance — ordered block allocation, true exhaustive maximum balance.
+56. Word Spacing Proof — actual CSS word and letter spacing in separate live comparison.
+
 ## Typography and editorial controls
-55. Rag Balance — adjustable column width and measure/widow warning.
-56. Word Spacing Proof — distinguish word from letter spacing in a sample.
 57. Hanging Indent — interactive indent/ruler for hanging paragraphs.
 58. Paragraph Width Split — resizable two-column paragraph layout.
 59. Citation Marker — select citation anchor and update linked detail.
