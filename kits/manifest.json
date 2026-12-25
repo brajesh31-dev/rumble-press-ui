@@ -604,5 +604,113 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-crop-window": {
+    "title": "Crop Window",
+    "kind": "layout",
+    "description": "Bounded interactive poster crop, drag/move and four independent resize corners.",
+    "licensed": false,
+    "preview": "/kits/loud/crop-window/index.html",
+    "source": "/kits/loud/crop-window/component.js",
+    "slug": "crop-window",
+    "pkg": "@brajesh31-dev/rumble-crop-window",
+    "install": "npm install ./kits/loud/crop-window",
+    "tag": "rumble-crop-window",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-bleed-calculator": {
+    "title": "Bleed Calculator",
+    "kind": "print",
+    "description": "Interactive print artwork, trim and safe-margin sizing with exact unit conversions.",
+    "licensed": false,
+    "preview": "/kits/loud/bleed-calculator/index.html",
+    "source": "/kits/loud/bleed-calculator/component.js",
+    "slug": "bleed-calculator",
+    "pkg": "@brajesh31-dev/rumble-bleed-calculator",
+    "install": "npm install ./kits/loud/bleed-calculator",
+    "tag": "rumble-bleed-calculator",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-grain-direction-guide": {
+    "title": "Grain Direction Guide",
+    "kind": "print",
+    "description": "Interactive paper fiber orientation and independent fold crease study.",
+    "licensed": false,
+    "preview": "/kits/loud/grain-direction-guide/index.html",
+    "source": "/kits/loud/grain-direction-guide/component.js",
+    "slug": "grain-direction-guide",
+    "pkg": "@brajesh31-dev/rumble-grain-direction-guide",
+    "install": "npm install ./kits/loud/grain-direction-guide",
+    "tag": "rumble-grain-guide",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-press-sheet-nesting": {
+    "title": "Press Sheet Nesting",
+    "kind": "print",
+    "description": "Interactive uniform rectangular print yield proof with real orientation comparison.",
+    "licensed": false,
+    "preview": "/kits/loud/press-sheet-nesting/index.html",
+    "source": "/kits/loud/press-sheet-nesting/component.js",
+    "slug": "press-sheet-nesting",
+    "pkg": "@brajesh31-dev/rumble-press-sheet-nesting",
+    "install": "npm install ./kits/loud/press-sheet-nesting",
+    "tag": "rumble-sheet-nesting",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
