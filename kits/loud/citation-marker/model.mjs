@@ -1,0 +1,4 @@
+export const SOURCES=[{id:'a',label:'Ink study',detail:'Local proof A · spot color comparison'},{id:'b',label:'Column notes',detail:'Local proof B · grid and line height'},{id:'c',label:'Stock test',detail:'Local proof C · substrate sample'}];
+export function normalize(raw={}){const ids=SOURCES.map(x=>x.id),selected=ids.includes(raw.selected)?raw.selected:'a';return {selected,style:raw.style==='number'?'number':'letter'}}
+export function reference(raw){const v=normalize(raw),index=SOURCES.findIndex(x=>x.id===v.selected);return {...v,index,marker:v.style==='number'?String(index+1):v.selected.toUpperCase(),source:{...SOURCES[index]}}}
+export function adjacent(raw,delta){const v=normalize(raw),i=SOURCES.findIndex(x=>x.id===v.selected);return {...v,selected:SOURCES[(i+delta+SOURCES.length)%SOURCES.length].id}}
