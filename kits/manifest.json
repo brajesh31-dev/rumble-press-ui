@@ -1171,5 +1171,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-page-map": {
+    "title": "Page Map",
+    "kind": "layout",
+    "description": "Interactive original paper-thumbnail map with actual single/spread navigation, cover and trailing-page handling.",
+    "licensed": false,
+    "preview": "/kits/loud/page-map/index.html",
+    "source": "/kits/loud/page-map/component.js",
+    "slug": "page-map",
+    "pkg": "@brajesh31-dev/rumble-page-map",
+    "install": "npm install ./kits/loud/page-map",
+    "tag": "rumble-page-map",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-baseline-grid": {
+    "title": "Baseline Grid",
+    "kind": "layout",
+    "description": "Interactive four-line text baseline proof with independent interval, leading, offset and nearest-grid snap.",
+    "licensed": false,
+    "preview": "/kits/loud/baseline-grid/index.html",
+    "source": "/kits/loud/baseline-grid/component.js",
+    "slug": "baseline-grid",
+    "pkg": "@brajesh31-dev/rumble-baseline-grid",
+    "install": "npm install ./kits/loud/baseline-grid",
+    "tag": "rumble-baseline-grid",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
