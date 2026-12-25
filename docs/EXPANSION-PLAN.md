@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Fourteen original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Sixteen original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -21,11 +21,12 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 13. Knockout Proof — overlay overlap mode, clipping and knockout toggle.
 14. Halftone Screen — angle, frequency, dot-shape preview with parameter output.
 
+15. Proof Approval — compare proof versions and explicit approval state.
+16. Print Run Counter — track accepted/rejected batches, undo and overrun.
+
 ## Planned production and print controls
-15. Trapping Inspector — constrained overlap in a two-color proof.
-16. Color Separation Viewer — isolate CMYK layers and inspect output coverage.
-17. Proof Approval — compare proof versions and explicit approval state.
-18. Print Run Counter — track run target, produced count and remaining sheets.
+17. Trapping Inspector — constrained overlap in a two-color proof.
+18. Color Separation Viewer — isolate CMYK layers and inspect output coverage.
 19. Registration Grid — multi-point offset comparison with reset.
 20. Page Creep Estimator — simple booklet paper-thickness compensation estimate.
 21. Sheet Stock Selector — constrained size/orientation and press-fit warnings.
