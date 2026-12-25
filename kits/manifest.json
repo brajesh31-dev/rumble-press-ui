@@ -2197,5 +2197,167 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-masthead-alignment": {
+    "title": "Masthead Alignment",
+    "kind": "layout",
+    "description": "A draggable actual masthead block with independent horizontal/vertical sliders and named layout anchors.",
+    "licensed": false,
+    "preview": "/kits/loud/masthead-alignment/index.html",
+    "source": "/kits/loud/masthead-alignment/component.js",
+    "slug": "masthead-alignment",
+    "pkg": "@brajesh31-dev/rumble-masthead-alignment",
+    "install": "npm install ./kits/loud/masthead-alignment",
+    "tag": "rumble-masthead-alignment",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-page-number-positioner": {
+    "title": "Page Number Positioner",
+    "kind": "layout",
+    "description": "Real folio placement with odd/even binding convention, independent edge, alignment and inset.",
+    "licensed": false,
+    "preview": "/kits/loud/page-number-positioner/index.html",
+    "source": "/kits/loud/page-number-positioner/component.js",
+    "slug": "page-number-positioner",
+    "pkg": "@brajesh31-dev/rumble-page-number-positioner",
+    "install": "npm install ./kits/loud/page-number-positioner",
+    "tag": "rumble-page-number",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-image-focal-position": {
+    "title": "Image Focal Position",
+    "kind": "layout",
+    "description": "Actual object-fit image with independently adjustable CSS focal position and frame aspect.",
+    "licensed": false,
+    "preview": "/kits/loud/image-focal-position/index.html",
+    "source": "/kits/loud/image-focal-position/component.js",
+    "slug": "image-focal-position",
+    "pkg": "@brajesh31-dev/rumble-image-focal-position",
+    "install": "npm install ./kits/loud/image-focal-position",
+    "tag": "rumble-image-focal",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-safe-area-overlay": {
+    "title": "Safe Area Overlay",
+    "kind": "layout",
+    "description": "Actual content rectangle against four independently checked page boundaries, visible guide and violation state.",
+    "licensed": false,
+    "preview": "/kits/loud/safe-area-overlay/index.html",
+    "source": "/kits/loud/safe-area-overlay/component.js",
+    "slug": "safe-area-overlay",
+    "pkg": "@brajesh31-dev/rumble-safe-area-overlay",
+    "install": "npm install ./kits/loud/safe-area-overlay",
+    "tag": "rumble-safe-area",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-sticker-placement": {
+    "title": "Sticker Placement",
+    "kind": "layout",
+    "description": "Three independent actual sticker positions, native/keyboard/drag controls and pairwise rectangular collision checks.",
+    "licensed": false,
+    "preview": "/kits/loud/sticker-placement/index.html",
+    "source": "/kits/loud/sticker-placement/component.js",
+    "slug": "sticker-placement",
+    "pkg": "@brajesh31-dev/rumble-sticker-placement",
+    "install": "npm install ./kits/loud/sticker-placement",
+    "tag": "rumble-sticker-placement",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-ruler-units": {
+    "title": "Ruler Units",
+    "kind": "layout",
+    "description": "Exact standard millimeter, inch and typography point conversion with a common physical bound and local illustrative ruler.",
+    "licensed": false,
+    "preview": "/kits/loud/ruler-units/index.html",
+    "source": "/kits/loud/ruler-units/component.js",
+    "slug": "ruler-units",
+    "pkg": "@brajesh31-dev/rumble-ruler-units",
+    "install": "npm install ./kits/loud/ruler-units",
+    "tag": "rumble-ruler-units",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
