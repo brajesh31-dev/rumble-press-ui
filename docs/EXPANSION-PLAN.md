@@ -60,30 +60,31 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 49. Spread Divider — true two-panel resize, pointer and keyboard.
 50. Print Label Maker — real format-specific local text validation.
 
+51. Color Contrast Proof — exact transparent comparison of opaque sRGB pairs and text thresholds.
+52. Paper Texture Sampler — original independent vector surface patterns.
+
 ## Planned production and print controls
-51. Press Temperature Band — select and track a reference band, no real equipment.
+53. Press Temperature Band — select and track a reference band, no real equipment.
 
 ## Typography and editorial controls
 
-52. Leading Caliper — line-height adjustment and vertical spacing meter.
-53. Rag Balance — adjustable column width and measure/widow warning.
-54. Font Size Strip — stepped scale generator with semantic sizes.
-55. Word Spacing Proof — distinguish word from letter spacing in a sample.
-56. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-57. Paragraph Width Split — resizable two-column paragraph layout.
-58. Citation Marker — select citation anchor and update linked detail.
-59. Epigraph Layout — choose quote block alignments and width.
-60. Story Deck Sorter — prioritize editable editorial story cards.
-61. Headlines Compare — compare two headings without destructive edits.
+54. Leading Caliper — line-height adjustment and vertical spacing meter.
+55. Rag Balance — adjustable column width and measure/widow warning.
+56. Word Spacing Proof — distinguish word from letter spacing in a sample.
+57. Hanging Indent — interactive indent/ruler for hanging paragraphs.
+58. Paragraph Width Split — resizable two-column paragraph layout.
+59. Citation Marker — select citation anchor and update linked detail.
+60. Epigraph Layout — choose quote block alignments and width.
+61. Story Deck Sorter — prioritize editable editorial story cards.
+62. Headlines Compare — compare two headings without destructive edits.
 
 ## Layout and studio controls
 
-62. Masthead Alignment — draggable axes and edge snap.
-63. Page Number Positioner — choose actual anchor placement.
-64. Picture Frame Crop — constrained aspect-ratio crop and reset.
-65. Safe Area Overlay — visible content/paper boundary and warning.
-66. Sticker Placement — snap multiple independent sticker objects to page.
-67. Ruler Units — convert point/mm/inch precisely.
-68. Issue Number Selector — structured year/edition state.
-69. Paper Texture Sampler — choose distinctly rendered local textures.
+63. Masthead Alignment — draggable axes and edge snap.
+64. Page Number Positioner — choose actual anchor placement.
+65. Picture Frame Crop — constrained aspect-ratio crop and reset.
+66. Safe Area Overlay — visible content/paper boundary and warning.
+67. Sticker Placement — snap multiple independent sticker objects to page.
+68. Ruler Units — convert point/mm/inch precisely.
+69. Issue Number Selector — structured year/edition state.
 70. Pagination Marker — configurable navigation with bounded page counts.
