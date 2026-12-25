@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,inspect} from './model.mjs';
+test('positive shift creates gap until trap exceeds shift',()=>{const a=inspect({shift:1.2,trap:.8});assert.equal(a.gap,.4);assert.equal(a.status,'gap');assert.equal(inspect({shift:1.2,trap:1.2}).status,'meet');assert.equal(inspect({shift:1.2,trap:2}).overlap,.8)});
+test('trap side changes the edge locations but not net gap',()=>{const a=inspect({shift:1,trap:.5,direction:'left'}),b=inspect({shift:1,trap:.5,direction:'right'});assert.equal(a.gap,b.gap);assert.equal(a.leftEdge,.5);assert.equal(b.leftEdge,0);assert.equal(b.rightEdge,.5)});
+test('negative shift overlaps and input bounds preserve geometry',()=>{assert.equal(inspect({shift:-3,trap:3}).overlap,6);assert.deepEqual(normalize({shift:99,trap:-1,direction:'bad'}),{shift:3,trap:0,direction:'left'})});
