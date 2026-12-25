@@ -1,0 +1,3 @@
+const cap=(v,l,h,f)=>v!=null&&v!==''&&Number.isFinite(Number(v))?Math.max(l,Math.min(h,Math.round(Number(v)))):f;
+export function normalize(raw={}){return {align:['left','center','right'].includes(raw.align)?raw.align:'center',width:cap(raw.width,48,100,76),attribution:raw.attribution!==false&&raw.attribution!=='false',quote:typeof raw.quote==='string'?raw.quote.slice(0,160):'The next impression is never quite the same.'}}
+export function layout(raw){const v=normalize(raw);return {...v,inset:v.align==='center'?(100-v.width)/2:v.align==='right'?100-v.width:0,endInset:v.align==='center'?(100-v.width)/2:v.align==='left'?100-v.width:0}}
