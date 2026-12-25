@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,toggle,groupSet,progress} from './model.mjs';
+test('group completion leaves other group unchanged and reports partial progress',()=>{const a=progress(groupSet(normalize(),'art',true));assert.equal(a.done,3);assert.equal(a.groups[0].done,3);assert.equal(a.groups[1].done,0);assert.equal(a.complete,false)});
+test('all set and one toggle restore precise incomplete state',()=>{const s=groupSet(normalize(),'all',true);assert.equal(progress(s).complete,true);assert.equal(progress(toggle(s,'trim')).done,5);assert.equal(progress(toggle(s,'trim')).complete,false)});
+test('invalid and duplicate item IDs are ignored in canonical order',()=>{assert.deepEqual(normalize({checked:['trim','invalid','fonts','trim'],group:'unknown'}),{checked:['fonts','trim'],group:'all'})});
