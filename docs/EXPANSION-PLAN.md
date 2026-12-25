@@ -1,6 +1,6 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Thirty-eight original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Forty original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
 
 ## Original controls in this checkpoint
 
@@ -47,24 +47,24 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 36. Plate Rotation Lock — free raw rotation, quadrant snapping and directional steps.
 37. Ink Inventory Tray — independent normalized reservoirs and low threshold.
 38. Annotation Pinboard — stable local notes and editable independent marker geometry.
+39. Headline Fit — measured text fitting under bounded font size.
+40. Tab Stop Ruler — independently movable ordered stops and exact segment widths.
 
 ## Planned production and print controls
-39. Press Temperature Band — select and track a reference band, no real equipment.
-40. Job Waste Ratio — input good/reject counts and computed waste ratio.
+41. Press Temperature Band — select and track a reference band, no real equipment.
+42. Job Waste Ratio — input good/reject counts and computed waste ratio.
 
 ## Typography and editorial controls
 
-41. Leading Caliper — line-height adjustment and vertical spacing meter.
-42. Rag Balance — adjustable column width and measure/widow warning.
-43. Glyph Specimen — searchable locally available specimen grid.
-44. Font Size Strip — stepped scale generator with semantic sizes.
-45. Text Wrap Ruler — actual wrapping measure and line-count output.
-46. Optical Margin Switch — compare punctuation alignment and visible baseline.
-47. Word Spacing Proof — distinguish word from letter spacing in a sample.
-48. Line Break Editor — editable line-break sequence and clear/reset.
-49. Headline Fit — measure headline fitting under bounded size constraint.
-50. Hanging Indent — interactive indent/ruler for hanging paragraphs.
-51. Tab Stop Ruler — move individual tab stops and list positions.
+43. Leading Caliper — line-height adjustment and vertical spacing meter.
+44. Rag Balance — adjustable column width and measure/widow warning.
+45. Glyph Specimen — searchable locally available specimen grid.
+46. Font Size Strip — stepped scale generator with semantic sizes.
+47. Text Wrap Ruler — actual wrapping measure and line-count output.
+48. Optical Margin Switch — compare punctuation alignment and visible baseline.
+49. Word Spacing Proof — distinguish word from letter spacing in a sample.
+50. Line Break Editor — editable line-break sequence and clear/reset.
+51. Hanging Indent — interactive indent/ruler for hanging paragraphs.
 52. Paragraph Width Split — resizable two-column paragraph layout.
 53. Inline Markup Stamp — toggle emphasis annotations on selected text.
 54. Citation Marker — select citation anchor and update linked detail.
