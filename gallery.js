@@ -6,7 +6,7 @@
   const pretty=s=>s.split('-').map(x=>x.charAt(0).toUpperCase()+x.slice(1)).join(' ');
   const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
   try {
-    const res=await fetch('./kits/manifest.json');if(!res.ok)throw new Error('Component index unavailable');
+    const manifestURL=new URL('./kits/manifest.json',window.location.href);manifestURL.searchParams.set('preview',String(Date.now()));const res=await fetch(manifestURL,{cache:'no-store'});if(!res.ok)throw new Error('Component index unavailable');
     const items=Object.entries(await res.json()).map(([id,v])=>({...v,id,kind:v.kind||id.split('-')[0],title:v.title||pretty(v.slug)}));
     document.querySelector('#phase').textContent=items.length===94?'Complete 94-control collection.':items.length+' of 94 target controls available in this preview. Expansion in development.';
     for(const k of new Set(items.map(x=>x.kind))){const o=el('option',null,labels[k]||pretty(k));o.value=k;family.append(o)}
