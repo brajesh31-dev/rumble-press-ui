@@ -2359,5 +2359,59 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "layout-issue-number-selector": {
+    "title": "Issue Number Selector",
+    "kind": "layout",
+    "description": "An actual structured edition identifier with independent year/season/number, seasonal rollover and formatting.",
+    "licensed": false,
+    "preview": "/kits/loud/issue-number-selector/index.html",
+    "source": "/kits/loud/issue-number-selector/component.js",
+    "slug": "issue-number-selector",
+    "pkg": "@brajesh31-dev/rumble-issue-number-selector",
+    "install": "npm install ./kits/loud/issue-number-selector",
+    "tag": "rumble-issue-number",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "layout-pagination-marker": {
+    "title": "Pagination Marker",
+    "kind": "layout",
+    "description": "Actual bounded page navigation with endpoints, current neighbors, real single missing pages and noninteractive gap markers.",
+    "licensed": false,
+    "preview": "/kits/loud/pagination-marker/index.html",
+    "source": "/kits/loud/pagination-marker/component.js",
+    "slug": "pagination-marker",
+    "pkg": "@brajesh31-dev/rumble-pagination-marker",
+    "install": "npm install ./kits/loud/pagination-marker",
+    "tag": "rumble-pagination-marker",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "model.mjs",
+      "model.test.mjs",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
