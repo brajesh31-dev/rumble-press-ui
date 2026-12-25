@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,inspect,move} from './model.mjs';
+test('default polygon is simple with positive area and defensive copies',()=>{const a=normalize(),b=normalize();a.points[0].x=50;assert.notEqual(a.points[0].x,b.points[0].x);assert(inspect(b).valid);assert(inspect(b).area>0)});
+test('crossing shape and duplicate vertices are invalid',()=>{const a=normalize();a.points=[{x:10,y:10},{x:90,y:90},{x:10,y:90},{x:90,y:10},{x:50,y:5}];assert(inspect(a).crossings>0);assert.equal(inspect(a).valid,false);a.points[1]={...a.points[0]};assert.equal(inspect(a).valid,false)});
+test('selected vertex movement clamps to proof bounds and leaves other vertices alone',()=>{const before=normalize(),next=move(before,3,300,0);assert.deepEqual(next.points[3],{x:96,y:4});assert.deepEqual(next.points[0],before.points[0]);assert.equal(next.selected,3)});
