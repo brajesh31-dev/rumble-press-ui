@@ -14,6 +14,31 @@
 
 These are existing credited gallery reference thumbnails, not new original artwork or assets for a code-only package.
 
+## Verified v1.0.0-preview.1 distribution
+
+The original-only preview contains 78 independently authored native UI controls and an umbrella, separate from the 24 attributed or reconstructed source-gallery reference controls. All 102 gallery controls remain available.
+
+| Channel | Verified status |
+| --- | --- |
+| GitHub Pages | 102 interactive previews, component contract checks and security scan passed |
+| GitHub Packages | 79 public v1.0.0-preview.1 versions; 69 previous package names preserved and 10 added |
+| GitHub Releases | 79 new named prereleases with exact archive, checksum and evidence; 28 historical releases retained |
+| Personal npm | 25 of 79 submissions accepted and hash-verified |
+| Organization npm | 25 of 79 submissions accepted and hash-verified |
+| npm remaining | 108 staged submissions blocked by npm's package-reservation limit; owner review and approval of existing stages must free capacity |
+| GitHub-backed jsDelivr | 148 original source entries byte-verified: 78 controls and 70 adjacent local model modules |
+| npm-backed jsDelivr | Requires independently approved public versions; not yet claimed |
+
+The public [GitHub Packages listing](https://github.com/brajesh31-dev?tab=packages&repo_name=rumble-press-ui), [79 new and 28 prior releases](https://github.com/brajesh31-dev/rumble-press-ui/releases), and [exact successful publication workflow](https://github.com/brajesh31-dev/rumble-press-ui/actions/runs/51905514172) provide independently verifiable evidence. Every new release archive and evidence SHA-256 matched the locally checked archive. See the [full delivery matrix](docs/DELIVERY-MATRIX.md) for the complete original-only catalog and intended npm scopes. The preview source revision is 79a4d5eca8a24efc9c6d8596b4a1c71ad8f7e3c2.
+
+The isolated GitHub registry preview for an original control can be installed using its exact verified name, for example:
+
+~~~sh
+npm install --registry=https://npm.pkg.github.com @brajesh31-dev/rumble-registration-loupe@1.0.0-preview.1
+~~~
+
+Use the native custom element in a browser module application and retain the adjacent local model when required. No original visual code has changed. The public npm registry requires a separate owner approval for staged versions. Do not bypass package reservation or security limits; npm submissions resume after sufficient legitimate approvals free reservation capacity.
+
 ## Contents
 
 - [Verified inventory and roadmap](#verified-inventory-and-roadmap)
