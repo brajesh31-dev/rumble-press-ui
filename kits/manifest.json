@@ -2463,5 +2463,55 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "typography-proof-wipe": {
+    "title": "Proof Wipe",
+    "kind": "typography",
+    "description": "Actual adjustable before/after text revision reveal with direct drag, keyboard range, endpoint shortcuts and native numeric form value.",
+    "licensed": false,
+    "preview": "/kits/loud/proof-wipe/index.html",
+    "source": "/kits/loud/proof-wipe/component.js",
+    "slug": "proof-wipe",
+    "pkg": "@brajesh31-dev/rumble-proof-wipe",
+    "install": "npm install ./kits/loud/proof-wipe",
+    "tag": "rumble-proof-wipe",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "print-perforation-strip": {
+    "title": "Perforation Strip",
+    "kind": "print",
+    "description": "Independently numbered tear-off tickets; real inventory removal, LIFO undo, restore, configurable prefix/count and native remaining-ID form value.",
+    "licensed": false,
+    "preview": "/kits/loud/perforation-strip/index.html",
+    "source": "/kits/loud/perforation-strip/component.js",
+    "slug": "perforation-strip",
+    "pkg": "@brajesh31-dev/rumble-perforation-strip",
+    "install": "npm install ./kits/loud/perforation-strip",
+    "tag": "rumble-perforation-strip",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
