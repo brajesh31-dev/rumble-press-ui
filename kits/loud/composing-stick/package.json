@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-composing-stick",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Actual bounded text insertion and deletion on movable metal glyph sorts, caret navigation, a separately retained printed proof and native form value.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
