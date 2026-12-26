@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-case-flip",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Native case mode radios transform actual Unicode text into upper, lower, title or sentence case; the printed output flips independently of the animation and submits as the form value.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
