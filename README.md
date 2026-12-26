@@ -8,10 +8,13 @@
 
 ## Standalone runtime expansion
 
-The earlier **94-control milestone** is retained without changing inherited or existing component implementations. A new independently selected expansion target is **177**. The first two new controls use one self-contained `component.js` file each, with inline CSS and original visuals, zero runtime dependencies, real native form participation and keyboard input. Their isolated demos and API guides are linked below; actual availability follows verified Pages deployments.
+The earlier **94-control milestone** is retained without changing inherited or existing component implementations. A new independently selected expansion target is **177**. New standalone controls use one self-contained `component.js` file each, with inline CSS and original visuals, zero runtime dependencies, real native form participation and keyboard input. Their isolated demos and API guides are linked below; actual availability follows verified Pages deployments.
 
 - [Composing Stick](kits/loud/composing-stick/) — real text sort insertion, caret, backspace and committed print proof. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/composing-stick/)
 - [Case Flip](kits/loud/case-flip/) — actual four-mode Unicode text conversion with printed paper choreography. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/case-flip/)
+
+- [Proof Wipe](kits/loud/proof-wipe/) — direct revision reveal, pointer and keyboard control, actual numeric output. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/proof-wipe/)
+- [Perforation Strip](kits/loud/perforation-strip/) — real proof ticket depletion, undo history and remaining-ID form value. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/perforation-strip/)
 
 ## Contents
 
