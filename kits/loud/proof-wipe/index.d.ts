@@ -1,8 +1,8 @@
 export type WipeChange = { percentage: number };
 export class RumbleProofWipe extends HTMLElement {
   value: number;
-  before: string;
-  after: string;
+  beforeText: string;
+  afterText: string;
   disabled: boolean;
   name: string;
   readonly form: HTMLFormElement | null;
