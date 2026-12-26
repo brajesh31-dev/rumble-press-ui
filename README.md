@@ -1,5 +1,7 @@
 # Rumble Press UI
 
+[Original-code preview delivery directory](docs/DELIVERY-MATRIX.md) · [Release process](docs/RELEASE.md)
+
 **Make noise in ink.** A print-inspired collection of independently reusable native web components. Expressive letterpress motion, ink-black outlines, vermilion accents, high-contrast color and halftone collision transform actual user input into visible printed state.
 
 [![Actual components](https://img.shields.io/badge/102%20controls-live-eb2246)](#component-index) [![Original registry eligible](https://img.shields.io/badge/78%20original%20controls-code%20only-192029)](#distribution-and-provenance) [![Roadmap](https://img.shields.io/badge/roadmap-177-f5d8b0)](docs/EXPANSION-PLAN.md)
