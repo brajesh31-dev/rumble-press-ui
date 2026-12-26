@@ -16,6 +16,9 @@ The earlier **94-control milestone** is retained without changing inherited or e
 - [Proof Wipe](kits/loud/proof-wipe/) — direct revision reveal, pointer and keyboard control, actual numeric output. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/proof-wipe/)
 - [Perforation Strip](kits/loud/perforation-strip/) — real proof ticket depletion, undo history and remaining-ID form value. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/perforation-strip/)
 
+- [Check Digit Stamp](kits/loud/check-digit-stamp/) — actual weighted checksum calculation, incorrect claim validation and form-gated proof ID. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/check-digit-stamp/)
+- [Proof Reel](kits/loud/proof-reel/) — real draft/commit revision history, undo/redo and history branching. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/proof-reel/)
+
 ## Contents
 
 - [Design grammar](#design-grammar)
