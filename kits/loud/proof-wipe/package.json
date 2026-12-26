@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-proof-wipe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Actual adjustable before/after text revision reveal with direct drag, keyboard range, endpoint shortcuts and native numeric form value.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
