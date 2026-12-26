@@ -1,11 +1,18 @@
 name: CodeQL JavaScript analysis
 on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '21 4 * * 1'
 permissions:
   contents: read
   security-events: write
+concurrency:
+  group: rumble-codeql-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   analyze:
     runs-on: ubuntu-latest
