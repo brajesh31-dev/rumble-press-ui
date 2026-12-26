@@ -1,8 +1,8 @@
 # Rumble Press expansion plan
 
-The target is 94 genuinely distinct components: 24 inherited visual implementations plus 70 newly authored components. The control metaphor is editorial, print-production and physical typography. Fifty original controls have source and offline model tests in the current checkpoint; the other proposals are unimplemented. Each original must include functional state, documented native custom-element API, isolated folder, accessible input and actual browser verification before being represented as complete.
+The historical 94-control milestone (24 reference gallery controls plus 70 originals) is complete. The actual verified baseline is **102 existing controls**, including the latest eight standalone originals; 78 have explicit original provenance and 24 remain reference-gallery-only. The [exact baseline Pages run 51877033995](https://github.com/brajesh31-dev/rumble-press-ui/actions/runs/51877033995) succeeded. The separately selected expansion roadmap is **177**, not delivered inventory; 75 more would be needed. This documentation enhancement creates no new components or repositories. Each future original must include meaningful state, accessible native custom-element interaction, independent source, documented API and actual verification before inclusion.
 
-## Original controls in this checkpoint
+## Original implemented controls at the 102-control baseline
 
 1. Registration Loupe — bounded two-axis color plate alignment.
 2. Ink Coverage Proof — real CMYK coverage preflight with proportional fitting.
@@ -90,3 +90,14 @@ The target is 94 genuinely distinct components: 24 inherited visual implementati
 
 69. Issue Number Selector — actual year/season rollover, independent issue and structured identifier formatting.
 70. Pagination Marker — bounded real page selection, endpoints, current neighbors and gap markers.
+
+71. Composing Stick — actual text sort insertion, caret movement and proof imprint.
+72. Case Flip — four-mode Unicode text transformation and copied source text.
+73. Proof Wipe — true revision reveal ratio with pointer and native range.
+74. Perforation Strip — independently depleted proof tickets with undo and remaining IDs.
+75. Check Digit Stamp — actual checksum arithmetic and form validity.
+76. Proof Reel — actual local draft, commit history, branching and undo/redo.
+77. Ink Matrix — editable local bitmap with native keyboard grid, rotation and inversion.
+78. Find & Replace Press — literal source editing, next/all, case matching and atomic bounds.
+
+The [manifest](../kits/manifest.json) and [root component index](../README.md#component-index) are authoritative. No speculative new control is represented as complete, and no package registry inventory is inferred from the gallery alone.
