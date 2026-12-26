@@ -98,7 +98,7 @@ const server=http.createServer((req,res)=>{const clean=decodeURIComponent(new UR
    const p=await browser.newPage({viewport:{width,height:850},reducedMotion:motion});const errorsNew=[],requests=[];p.on('pageerror',e=>errorsNew.push(e.message));p.on('request',r=>requests.push(r.url()));await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
    try{
     await p.goto(base+'kits/loud/composing-stick/index.html');
-    const s=p.locator('rumble-composing-stick');await s.waitFor();
+    const s=p.locator('rumble-composing-stick').first();await s.waitFor();
     const slot=s.getByRole('slider',{name:'Insertion slot'}),input=s.getByRole('textbox',{name:'Text to insert'});
     await slot.press('Home');await slot.press('ArrowRight');await slot.press('ArrowRight');assert.equal(await s.evaluate(e=>e.cursor),2);
     await input.fill('XO');await input.press('Enter');assert.deepEqual(await s.evaluate(e=>({value:e.value,cursor:e.cursor,proof:e.proof})),{value:'RUXOMBLE',cursor:4,proof:''});
@@ -114,7 +114,7 @@ const server=http.createServer((req,res)=>{const clean=decodeURIComponent(new UR
     assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));
     requests.length=0;
     await p.goto(base+'kits/loud/case-flip/index.html');
-    const c=p.locator('rumble-case-flip');await c.waitFor();
+    const c=p.locator('rumble-case-flip').first();await c.waitFor();
     assert.equal(await c.evaluate(e=>e.value),'PRINT LOUD. INK BITES!');
     await c.getByRole('textbox',{name:'Text before conversion'}).fill('sTRASSE! élAN test');
     await c.getByRole('radio',{name:'Lowercase'}).check();assert.equal(await c.evaluate(e=>e.value),'strasse! élan test');
