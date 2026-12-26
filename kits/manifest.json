@@ -2563,5 +2563,55 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-ink-matrix": {
+    "title": "Ink Matrix",
+    "kind": "print",
+    "description": "Native keyboard bitmap editing, actual 25-bit state and independent five-by-five live ink proof with rotation, inversion and clear operations.",
+    "licensed": false,
+    "preview": "/kits/loud/ink-matrix/index.html",
+    "source": "/kits/loud/ink-matrix/component.js",
+    "slug": "ink-matrix",
+    "pkg": "@brajesh31-dev/rumble-ink-matrix",
+    "install": "npm install ./kits/loud/ink-matrix",
+    "tag": "rumble-ink-matrix",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "editor-replace-press": {
+    "title": "Find & Replace Press",
+    "kind": "editor",
+    "description": "Literal search with exact match highlighting and real next/all replacement, case sensitivity, bounded output and native submitted text.",
+    "licensed": false,
+    "preview": "/kits/loud/replace-press/index.html",
+    "source": "/kits/loud/replace-press/component.js",
+    "slug": "replace-press",
+    "pkg": "@brajesh31-dev/rumble-replace-press",
+    "install": "npm install ./kits/loud/replace-press",
+    "tag": "rumble-replace-press",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
