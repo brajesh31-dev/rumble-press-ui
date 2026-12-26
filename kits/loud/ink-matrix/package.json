@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-ink-matrix",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Native keyboard bitmap editing, actual 25-bit state and independent five-by-five live ink proof with rotation, inversion and clear operations.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
