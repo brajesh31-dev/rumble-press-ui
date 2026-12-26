@@ -6,7 +6,7 @@ class RumblePerforationStrip extends HTMLElement{
  #internals;#prefix='RP';#count=6;#removed=[];#formDisabled=false;
  constructor(){super();this.#internals=this.attachInternals();const s=this.attachShadow({mode:'open'});
  s.innerHTML=`<style>
- :host{display:block;max-width:430px;color:#191b18;container-type:inline-size;font:700 12px/1.3 Arial,sans-serif}
+ :host{display:block;width:100%;min-width:0;max-width:430px;color:#191b18;container-type:inline-size;font:700 12px/1.3 Arial,sans-serif}
  *{box-sizing:border-box}
  .frame{background:#f1e0b5;border:3px solid #191b18;box-shadow:5px 5px #191b18;padding:9px}
  header{display:flex;justify-content:space-between;align-items:end;gap:6px;margin-bottom:8px;padding-bottom:6px;border-bottom:3px solid}
