@@ -2413,5 +2413,55 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "typography-composing-stick": {
+    "title": "Composing Stick",
+    "kind": "typography",
+    "description": "Actual bounded text insertion and deletion on movable metal glyph sorts, caret navigation, a separately retained printed proof and native form value.",
+    "licensed": false,
+    "preview": "/kits/loud/composing-stick/index.html",
+    "source": "/kits/loud/composing-stick/component.js",
+    "slug": "composing-stick",
+    "pkg": "@brajesh31-dev/rumble-composing-stick",
+    "install": "npm install ./kits/loud/composing-stick",
+    "tag": "rumble-composing-stick",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "typography-case-flip": {
+    "title": "Case Flip",
+    "kind": "typography",
+    "description": "Native case mode radios transform actual Unicode text into upper, lower, title or sentence case; the printed output flips independently of the animation and submits as the form value.",
+    "licensed": false,
+    "preview": "/kits/loud/case-flip/index.html",
+    "source": "/kits/loud/case-flip/component.js",
+    "slug": "case-flip",
+    "pkg": "@brajesh31-dev/rumble-case-flip",
+    "install": "npm install ./kits/loud/case-flip",
+    "tag": "rumble-case-flip",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
