@@ -93,3 +93,12 @@ npm install --registry=https://npm.pkg.github.com @brajesh31-dev/rumble-registra
 ~~~
 
 The same scoped package path can be used for npm only after the separate staged version is independently approved and published. A prepared name is not an installable version. Each standalone UI module defines its actual native custom element. Older original modules include their local original model.mjs and its package export; newer original modules are self-contained. No third-party runtime dependencies are included. The original-code MIT license and [NOTICE](../NOTICE.md) distinguish these components from inherited code, gallery imagery and other excluded media. Review [release verification](RELEASE.md) for exact stage, release and immutable source requirements.
+
+
+## Verified distribution checkpoint — 2026-12-26
+
+The original-only preview source is 79a4d5eca8a24efc9c6d8596b4a1c71ad8f7e3c2. The [release workflow](https://github.com/brajesh31-dev/rumble-press-ui/actions/runs/51905514172) succeeded for all 79 preview packages. All 79 corresponding named prereleases contain the exact archive, evidence and checksum. The public package inventory showed 79 names after publication, including 10 newly created names; all 28 historical source releases remain intact.
+
+The personal and existing organization scope npm processes submitted 25 each, all independently matched to their package version, archive SHA-1, stage ID and preview tag. The npm registry then rejected new reservations with E403, explicitly stating that existing staged packages must be published before further reservations can be created. Both loops stopped at Page Map, leaving 108 submissions pending. Approvals must occur through the maintainer's normal npm review and 2FA flow; no direct publish or retry around the registry restriction is permitted. Staged packages are not public npm versions.
+
+The 78 original control entries and their 70 required local model files were verified byte-for-byte using immutable GitHub-backed jsDelivr paths. All 237 scoped package variants passed original-code inventory checks and isolated offline consumer install/resolve checks. The 24 attributed or reconstructed controls are excluded from registry archives and new code-only release artifacts.
