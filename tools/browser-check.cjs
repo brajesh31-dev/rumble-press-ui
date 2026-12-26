@@ -131,5 +131,32 @@ const server=http.createServer((req,res)=>{const clean=decodeURIComponent(new UR
   originalChecks.push('composing-stick','case-flip')
  }
 
+
+ if(m["typography-proof-wipe"]&&m["print-perforation-strip"]){
+  for(const [width,motion] of [[1000,'no-preference'],[390,'no-preference'],[320,'reduce']]){
+   const p=await browser.newPage({viewport:{width,height:850},reducedMotion:motion});const errs=[],requests=[];p.on('pageerror',e=>errs.push(e.message));p.on('request',r=>requests.push(r.url()));await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+   try{
+    await p.goto(base+'kits/loud/proof-wipe/index.html');const w=p.locator('rumble-proof-wipe').first();await w.waitFor();
+    const range=w.getByRole('slider',{name:'Revision reveal percentage'}),stage=w.locator('.stage');assert.equal(await w.evaluate(e=>e.value),48);await range.press('Home');assert.equal(await w.evaluate(e=>e.value),0);assert.equal(await w.getByRole('button',{name:'ORIGINAL',exact:true}).getAttribute('aria-pressed'),'true');await w.getByRole('button',{name:'SPLIT',exact:true}).click();assert.equal(await w.evaluate(e=>e.value),50);assert.equal(await stage.evaluate(e=>e.style.getPropertyValue('--wipe')),'50%');
+    const box=await stage.boundingBox();await p.mouse.move(box.x+box.width*.50,box.y+box.height*.55);await p.mouse.down();await p.mouse.move(box.x+box.width*.74,box.y+box.height*.55,{steps:5});await p.mouse.up();const dragged=await w.evaluate(e=>e.value);assert.ok(Math.abs(dragged-74)<=1);assert.equal(await stage.evaluate(e=>e.style.getPropertyValue('--wipe')),dragged+'%');
+    await w.getByRole('button',{name:'REVISION',exact:true}).click();assert.equal(await w.evaluate(e=>e.value),100);
+    const wf=await w.evaluate(e=>{e.beforeText='FIRST';e.afterText='SECOND';e.value=33.3;const f=document.createElement('form');e.parentNode.insertBefore(f,e);f.append(e);const other=document.createElement('rumble-proof-wipe');other.value=9;f.append(other);const initial=new FormData(f).get('proof-wipe'),independent=other.value;f.reset();const reset=e.value;e.disabled=true;return {initial,independent,reset,disabled:new FormData(f).has('proof-wipe')}});
+    assert.deepEqual(wf,{initial:'33',independent:9,reset:48,disabled:false});assert.equal(await w.locator('.before').textContent(),'FIRST');assert.equal(await w.locator('.after').textContent(),'SECOND');assert.equal(await w.locator('#comparison-text').textContent(),'Original: FIRST. Revision: SECOND');assert.ok(await range.isDisabled());assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    if(motion==='reduce')assert.equal(await w.locator('.knife').evaluate(e=>getComputedStyle(e).transitionDuration),'0s');
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));requests.length=0;
+    await p.goto(base+'kits/loud/perforation-strip/index.html');const strip=p.locator('rumble-perforation-strip').first();await strip.waitFor();
+    assert.deepEqual(await strip.evaluate(e=>e.value),['RP-01','RP-02','RP-03','RP-04','RP-05','RP-06']);
+    await strip.getByRole('button',{name:'Tear ticket RP-03',exact:true}).click();assert.deepEqual(await strip.evaluate(e=>e.torn),['RP-03']);assert.ok(await strip.getByRole('button',{name:'Torn ticket RP-03',exact:true}).isDisabled());assert.ok(await strip.locator('.ticket[data-id="RP-03"]').evaluate(e=>e.classList.contains('torn')));assert.equal(await strip.locator('.count strong').textContent(),'5/6');
+    if(motion==='reduce')assert.equal(await strip.locator('.ticket[data-id="RP-03"] .body').evaluate(e=>getComputedStyle(e).animationName),'none');
+    await strip.getByRole('button',{name:'Tear ticket RP-01',exact:true}).press('Space');assert.deepEqual(await strip.evaluate(e=>e.torn),['RP-03','RP-01']);await strip.getByRole('button',{name:'UNDO',exact:true}).click();assert.deepEqual(await strip.evaluate(e=>e.torn),['RP-03']);assert.ok(await strip.getByRole('button',{name:'Tear ticket RP-01',exact:true}).isEnabled());
+    await strip.getByRole('button',{name:'RESTORE',exact:true}).click();assert.deepEqual(await strip.evaluate(e=>e.torn),[]);assert.ok(await strip.getByRole('button',{name:'UNDO',exact:true}).isDisabled());
+    const sf=await strip.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);e.value=['RP-02','RP-06','NOPE'];const other=document.createElement('rumble-perforation-strip');other.prefix='X';other.count=3;f.append(other);const initial=new FormData(f).get('perforation-strip'),independent=other.value;f.reset();const reset=e.value;e.disabled=true;return {initial,independent,reset,disabled:new FormData(f).has('perforation-strip')}});
+    assert.deepEqual(sf,{initial:'["RP-02","RP-06"]',independent:['X-01','X-02','X-03'],reset:['RP-01','RP-02','RP-03','RP-04','RP-05','RP-06'],disabled:false});assert.ok(await strip.getByRole('button',{name:'Tear ticket RP-01',exact:true}).isDisabled());assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));assert.deepEqual(errs,[]);console.log('PASS standalone proof wipe and perforation ticket interactions '+width+' '+motion);
+   }finally{await p.close()}
+  }
+  originalChecks.push('proof-wipe','perforation-strip')
+ }
+
  console.log(JSON.stringify({inheritedInteractionChecks:5,originalInteractionChecks:originalChecks,gallery:true,verifiedDefinitions:Object.keys(m).length-failures.length,failures,errors:errors.slice(0,8)}));assert.equal(failures.length,0,JSON.stringify(failures));assert.equal(errors.length,0,JSON.stringify(errors));
  }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
