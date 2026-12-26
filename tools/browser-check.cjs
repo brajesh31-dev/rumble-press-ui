@@ -188,5 +188,32 @@ const server=http.createServer((req,res)=>{const clean=decodeURIComponent(new UR
   originalChecks.push('check-digit-stamp','proof-reel')
  }
 
+
+ if(m["print-ink-matrix"]&&m["editor-replace-press"]){
+  for(const [width,motion] of [[1000,'no-preference'],[390,'no-preference'],[320,'reduce']]){
+   const p=await browser.newPage({viewport:{width,height:850},reducedMotion:motion});const errs=[],requests=[];p.on('pageerror',e=>errs.push(e.message));p.on('request',r=>requests.push(r.url()));await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+   try{
+    await p.goto(base+'kits/loud/ink-matrix/index.html');const matrix=p.locator('rumble-ink-matrix').first();await matrix.waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.equal(await matrix.evaluate(e=>e.value),'0010001100111110010000100');await matrix.getByRole('button',{name:'CLEAR',exact:true}).click();assert.equal(await matrix.evaluate(e=>e.value),'0'.repeat(25));const dot=matrix.getByRole('button',{name:'Row 1, column 2',exact:true});await dot.click();assert.equal(await dot.getAttribute('aria-pressed'),'true');await p.keyboard.press('ArrowDown');assert.equal(await matrix.evaluate(e=>e.shadowRoot.activeElement.dataset.index),'6');await p.keyboard.press('Space');assert.deepEqual(await matrix.evaluate(e=>[...e.value].flatMap((b,i)=>b==='1'?[i]:[])),[1,6]);
+    await matrix.getByRole('button',{name:/ROTATE/}).click();assert.deepEqual(await matrix.evaluate(e=>[...e.value].flatMap((b,i)=>b==='1'?[i]:[])),[8,9]);assert.equal(await matrix.locator('.proof i.ink').count(),2);
+    await matrix.getByRole('button',{name:'INVERT',exact:true}).click();assert.equal(await matrix.evaluate(e=>e.inked),23);assert.equal(await matrix.locator('.proof i.ink').count(),23);
+    if(motion==='reduce')assert.equal(await matrix.locator('.dot.hit').first().evaluate(e=>getComputedStyle(e).animationName),'none');
+    const mForm=await matrix.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);e.value='1'+'0'.repeat(24);const other=document.createElement('rumble-ink-matrix');other.value='0'.repeat(24)+'1';f.append(other);const current=new FormData(f).get('ink-matrix'),independent=other.value;f.reset();const reset=e.value;e.disabled=true;return {current,independent,reset,disabled:new FormData(f).has('ink-matrix')}});
+    assert.deepEqual(mForm,{current:'1'+'0'.repeat(24),independent:'0'.repeat(24)+'1',reset:'0010001100111110010000100',disabled:false});assert.ok(await dot.isDisabled());assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));requests.length=0;
+    await p.goto(base+'kits/loud/replace-press/index.html');const replace=p.locator('rumble-replace-press').first();await replace.waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));assert.equal(await replace.evaluate(e=>e.matchCount),3);assert.equal(await replace.locator('.preview mark').count(),3);
+    await replace.getByRole('button',{name:'REPLACE NEXT',exact:true}).press('Space');assert.equal(await replace.evaluate(e=>e.value),'PRINT IN INK. PRINT INK.');assert.equal(await replace.evaluate(e=>e.matchCount),2);
+    await replace.getByRole('button',{name:'REPLACE ALL',exact:true}).click();assert.equal(await replace.evaluate(e=>e.value),'PRINT IN PRINT. PRINT PRINT.');assert.equal(await replace.locator('.preview mark').count(),0);
+    const source=replace.getByRole('textbox',{name:'Text to edit'}),find=replace.getByRole('textbox',{name:'Literal text to find'}),rep=replace.getByRole('textbox',{name:'Replacement text'});await source.fill('a.b A.B a.b');await find.fill('a.b');await rep.fill(' console.log(JSON.stringify({inheritedInteractionChecks');assert.equal(await replace.evaluate(e=>e.matchCount),3);await replace.getByRole('checkbox',{name:'MATCH CASE'}).check();assert.equal(await replace.evaluate(e=>e.matchCount),2);await replace.getByRole('button',{name:'REPLACE ALL',exact:true}).click();assert.equal(await replace.evaluate(e=>e.value),' console.log(JSON.stringify({inheritedInteractionChecks A.B  console.log(JSON.stringify({inheritedInteractionChecks');
+    if(motion==='reduce')assert.equal(await replace.locator('.proof').evaluate(e=>getComputedStyle(e).animationName),'none');
+    await source.fill('A'.repeat(160));await find.fill('A');await rep.fill('AA');await replace.getByRole('button',{name:'REPLACE ALL',exact:true}).click();assert.equal(await replace.evaluate(e=>e.value),'A'.repeat(160));assert.match(await replace.locator('.status').textContent(),/RESULT TOO LONG/);
+    const rForm=await replace.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);e.value='sample';const other=document.createElement('rumble-replace-press');other.value='other';f.append(other);const current=new FormData(f).get('replace-press'),independent=other.value;f.reset();const reset={value:e.value,find:e.find,replacement:e.replacement,caseSensitive:e.caseSensitive};e.disabled=true;return {current,independent,reset,disabled:new FormData(f).has('replace-press')}});
+    assert.deepEqual(rForm,{current:'sample',independent:'other',reset:{value:'INK IN INK. PRINT INK.',find:'INK',replacement:'PRINT',caseSensitive:false},disabled:false});assert.ok(await source.isDisabled());assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));assert.deepEqual(errs,[]);console.log('PASS standalone pixel matrix and literal replacement '+width+' '+motion);
+   }finally{await p.close()}
+  }
+  originalChecks.push('ink-matrix','replace-press')
+ }
+
  console.log(JSON.stringify({inheritedInteractionChecks:5,originalInteractionChecks:originalChecks,gallery:true,verifiedDefinitions:Object.keys(m).length-failures.length,failures,errors:errors.slice(0,8)}));assert.equal(failures.length,0,JSON.stringify(failures));assert.equal(errors.length,0,JSON.stringify(errors));
  }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
