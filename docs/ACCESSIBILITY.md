@@ -107,6 +107,21 @@ Each new interaction must be usable through a non-drag path where practical. Nat
 - Issue Number Selector: labeled year/season/issue controls, named season navigation and disabled range endpoints, pressed format state and explicit identifier.
 - Pagination Marker: native page buttons, aria-current page state, inert text gaps, endpoint disablement, retained focus and explicit current/total output.
 
+## Latest one-file controls: native editing and keyboard behavior
+
+The 102-control baseline now includes eight independent native-editor modules beyond the 94 milestone. Their interaction contracts are distinct:
+
+- [Composing Stick](../kits/loud/composing-stick/README.md): native text-sort and caret actions, backspace, committed imprint event and visible current draft/caret state. Do not hide labelled output or the keyboard alternative.
+- [Case Flip](../kits/loud/case-flip/README.md): actual source text and mode selection; expose the transformed text in literal readable output, not solely paper motion.
+- [Proof Wipe](../kits/loud/proof-wipe/README.md): real numeric reveal and pointer/keyboard range; verify endpoints and cancellation/reset in the consuming form.
+- [Perforation Strip](../kits/loud/perforation-strip/README.md): native proof ticket depletion and undo; verify depleted/available states and remaining IDs independently of torn-paper appearance.
+- [Check Digit Stamp](../kits/loud/check-digit-stamp/README.md): actual body and claimed-digit inputs; incorrect claims remain explicit, and native form validity must not treat a visual stamp as successful.
+- [Proof Reel](../kits/loud/proof-reel/README.md): editable draft, explicit commit and history controls, undo/redo and visible branch/boundary states.
+- [Ink Matrix](../kits/loud/ink-matrix/README.md): real bitmap and keyboard-operable grid, active-cell focus, fill/transform controls and textual pixel state.
+- [Find & Replace Press](../kits/loud/replace-press/README.md): native text/search/replacement/case fields, actual match count, and disabled or refused edit states; a query is not a committed text change.
+
+For form-associated modules, verify enabled named FormData, disabled omission, native form reset and restoration independently. Read state after the real operation rather than inferring it from animation. Older original model-based controls may not participate in forms; do not add a fake input to satisfy an accessibility checklist. Keep keyboard focus visible at browser zoom and small device widths, and ensure reduced motion removes nonessential interpolation without changing actual state.
+
 ## Inherited components
 
 Original licensed behavior is preserved. This preservation does not establish complete assistive-technology conformance. Use the documented element names, provide accessible labels as supported, and verify each element in its actual consuming context. If an upstream component has an inaccessible interaction, document the issue and propose a specific verified repair without erasing provenance.
