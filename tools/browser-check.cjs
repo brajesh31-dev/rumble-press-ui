@@ -158,5 +158,35 @@ const server=http.createServer((req,res)=>{const clean=decodeURIComponent(new UR
   originalChecks.push('proof-wipe','perforation-strip')
  }
 
+
+ if(m["print-check-digit-stamp"]&&m["editor-proof-reel"]){
+  for(const [width,motion] of [[1000,'no-preference'],[390,'no-preference'],[320,'reduce']]){
+   const p=await browser.newPage({viewport:{width,height:850},reducedMotion:motion});const errs=[],requests=[];p.on('pageerror',e=>errs.push(e.message));p.on('request',r=>requests.push(r.url()));await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+   try{
+    await p.goto(base+'kits/loud/check-digit-stamp/index.html');const stamp=p.locator('rumble-check-digit-stamp').first();await stamp.waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.deepEqual(await stamp.evaluate(e=>({expected:e.expected,value:e.value,valid:e.valid})),{expected:'2',value:'123456782',valid:true});
+    const body=stamp.getByRole('textbox',{name:'Eight digit proof identifier'}),claim=stamp.getByRole('textbox',{name:'Claimed check digit'});await claim.fill('3');assert.deepEqual(await stamp.evaluate(e=>({value:e.value,valid:e.valid,native:e.checkValidity()})),{value:'',valid:false,native:false});
+    await stamp.getByRole('button',{name:'STAMP 2',exact:true}).press('Space');assert.equal(await stamp.evaluate(e=>e.value),'123456782');assert.equal(await stamp.locator('.stamp').textContent(),'2');
+    await body.fill('00000001');assert.equal(await stamp.evaluate(e=>e.expected),'9');assert.equal(await stamp.evaluate(e=>e.valid),false);await stamp.getByRole('button',{name:'STAMP 9',exact:true}).click();assert.equal(await stamp.evaluate(e=>e.value),'000000019');
+    if(motion==='reduce')assert.equal(await stamp.locator('.stamp').evaluate(e=>getComputedStyle(e).animationName),'none');
+    await body.fill('123');assert.equal(await stamp.evaluate(e=>e.expected),null);assert.ok(await stamp.getByRole('button',{name:'STAMP',exact:true}).isDisabled());
+    const sForm=await stamp.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);e.value='000000019';const other=document.createElement('rumble-check-digit-stamp');other.value='876543214';f.append(other);const valid=new FormData(f).get('check-digit-stamp'),independent=other.value;e.claimed='0';const invalid={has:new FormData(f).has('check-digit-stamp'),valid:f.checkValidity()};f.reset();const reset=e.value;e.disabled=true;return {valid,independent,invalid,reset,disabled:new FormData(f).has('check-digit-stamp')}});
+    assert.deepEqual(sForm,{valid:'000000019',independent:'876543214',invalid:{has:false,valid:false},reset:'123456782',disabled:false});assert.ok(await body.isDisabled());assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));requests.length=0;
+    await p.goto(base+'kits/loud/proof-reel/index.html');const reel=p.locator('rumble-proof-reel').first();await reel.waitFor();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    const draft=reel.getByRole('textbox',{name:'Draft revision text'});await draft.fill('SECOND');assert.equal(await reel.evaluate(e=>e.value),'PRINT LOUD');assert.equal(await reel.evaluate(e=>e.draft),'SECOND');await draft.press('Enter');assert.deepEqual(await reel.evaluate(e=>e.history),['PRINT LOUD','SECOND']);
+    await draft.fill('THIRD');await reel.getByRole('button',{name:'COMMIT!',exact:true}).click();assert.equal(await reel.evaluate(e=>e.value),'THIRD');await reel.getByRole('button',{name:'UNDO',exact:true}).click();assert.equal(await reel.evaluate(e=>e.value),'SECOND');await reel.getByRole('button',{name:'REDO',exact:true}).click();assert.equal(await reel.evaluate(e=>e.value),'THIRD');
+    await reel.getByRole('button',{name:'UNDO',exact:true}).click();await draft.fill('ALT');await reel.getByRole('button',{name:'COMMIT!',exact:true}).click();assert.deepEqual(await reel.evaluate(e=>e.history),['PRINT LOUD','SECOND','ALT']);assert.ok(await reel.getByRole('button',{name:'REDO',exact:true}).isDisabled());
+    await draft.fill('UNCOMMITTED');await reel.getByRole('button',{name:'DISCARD',exact:true}).click();assert.equal(await reel.evaluate(e=>e.draft),'ALT');assert.equal(await reel.locator('.lettering').textContent(),'ALT');
+    if(motion==='reduce')assert.equal(await reel.locator('.paper').evaluate(e=>getComputedStyle(e).animationName),'none');
+    const h=await reel.evaluate(e=>{for(let i=0;i<10;i++)e.commit('P'+i);return e.history});assert.deepEqual(h,['P2','P3','P4','P5','P6','P7','P8','P9']);await reel.getByRole('button',{name:'Revision 3: P4',exact:true}).click();assert.equal(await reel.evaluate(e=>e.value),'P4');assert.equal(await reel.getByRole('button',{name:'Revision 3: P4',exact:true}).getAttribute('aria-current'),'true');
+    const rForm=await reel.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);const other=document.createElement('rumble-proof-reel');other.value='OTHER';f.append(other);e.draft='NOT-SAVED';const current=new FormData(f).get('proof-reel'),independent=other.value;f.reset();const reset={value:e.value,history:e.history};e.disabled=true;return {current,independent,reset,disabled:new FormData(f).has('proof-reel')}});
+    assert.deepEqual(rForm,{current:'P4',independent:'OTHER',reset:{value:'PRINT LOUD',history:['PRINT LOUD']},disabled:false});assert.ok(await draft.isDisabled());assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));assert.deepEqual(errs,[]);console.log('PASS standalone checksum stamp and proof revision reel '+width+' '+motion);
+   }finally{await p.close()}
+  }
+  originalChecks.push('check-digit-stamp','proof-reel')
+ }
+
  console.log(JSON.stringify({inheritedInteractionChecks:5,originalInteractionChecks:originalChecks,gallery:true,verifiedDefinitions:Object.keys(m).length-failures.length,failures,errors:errors.slice(0,8)}));assert.equal(failures.length,0,JSON.stringify(failures));assert.equal(errors.length,0,JSON.stringify(errors));
  }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
