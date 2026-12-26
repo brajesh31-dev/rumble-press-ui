@@ -24,8 +24,8 @@ From the repository root, install the private local development package using `n
 | Property | Default | Contract |
 |---|---|---|
 | `value` | 48 | Integer percentage in 0–100, clamped and rounded. 0 shows the original, 100 the revision. |
-| `before` | MAKE NOISE. IN INK. | Original text; up to 78 code points, control characters converted to spaces. |
-| `after` | MAKE NOISE! IN INK. | Revision text, same bound. |
+| `beforeText` / `before` attribute | MAKE NOISE. IN INK. | Original text; up to 78 code points, control characters converted to spaces. |
+| `afterText` / `after` attribute | MAKE NOISE! IN INK. | Revision text, same bound. |
 | `disabled` | false | Reflected disabled attribute plus native form fieldset state. |
 | `name` | empty | Native submission name. |
 | `form` | null | Associated form. |
@@ -34,6 +34,6 @@ Dragging directly on the stage updates the percentage, as does the named standar
 
 ## Accessibility and verification
 
-A labeled native range provides fully keyboard-accessible Home, End, and arrow controls. Shortcut buttons have real pressed states. The visible status names both percentages, and motion transitions only exist when reduced motion is not requested. Before/after text uses textContent, never untrusted markup.
+A labeled native range provides fully keyboard-accessible Home, End, and arrow controls. Shortcut buttons have real pressed states. The range’s description also exposes both comparison texts to assistive technology. The visible status names both percentages, and motion transitions only exist when reduced motion is not requested. Before/after text uses textContent, never untrusted markup.
 
 Hosted browser checks cover the actual seam and clip state, keyboard shortcuts, physical drag, separately configured text, integer normalization, native form reset/disabled, independent instances, responsive widths, and zero external runtime requests.
