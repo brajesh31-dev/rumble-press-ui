@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-check-digit-stamp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Actual weighted mod-10 arithmetic for local eight-digit proof identifiers, stamping or validating a claimed check digit and native form validity.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
