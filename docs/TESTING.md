@@ -19,3 +19,26 @@ A successful test job builds the static Pages artifact, then the Pages deploymen
 ## Handling failures
 
 Preserve genuine failing evidence and fix the defect rather than weakening assertions. If the local browser runtime is missing, use hosted CI rather than retrying denied installer workarounds. Security advisories, accessibility findings, changed upstream notices and missing files should block publication until reconciled.
+
+## Verified baseline and exact inventory
+
+At commit 1637ef2733e50d182f273b5a9d7d42248b89bfb0, [source/browser contract run 51877034015](https://github.com/brajesh31-dev/rumble-press-ui/actions/runs/51877034015) and [Pages run 51877033995](https://github.com/brajesh31-dev/rumble-press-ui/actions/runs/51877033995) succeeded. This is a 102-entry inventory: 24 reference gallery controls and 78 explicitly original. Of the originals, 70 include an isolated model.test.mjs and model.mjs; the eight newer self-contained modules have no separate model dependency. Specific browser interactions live in tools/browser-check.cjs. Do not count the unimplemented 177 roadmap as tested; a later documentation or distribution commit requires its own observed workflow outcome.
+
+### Independent native-editor scenarios
+
+| Control | Required observed behaviors | Form or model boundary |
+| --- | --- | --- |
+| [Composing Stick](../kits/loud/composing-stick/README.md) | actual insertion/backspace, cursor movement, explicit impression | read actual committed proof value/events |
+| [Case Flip](../kits/loud/case-flip/README.md) | four text conversions using real source values, Unicode cases | current transformed output, not artwork |
+| [Proof Wipe](../kits/loud/proof-wipe/README.md) | real range at endpoints, native keyboard and pointer | numeric reveal where named |
+| [Perforation Strip](../kits/loud/perforation-strip/README.md) | deplete actual item, undo restores, disabled/bounds | remaining stable local IDs |
+| [Check Digit Stamp](../kits/loud/check-digit-stamp/README.md) | actual check-digit calculation, invalid claim and form validity | does not fabricate approved proof |
+| [Proof Reel](../kits/loud/proof-reel/README.md) | draft/commit distinction, undo/redo, branch truncation | actual committed text |
+| [Ink Matrix](../kits/loud/ink-matrix/README.md) | keyboard and pointer cells, inversion/rotation, actual pixel matrix | normalized local bitmap |
+| [Find & Replace Press](../kits/loud/replace-press/README.md) | literal query, next/all, case, special punctuation, oversized edit rejection | actual source text, query change not mutation |
+
+This table is a regression contract, not a claim that every scenario was freshly repeated on every platform. Use two independent instances, document actual DOM/typed values and events, check responsive layout and no external requests. Record error and focus behavior. For a model-based control separately run its real model test and compare the browser event/result with deterministic expected values where metrics allow. Text-size measurement fixtures use deterministic measurement stubs; actual canvas/font metrics must be verified in the consumer browser, not assumed identical.
+
+### Registry delivery checks are separate
+
+The 78 explicit original code candidates and umbrella require exact archive allowlists, typed declarations, original-only provenance, no attributed previews or audio, offline install and separately observed package visibility/version. npm stage is distinct from public npm publication. GitHub Pages source success does not itself establish registry or release success. Verify CDN byte equality from an immutable source revision. Document exactly what failed and preserve output; no dummy results or duplicate releases.
