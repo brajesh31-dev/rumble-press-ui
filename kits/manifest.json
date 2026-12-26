@@ -2513,5 +2513,55 @@
       "index.d.ts",
       "LICENSE"
     ]
+  },
+  "print-check-digit-stamp": {
+    "title": "Check Digit Stamp",
+    "kind": "print",
+    "description": "Actual weighted mod-10 arithmetic for local eight-digit proof identifiers, stamping or validating a claimed check digit and native form validity.",
+    "licensed": false,
+    "preview": "/kits/loud/check-digit-stamp/index.html",
+    "source": "/kits/loud/check-digit-stamp/component.js",
+    "slug": "check-digit-stamp",
+    "pkg": "@brajesh31-dev/rumble-check-digit-stamp",
+    "install": "npm install ./kits/loud/check-digit-stamp",
+    "tag": "rumble-check-digit-stamp",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
+  },
+  "editor-proof-reel": {
+    "title": "Proof Reel",
+    "kind": "editor",
+    "description": "Real bounded revision snapshots with separately edited drafts, commit, selection, undo, redo and history branching after undo.",
+    "licensed": false,
+    "preview": "/kits/loud/proof-reel/index.html",
+    "source": "/kits/loud/proof-reel/component.js",
+    "slug": "proof-reel",
+    "pkg": "@brajesh31-dev/rumble-proof-reel",
+    "install": "npm install ./kits/loud/proof-reel",
+    "tag": "rumble-proof-reel",
+    "thumb": null,
+    "provenance": {
+      "type": "original",
+      "author": "Brajesh Kumar"
+    },
+    "requiredFiles": [
+      "README.md",
+      "component.js",
+      "index.html",
+      "package.json",
+      "index.d.ts",
+      "LICENSE"
+    ]
   }
 }
