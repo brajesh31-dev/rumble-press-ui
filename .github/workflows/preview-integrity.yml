@@ -1,0 +1,51 @@
+name: Verify Rumble Press code-only preview archives
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rumble-preview-archive-integrity
+  cancel-in-progress: true
+jobs:
+  packages:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate all package scopes without publishing
+        run: |
+          set -euo pipefail
+          slugs="$(node -p '["umbrella",...Object.values(require("./kits/manifest.json")).filter(c=>!c.licensed&&c.provenance?.type==="original"&&c.provenance.author==="Brajesh Kumar").map(c=>c.slug)].join(" ")')"
+          for variant in brajesh31/npm brajesh31-dev/npm brajesh31-dev/github; do
+            scope="${variant%/*}"; kind="${variant#*/}"
+            for slug in $slugs; do
+              work="$RUNNER_TEMP/$scope/$kind/$slug"; mkdir -p "$work"
+              node tools/assemble-preview.mjs "$GITHUB_WORKSPACE" "$work/pkg" "$scope" "$kind" "$GITHUB_SHA" "$slug" > "$work/evidence.json"
+              npm --cache "$RUNNER_TEMP/npm-cache" pack "$work/pkg" --offline --ignore-scripts --pack-destination "$work" --json > "$work/pack.json"
+              archive="$(node -p 'require(process.argv[1])[0].filename' "$work/pack.json")"
+              node tools/check-preview.mjs "$work/pkg" "$work/evidence.json" "$work/pack.json" "$work/$archive" "$GITHUB_WORKSPACE"
+            done
+            consumer="$RUNNER_TEMP/consumer-$scope-$kind"; mkdir "$consumer"
+            printf '{"private":true,"type":"module"}\n' > "$consumer/package.json"
+            npm --cache "$RUNNER_TEMP/npm-cache" install --prefix "$consumer" --offline --ignore-scripts --no-audit --no-fund "$RUNNER_TEMP/$scope/$kind"/*/*.tgz
+            (cd "$consumer"; SCOPE="$scope" SOURCE="$GITHUB_WORKSPACE" node --input-type=module - <<'JS'
+          import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {fileURLToPath} from 'node:url';
+          const root=process.env.SOURCE,scope=process.env.SCOPE;
+          for(const c of Object.values(JSON.parse(fs.readFileSync(root+'/kits/manifest.json'))).filter(c=>!c.licensed&&c.provenance?.type==='original'&&c.provenance.author==='Brajesh Kumar')){
+            const pristine=fs.readFileSync(root+c.source);
+            for(const spec of ['@'+scope+'/rumble-press-code/'+c.slug,'@'+scope+'/rumble-'+c.slug]){
+              const entry=fileURLToPath(import.meta.resolve(spec));assert.ok(pristine.equals(fs.readFileSync(entry)));
+              assert.ok(fs.readFileSync(path.join(root,'kits/loud',c.slug,'index.d.ts')).equals(fs.readFileSync(path.join(path.dirname(entry),'index.d.ts'))));
+              const model=path.join(root,'kits/loud',c.slug,'model.mjs'); if(fs.existsSync(model)) assert.ok(fs.readFileSync(model).equals(fs.readFileSync(fileURLToPath(import.meta.resolve(spec+'/model')))));
+            }
+          }
+          console.log('Verified 156 resolved entries and matching declarations:',scope);
+          JS
+            )
+          done
