@@ -19,6 +19,9 @@ The earlier **94-control milestone** is retained without changing inherited or e
 - [Check Digit Stamp](kits/loud/check-digit-stamp/) — actual weighted checksum calculation, incorrect claim validation and form-gated proof ID. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/check-digit-stamp/)
 - [Proof Reel](kits/loud/proof-reel/) — real draft/commit revision history, undo/redo and history branching. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/proof-reel/)
 
+- [Ink Matrix](kits/loud/ink-matrix/) — keyboard-operable real bitmap editing, rotation, inversion and live pixel proof. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/ink-matrix/)
+- [Find & Replace Press](kits/loud/replace-press/) — literal text matches, next/all editing, case toggle and atomically bounded output. [Live demo](https://brajesh31-dev.github.io/rumble-press-ui/kits/loud/replace-press/)
+
 ## Contents
 
 - [Design grammar](#design-grammar)
