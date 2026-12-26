@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-perforation-strip",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Independently numbered tear-off tickets; real inventory removal, LIFO undo, restore, configurable prefix/count and native remaining-ID form value.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
