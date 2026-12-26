@@ -92,5 +92,44 @@ const server=http.createServer((req,res)=>{const clean=decodeURIComponent(new UR
  if(m["layout-ruler-units"]){await page.goto(base+'kits/loud/ruler-units/index.html');const r=page.locator('rumble-ruler-units');await r.waitFor();assert.equal((await r.evaluate(e=>e.result)).in,1);await r.getByRole('combobox',{name:'Measurement unit'}).selectOption('pt');assert.equal((await r.evaluate(e=>e.value)).value,72);const n=r.getByRole('spinbutton',{name:'Measurement quantity'});await n.fill('144');await n.press('Tab');assert.equal((await r.evaluate(e=>e.result)).mm,50.8);await r.getByRole('combobox',{name:'Measurement unit'}).selectOption('in');assert.equal((await r.evaluate(e=>e.value)).value,2);originalChecks.push('ruler-units')}
  if(m["layout-issue-number-selector"]){await page.goto(base+'kits/loud/issue-number-selector/index.html');const i=page.locator('rumble-issue-number');await i.waitFor();assert.equal((await i.evaluate(e=>e.result)).year,2026);await i.getByRole('button',{name:'Next season'}).click();assert.equal((await i.evaluate(e=>e.result)).year,2027);assert.equal((await i.evaluate(e=>e.result)).season,'Spring');await i.getByRole('button',{name:'SHORT ID'}).click();assert.equal((await i.evaluate(e=>e.result)).identifier,'27-SP-12');originalChecks.push('issue-number-selector')}
  if(m["layout-pagination-marker"]){await page.goto(base+'kits/loud/pagination-marker/index.html');const p=page.locator('rumble-pagination-marker');await p.waitFor();const n=p.getByRole('spinbutton',{name:'Current page'});await n.fill('12');await n.press('Tab');assert.deepEqual((await p.evaluate(e=>e.result)).markers,[1,'gap-1-11',11,12,13,'gap-13-25',25]);await p.getByRole('button',{name:'Page 13'}).click();assert.equal((await p.evaluate(e=>e.result)).page,13);assert.equal(await p.getByRole('button',{name:'Page 13'}).getAttribute('aria-current'),'page');const c=p.getByRole('spinbutton',{name:'Total pages'});await c.fill('4');await c.press('Tab');assert.equal((await p.evaluate(e=>e.result)).page,4);assert.equal(await p.getByRole('button',{name:'Next page'}).isDisabled(),true);originalChecks.push('pagination-marker')}
+
+ if(m["typography-composing-stick"]&&m["typography-case-flip"]){
+  for(const [width,motion] of [[1000,'no-preference'],[390,'no-preference'],[320,'reduce']]){
+   const p=await browser.newPage({viewport:{width,height:850},reducedMotion:motion});const errorsNew=[],requests=[];p.on('pageerror',e=>errorsNew.push(e.message));p.on('request',r=>requests.push(r.url()));await p.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+   try{
+    await p.goto(base+'kits/loud/composing-stick/index.html');
+    const s=p.locator('rumble-composing-stick');await s.waitFor();
+    const slot=s.getByRole('slider',{name:'Insertion slot'}),input=s.getByRole('textbox',{name:'Text to insert'});
+    await slot.press('Home');await slot.press('ArrowRight');await slot.press('ArrowRight');assert.equal(await s.evaluate(e=>e.cursor),2);
+    await input.fill('XO');await input.press('Enter');assert.deepEqual(await s.evaluate(e=>({value:e.value,cursor:e.cursor,proof:e.proof})),{value:'RUXOMBLE',cursor:4,proof:''});
+    assert.equal(await s.locator('.sort').nth(2).textContent(),'X');
+    await s.getByRole('button',{name:'STRIKE!',exact:true}).click();assert.equal(await s.evaluate(e=>e.proof),'RUXOMBLE');
+    await s.getByRole('button',{name:'Delete preceding glyph'}).click();assert.equal(await s.evaluate(e=>e.value),'RUXMBLE');assert.equal(await s.locator('.proof').textContent(),'RUXOMBLE');
+    await input.fill('ABCDEFGH');await s.getByRole('button',{name:'INSERT',exact:true}).click();assert.equal(await s.evaluate(e=>Array.from(e.value).length),12);assert.equal(await s.getByRole('button',{name:'INSERT',exact:true}).isDisabled(),true);
+    const form=await s.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);const second=document.createElement('rumble-composing-stick');second.setAttribute('value','INK');f.append(second);const state=new FormData(f).get('composing-stick');const independent=second.value;f.reset();const reset={value:e.value,proof:e.proof};e.disabled=true;return {state,independent,reset,disabled:new FormData(f).has('composing-stick')}});
+    assert.equal(Array.from(form.state).length,12);assert.equal(form.independent,'INK');assert.deepEqual(form.reset,{value:'RUMBLE',proof:''});assert.equal(form.disabled,false);
+    assert.ok(await s.getByRole('button',{name:'STRIKE!',exact:true}).isDisabled());
+    assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    if(motion==='reduce'){assert.equal(await s.locator('.sort').first().evaluate(e=>getComputedStyle(e).animationName),'none')}
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));
+    requests.length=0;
+    await p.goto(base+'kits/loud/case-flip/index.html');
+    const c=p.locator('rumble-case-flip');await c.waitFor();
+    assert.equal(await c.evaluate(e=>e.value),'PRINT LOUD. INK BITES!');
+    await c.getByRole('textbox',{name:'Text before conversion'}).fill('sTRASSE! élAN test');
+    await c.getByRole('radio',{name:'Lowercase'}).check();assert.equal(await c.evaluate(e=>e.value),'strasse! élan test');
+    await c.getByRole('radio',{name:'Title case'}).check();assert.equal(await c.evaluate(e=>e.value),'Strasse! Élan Test');
+    await c.getByRole('radio',{name:'Title case'}).focus();await p.keyboard.press('ArrowRight');assert.equal(await c.evaluate(e=>e.mode),'sentence');assert.equal(await c.locator('.lettering').textContent(),'Strasse! Élan test');
+    const value=await c.evaluate(e=>{const f=document.createElement('form');e.before(f);f.append(e);const other=document.createElement('rumble-case-flip');other.source='ß';other.mode='upper';f.append(other);const current=new FormData(f).get('case-flip');const independent=other.value;f.reset();const reset=e.value;e.disabled=true;return {current,independent,reset,disabled:new FormData(f).has('case-flip')}});
+    assert.deepEqual(value,{current:'Strasse! Élan test',independent:'SS',reset:'PRINT LOUD. INK BITES!',disabled:false});
+    assert.equal(await c.getByRole('radio',{name:'Title case'}).isDisabled(),true);assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    if(motion==='reduce'){assert.equal(await c.locator('.paper').evaluate(e=>getComputedStyle(e).animationName),'none')}
+    assert.equal(requests.filter(x=>x.endsWith('/component.js')).length,1);assert.ok(requests.every(x=>x.startsWith(base)&&!/\.(css|woff2?|png|svg|webp|mjs)(\?|$)/i.test(x)));assert.deepEqual(errorsNew,[]);
+    console.log('PASS standalone typography composition and case flip browser interactions '+width+' '+motion);
+   }finally{await p.close()}
+  }
+  originalChecks.push('composing-stick','case-flip')
+ }
+
  console.log(JSON.stringify({inheritedInteractionChecks:5,originalInteractionChecks:originalChecks,gallery:true,verifiedDefinitions:Object.keys(m).length-failures.length,failures,errors:errors.slice(0,8)}));assert.equal(failures.length,0,JSON.stringify(failures));assert.equal(errors.length,0,JSON.stringify(errors));
  }finally{if(browser)await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
