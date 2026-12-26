@@ -1,0 +1,26 @@
+{
+  "name": "@brajesh31-dev/rumble-replace-press",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "component.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./component.js"
+    }
+  },
+  "files": [
+    "component.js",
+    "index.html",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "license": "MIT",
+  "description": "Literal search with exact match highlighting and real next/all replacement, case sensitivity, bounded output and native submitted text.",
+  "scripts": {
+    "check": "node --check component.js"
+  }
+}
